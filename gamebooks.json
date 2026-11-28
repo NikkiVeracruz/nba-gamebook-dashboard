@@ -5,7 +5,7 @@
     "2026-11-28",
     "2026-11-29"
   ],
-  "updated_at": "2026-11-28T08:31:25.880413+00:00",
+  "updated_at": "2026-11-28T22:14:41.702171+00:00",
   "games": [
     {
       "id": "401909330",
@@ -106,7 +106,7 @@
       "id": "401910046",
       "date": "2026-11-28",
       "label": "Orlando Magic @ Washington Wizards",
-      "status": "Scheduled"
+      "status": "In Progress"
     },
     {
       "id": "401910050",
