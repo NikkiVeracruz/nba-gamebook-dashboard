@@ -52,6 +52,9 @@ def archive_outgoing_games(feed_path, archive_path, days, archive_module):
     previous_archive = archive_module.load_payload(
         archive_path, "Cumulative historical archive"
     )
+    # Persist unresolved eligible outgoing games before replacing the current feed.
+    from pending_reports import retain_outgoing
+    retain_outgoing(archive_path, outgoing, previous_archive, min(days))
     merged = archive_module.build_archive({"games": outgoing}, previous_archive)
     from forward_only import filter_archive
     merged = filter_archive(archive_path, merged)

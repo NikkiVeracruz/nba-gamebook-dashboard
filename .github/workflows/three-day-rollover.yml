@@ -31,6 +31,8 @@ jobs:
         run: python monitor.py
       - name: Preserve outgoing NBA games in cumulative archive
         run: python archive.py
+      - name: Retry unresolved games after rollover
+        run: python recover_reports.py NBA recent
       - name: Reject loss of previously archived games and verified official reports
         run: python tests/archive_integrity_gate.py archive.json
       - name: Confirm published feed has exactly the proper three dates
@@ -49,10 +51,10 @@ jobs:
           PY
       - name: Publish rollover only if data changed
         run: |
-          if [[ -n "$(git status --porcelain gamebooks.json archive.json)" ]]; then
+          if [[ -n "$(git status --porcelain gamebooks.json archive.json pending-games.json)" ]]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add gamebooks.json archive.json
+            git add gamebooks.json archive.json pending-games.json
             git diff --cached --check
             git commit -m "Roll NBA current games at 3 AM Eastern"
             for attempt in 1 2 3 4; do
@@ -85,6 +87,8 @@ jobs:
         run: python wnba_monitor.py
       - name: Preserve outgoing WNBA games in cumulative archive
         run: python wnba_archive.py
+      - name: Retry unresolved games after rollover
+        run: python recover_reports.py WNBA recent
       - name: Reject loss of previously archived games and verified official reports
         run: python tests/archive_integrity_gate.py wnba/archive.json
       - name: Confirm published feed has exactly the proper three dates
@@ -103,10 +107,10 @@ jobs:
           PY
       - name: Publish rollover only if data changed
         run: |
-          if [[ -n "$(git status --porcelain wnba/gamebooks.json wnba/archive.json)" ]]; then
+          if [[ -n "$(git status --porcelain wnba/gamebooks.json wnba/archive.json wnba/pending-games.json)" ]]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add wnba/gamebooks.json wnba/archive.json
+            git add wnba/gamebooks.json wnba/archive.json wnba/pending-games.json
             git diff --cached --check
             git commit -m "Roll WNBA current games at 3 AM Eastern"
             for attempt in 1 2 3 4; do
