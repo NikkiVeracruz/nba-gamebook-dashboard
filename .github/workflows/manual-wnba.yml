@@ -28,10 +28,10 @@ jobs:
         run: python tests/archive_integrity_gate.py wnba/archive.json
       - name: Publish only changed data
         run: |
-          if [[ -n "$(git status --porcelain wnba/gamebooks.json wnba/archive.json wnba/poll-status.json)" ]]; then
+          if [[ -n "$(git status --porcelain wnba/gamebooks.json wnba/archive.json wnba/pending-games.json wnba/poll-status.json)" ]]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add wnba/gamebooks.json wnba/archive.json wnba/poll-status.json
+            git add wnba/gamebooks.json wnba/archive.json wnba/pending-games.json wnba/poll-status.json
             git commit -m "Manually update WNBA gamebook reports"
             for attempt in 1 2 3 4; do
               if git push; then exit 0; fi

@@ -80,6 +80,10 @@ def outstanding(league, today, max_age=URGENT_DAYS):
             continue
         if reports_missing(game, league):
             result.append(game)
+    from pending_reports import outstanding_pending
+    seen = {str(g.get("id")) for g in result}
+    result.extend(g for g in outstanding_pending(setting(league)["archive"],today,max_age)
+                  if str(g.get("id")) not in seen)
     return result
 
 

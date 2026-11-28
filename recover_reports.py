@@ -82,38 +82,14 @@ def candidates(league, scope, today):
 
 
 def run(league, scope, session=None, now=None):
-    from archive import atomic_write_json as write_nba
-    from archive import load_payload as read_nba
     import archive as archive_module
+    from pending_reports import recover
     if league == "WNBA":
         archive_module = importlib.import_module("wnba_archive")
     now = now or datetime.now(ET).date()
-    path = Path(setting(league)["archive"])
-    payload = archive_module.load_payload(path, f"{league} original archive")
-    chosen = candidates(league, scope, now)
-    if not chosen:
-        print(f"{league}: no {scope} missing reports to recover")
-        return 0
     session = session or requests.Session()
     session.headers.update({"User-Agent": "GamebookAdaptiveRecovery/1.0"})
-    matches = {str(g.get("id")): g for g in payload["games"] if g.get("id")}
-    date_cache = {}
-    added = 0
-    for g in chosen:
-        old = matches.get(str(g.get("id")))
-        if not old:
-            continue
-        try:
-            if recover_one(league, old, session, by_date=date_cache):
-                added += 1
-        except (requests.RequestException, ValueError, KeyError) as exc:
-            print(f"{league}: retry inconclusive for {g.get('id')}: {exc}")
-    if added:
-        from datetime import timezone
-        payload["updated_at"] = datetime.now(timezone.utc).isoformat()
-        archive_module.atomic_write_json(path, payload)
-    print(f"{league}: {scope} recovery scanned {len(chosen)} games; updated {added}")
-    return added
+    return recover(league, setting(league)["archive"], scope, now, session, archive_module)
 
 
 def main():
