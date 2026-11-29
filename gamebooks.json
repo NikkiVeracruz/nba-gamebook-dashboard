@@ -5,7 +5,7 @@
     "2026-11-28",
     "2026-11-29"
   ],
-  "updated_at": "2026-11-29T03:29:32.248948+00:00",
+  "updated_at": "2026-11-29T04:34:32.247220+00:00",
   "games": [
     {
       "id": "401909330",
@@ -131,8 +131,9 @@
       "id": "401910050",
       "date": "2026-11-28",
       "label": "Philadelphia 76ers @ Houston Rockets",
-      "status": "In Progress",
-      "competition": "regular_season"
+      "status": "Final",
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261128/20261128_PHIHOU_book.pdf"
     },
     {
       "id": "401910056",
