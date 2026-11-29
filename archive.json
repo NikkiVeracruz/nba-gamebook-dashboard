@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T04:34:32.301477+00:00",
+  "updated_at": "2026-11-29T21:52:19.401039+00:00",
   "games": [
     {
       "id": "401910050",
@@ -7,7 +7,24 @@
       "label": "Philadelphia 76ers @ Houston Rockets",
       "status": "Final",
       "competition": "regular_season",
-      "pdf_url": "https://statsdmz.nba.com/pdfs/20261128/20261128_PHIHOU_book.pdf"
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261128/20261128_PHIHOU_book.pdf",
+      "start_time": "2026-11-29T01:30Z",
+      "away_score": 93,
+      "home_score": 131,
+      "period_scores": {
+        "away": [
+          26,
+          24,
+          25,
+          18
+        ],
+        "home": [
+          36,
+          26,
+          31,
+          38
+        ]
+      }
     },
     {
       "id": "401910046",
@@ -15,7 +32,24 @@
       "label": "Orlando Magic @ Washington Wizards",
       "status": "Final",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261128/20261128_ORLWAS_book.pdf",
-      "competition": "regular_season"
+      "competition": "regular_season",
+      "start_time": "2026-11-28T22:00Z",
+      "away_score": 116,
+      "home_score": 91,
+      "period_scores": {
+        "away": [
+          30,
+          38,
+          27,
+          21
+        ],
+        "home": [
+          21,
+          17,
+          30,
+          23
+        ]
+      }
     },
     {
       "id": "401910049",
@@ -23,7 +57,24 @@
       "label": "Oklahoma City Thunder @ Milwaukee Bucks",
       "status": "Final",
       "competition": "regular_season",
-      "pdf_url": "https://statsdmz.nba.com/pdfs/20261128/20261128_OKCMIL_book.pdf"
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261128/20261128_OKCMIL_book.pdf",
+      "start_time": "2026-11-29T01:00Z",
+      "away_score": 111,
+      "home_score": 119,
+      "period_scores": {
+        "away": [
+          26,
+          38,
+          18,
+          29
+        ],
+        "home": [
+          27,
+          31,
+          34,
+          27
+        ]
+      }
     },
     {
       "id": "401910048",
@@ -31,7 +82,24 @@
       "label": "Indiana Pacers @ Chicago Bulls",
       "status": "Final",
       "competition": "regular_season",
-      "pdf_url": "https://statsdmz.nba.com/pdfs/20261128/20261128_INDCHI_book.pdf"
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261128/20261128_INDCHI_book.pdf",
+      "start_time": "2026-11-29T01:00Z",
+      "away_score": 107,
+      "home_score": 108,
+      "period_scores": {
+        "away": [
+          32,
+          26,
+          26,
+          23
+        ],
+        "home": [
+          21,
+          29,
+          28,
+          30
+        ]
+      }
     },
     {
       "id": "401910047",
@@ -39,7 +107,24 @@
       "label": "Brooklyn Nets @ Charlotte Hornets",
       "status": "Final",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261128/20261128_BKNCHA_book.pdf",
-      "competition": "regular_season"
+      "competition": "regular_season",
+      "start_time": "2026-11-28T23:00Z",
+      "away_score": 118,
+      "home_score": 116,
+      "period_scores": {
+        "away": [
+          39,
+          34,
+          23,
+          22
+        ],
+        "home": [
+          21,
+          29,
+          38,
+          28
+        ]
+      }
     },
     {
       "id": "401909328",
