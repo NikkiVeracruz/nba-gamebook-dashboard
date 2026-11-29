@@ -47,6 +47,32 @@ def valid_pdf(session: requests.Session, url: str) -> bool:
         LOG.info("No verified PDF at %s (%s)", url, exc)
         return False
 
+def retain_reference(game, event, comp, away, home, status):
+    """Optional reference metadata; never changes game or document eligibility."""
+    if isinstance(event.get("date"), str):
+        game["start_time"] = event["date"]
+    if comp.get("neutralSite") is True:
+        game["neutral_site"] = True
+        venue = comp.get("venue") or {}
+        address = venue.get("address") or {}
+        for key, value in (("venue_name", venue.get("fullName")), ("venue_city", address.get("city")), ("venue_country", address.get("country"))):
+            if isinstance(value, str) and value:
+                game[key] = value
+        if isinstance(address.get("country"), str) and address["country"].lower() not in ("usa", "us", "united states", "united states of america", "canada"):
+            game["international_game"] = True
+    if status.get("completed") is not True or status.get("state") != "post" or "FINAL" not in str(status.get("name", "")):
+        return
+    def score(team):
+        value = team.get("score")
+        return int(value) if str(value).isdigit() else None
+    a, h = score(away), score(home)
+    if a is None or h is None:
+        return
+    game.update(away_score=a, home_score=h)
+    lines = {side: [x.get("value") for x in (team.get("linescores") or []) if isinstance(x, dict)] for side, team in (("away", away), ("home", home))}
+    if lines["away"] and len(lines["away"]) == len(lines["home"]) and all(type(x) in (int, float) and x >= 0 and x == int(x) for x in lines["away"] + lines["home"]) and sum(lines["away"]) == a and sum(lines["home"]) == h:
+        game["period_scores"] = {k: [int(x) for x in v] for k, v in lines.items()}
+
 def games_on(session: requests.Session, day) -> list[dict]:
     response = session.get(SCOREBOARD, params={"dates": day.strftime("%Y%m%d"), "limit": "100"}, timeout=25)
     response.raise_for_status()
@@ -77,6 +103,7 @@ def games_on(session: requests.Session, day) -> list[dict]:
             "label": f"{away_team.get('displayName', away_code)} @ {home_team.get('displayName', home_code)}",
             "status": status.get("description", "Scheduled"),
         }
+        retain_reference(game, event, comp, away, home, status)
         # Retain explicit scoreboard competition metadata for future archive display.
         notes = [str(n.get("headline", "")) for n in (comp.get("notes") or []) if isinstance(n, dict)]
         kind = None
@@ -88,6 +115,11 @@ def games_on(session: requests.Session, day) -> list[dict]:
             kind = {"1": "preseason", "2": "regular_season", "3": "playoffs"}.get(str((event.get("season") or {}).get("type")))
         if kind:
             game["competition"] = kind
+        if kind in ("nba_cup", "commissioners_cup"):
+            for note in notes:
+                if note and len(note) <= 180:
+                    game["tournament_note"] = note
+                    break
         # Optional display metadata only; never changes official PDF eligibility.
         period = (event.get("status") or {}).get("period")
         if is_final and type(period) is int and 4 < period <= 99:
