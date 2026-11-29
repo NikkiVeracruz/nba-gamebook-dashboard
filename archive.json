@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T01:37:35.838482+00:00",
+  "updated_at": "2026-11-29T02:35:02.783506+00:00",
   "games": [
     {
       "id": "401910046",
@@ -7,6 +7,13 @@
       "label": "Orlando Magic @ Washington Wizards",
       "status": "Final",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261128/20261128_ORLWAS_book.pdf"
+    },
+    {
+      "id": "401910047",
+      "date": "2026-11-28",
+      "label": "Brooklyn Nets @ Charlotte Hornets",
+      "status": "Final",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261128/20261128_BKNCHA_book.pdf"
     },
     {
       "id": "401909328",

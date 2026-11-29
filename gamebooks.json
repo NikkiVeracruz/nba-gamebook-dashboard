@@ -5,7 +5,7 @@
     "2026-11-28",
     "2026-11-29"
   ],
-  "updated_at": "2026-11-29T01:37:35.781838+00:00",
+  "updated_at": "2026-11-29T02:35:02.736290+00:00",
   "games": [
     {
       "id": "401909330",
@@ -88,7 +88,8 @@
       "id": "401910047",
       "date": "2026-11-28",
       "label": "Brooklyn Nets @ Charlotte Hornets",
-      "status": "In Progress"
+      "status": "Final",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261128/20261128_BKNCHA_book.pdf"
     },
     {
       "id": "401910048",
@@ -113,7 +114,7 @@
       "id": "401910050",
       "date": "2026-11-28",
       "label": "Philadelphia 76ers @ Houston Rockets",
-      "status": "Scheduled"
+      "status": "Halftime"
     },
     {
       "id": "401910056",
