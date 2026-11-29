@@ -5,7 +5,7 @@
     "2026-11-29",
     "2026-11-30"
   ],
-  "updated_at": "2026-11-29T21:52:19.348567+00:00",
+  "updated_at": "2026-11-29T22:31:52.198609+00:00",
   "games": [
     {
       "id": "401910047",
@@ -176,7 +176,7 @@
       "id": "401910054",
       "date": "2026-11-29",
       "label": "Miami Heat @ Cleveland Cavaliers",
-      "status": "Halftime",
+      "status": "In Progress",
       "start_time": "2026-11-29T20:30Z",
       "competition": "regular_season"
     },
@@ -208,7 +208,7 @@
       "id": "401910053",
       "date": "2026-11-29",
       "label": "Phoenix Suns @ Utah Jazz",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-11-29T22:00Z",
       "competition": "regular_season"
     },
