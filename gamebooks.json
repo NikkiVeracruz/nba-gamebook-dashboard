@@ -5,13 +5,14 @@
     "2026-11-28",
     "2026-11-29"
   ],
-  "updated_at": "2026-11-29T02:35:02.736290+00:00",
+  "updated_at": "2026-11-29T03:29:32.248948+00:00",
   "games": [
     {
       "id": "401909330",
       "date": "2026-11-27",
       "label": "Atlanta Hawks @ Boston Celtics",
       "status": "Final",
+      "competition": "nba_cup",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261127/20261127_ATLBOS_book.pdf"
     },
     {
@@ -19,6 +20,7 @@
       "date": "2026-11-27",
       "label": "Brooklyn Nets @ Toronto Raptors",
       "status": "Final",
+      "competition": "nba_cup",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261127/20261127_BKNTOR_book.pdf"
     },
     {
@@ -26,6 +28,7 @@
       "date": "2026-11-27",
       "label": "Dallas Mavericks @ Phoenix Suns",
       "status": "Final",
+      "competition": "nba_cup",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261127/20261127_DALPHX_book.pdf"
     },
     {
@@ -33,6 +36,7 @@
       "date": "2026-11-27",
       "label": "Denver Nuggets @ Utah Jazz",
       "status": "Final",
+      "competition": "nba_cup",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261127/20261127_DENUTA_book.pdf"
     },
     {
@@ -40,6 +44,7 @@
       "date": "2026-11-27",
       "label": "Golden State Warriors @ Portland Trail Blazers",
       "status": "Final",
+      "competition": "nba_cup",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261127/20261127_GSWPOR_book.pdf"
     },
     {
@@ -47,6 +52,7 @@
       "date": "2026-11-27",
       "label": "Los Angeles Lakers @ San Antonio Spurs",
       "status": "Final",
+      "competition": "nba_cup",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261127/20261127_LALSAS_book.pdf"
     },
     {
@@ -54,6 +60,7 @@
       "date": "2026-11-27",
       "label": "Memphis Grizzlies @ Minnesota Timberwolves",
       "status": "Final",
+      "competition": "nba_cup",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261127/20261127_MEMMIN_book.pdf"
     },
     {
@@ -61,6 +68,7 @@
       "date": "2026-11-27",
       "label": "Miami Heat @ New York Knicks",
       "status": "Final",
+      "competition": "nba_cup",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261127/20261127_MIANYK_book.pdf"
     },
     {
@@ -68,6 +76,7 @@
       "date": "2026-11-27",
       "label": "Milwaukee Bucks @ Detroit Pistons",
       "status": "Final",
+      "competition": "nba_cup",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261127/20261127_MILDET_book.pdf"
     },
     {
@@ -75,6 +84,7 @@
       "date": "2026-11-27",
       "label": "New Orleans Pelicans @ LA Clippers",
       "status": "Final",
+      "competition": "nba_cup",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261127/20261127_NOPLAC_book.pdf"
     },
     {
@@ -82,6 +92,7 @@
       "date": "2026-11-27",
       "label": "Philadelphia 76ers @ Indiana Pacers",
       "status": "Final",
+      "competition": "nba_cup",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261127/20261127_PHIIND_book.pdf"
     },
     {
@@ -89,92 +100,109 @@
       "date": "2026-11-28",
       "label": "Brooklyn Nets @ Charlotte Hornets",
       "status": "Final",
+      "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261128/20261128_BKNCHA_book.pdf"
     },
     {
       "id": "401910048",
       "date": "2026-11-28",
       "label": "Indiana Pacers @ Chicago Bulls",
-      "status": "In Progress"
+      "status": "Final",
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261128/20261128_INDCHI_book.pdf"
     },
     {
       "id": "401910049",
       "date": "2026-11-28",
       "label": "Oklahoma City Thunder @ Milwaukee Bucks",
-      "status": "In Progress"
+      "status": "Final",
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261128/20261128_OKCMIL_book.pdf"
     },
     {
       "id": "401910046",
       "date": "2026-11-28",
       "label": "Orlando Magic @ Washington Wizards",
       "status": "Final",
+      "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261128/20261128_ORLWAS_book.pdf"
     },
     {
       "id": "401910050",
       "date": "2026-11-28",
       "label": "Philadelphia 76ers @ Houston Rockets",
-      "status": "Halftime"
+      "status": "In Progress",
+      "competition": "regular_season"
     },
     {
       "id": "401910056",
       "date": "2026-11-29",
       "label": "Atlanta Hawks @ New York Knicks",
-      "status": "Scheduled"
+      "status": "Scheduled",
+      "competition": "regular_season"
     },
     {
       "id": "401910052",
       "date": "2026-11-29",
       "label": "Boston Celtics @ San Antonio Spurs",
-      "status": "Scheduled"
+      "status": "Scheduled",
+      "competition": "regular_season"
     },
     {
       "id": "401910057",
       "date": "2026-11-29",
       "label": "Denver Nuggets @ Toronto Raptors",
-      "status": "Scheduled"
+      "status": "Scheduled",
+      "competition": "regular_season"
     },
     {
       "id": "401910059",
       "date": "2026-11-29",
       "label": "LA Clippers @ Golden State Warriors",
-      "status": "Scheduled"
+      "status": "Scheduled",
+      "competition": "regular_season"
     },
     {
       "id": "401910051",
       "date": "2026-11-29",
       "label": "Los Angeles Lakers @ Memphis Grizzlies",
-      "status": "Scheduled"
+      "status": "Scheduled",
+      "competition": "regular_season"
     },
     {
       "id": "401910054",
       "date": "2026-11-29",
       "label": "Miami Heat @ Cleveland Cavaliers",
-      "status": "Scheduled"
+      "status": "Scheduled",
+      "competition": "regular_season"
     },
     {
       "id": "401910060",
       "date": "2026-11-29",
       "label": "Minnesota Timberwolves @ Sacramento Kings",
-      "status": "Scheduled"
+      "status": "Scheduled",
+      "competition": "regular_season"
     },
     {
       "id": "401910058",
       "date": "2026-11-29",
       "label": "New Orleans Pelicans @ Portland Trail Blazers",
-      "status": "Scheduled"
+      "status": "Scheduled",
+      "competition": "regular_season"
     },
     {
       "id": "401910055",
       "date": "2026-11-29",
       "label": "Orlando Magic @ Detroit Pistons",
-      "status": "Scheduled"
+      "status": "Scheduled",
+      "competition": "regular_season"
     },
     {
       "id": "401910053",
       "date": "2026-11-29",
       "label": "Phoenix Suns @ Utah Jazz",
-      "status": "Scheduled"
+      "status": "Scheduled",
+      "competition": "regular_season"
     }
   ]
 }

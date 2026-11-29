@@ -1,96 +1,125 @@
 {
-  "updated_at": "2026-11-29T02:35:02.783506+00:00",
+  "updated_at": "2026-11-29T03:29:32.301732+00:00",
   "games": [
     {
       "id": "401910046",
       "date": "2026-11-28",
       "label": "Orlando Magic @ Washington Wizards",
       "status": "Final",
-      "pdf_url": "https://statsdmz.nba.com/pdfs/20261128/20261128_ORLWAS_book.pdf"
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261128/20261128_ORLWAS_book.pdf",
+      "competition": "regular_season"
+    },
+    {
+      "id": "401910049",
+      "date": "2026-11-28",
+      "label": "Oklahoma City Thunder @ Milwaukee Bucks",
+      "status": "Final",
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261128/20261128_OKCMIL_book.pdf"
+    },
+    {
+      "id": "401910048",
+      "date": "2026-11-28",
+      "label": "Indiana Pacers @ Chicago Bulls",
+      "status": "Final",
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261128/20261128_INDCHI_book.pdf"
     },
     {
       "id": "401910047",
       "date": "2026-11-28",
       "label": "Brooklyn Nets @ Charlotte Hornets",
       "status": "Final",
-      "pdf_url": "https://statsdmz.nba.com/pdfs/20261128/20261128_BKNCHA_book.pdf"
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261128/20261128_BKNCHA_book.pdf",
+      "competition": "regular_season"
     },
     {
       "id": "401909328",
       "date": "2026-11-27",
       "label": "Philadelphia 76ers @ Indiana Pacers",
       "status": "Final",
-      "pdf_url": "https://statsdmz.nba.com/pdfs/20261127/20261127_PHIIND_book.pdf"
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261127/20261127_PHIIND_book.pdf",
+      "competition": "nba_cup"
     },
     {
       "id": "401909335",
       "date": "2026-11-27",
       "label": "New Orleans Pelicans @ LA Clippers",
       "status": "Final",
-      "pdf_url": "https://statsdmz.nba.com/pdfs/20261127/20261127_NOPLAC_book.pdf"
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261127/20261127_NOPLAC_book.pdf",
+      "competition": "nba_cup"
     },
     {
       "id": "401909327",
       "date": "2026-11-27",
       "label": "Milwaukee Bucks @ Detroit Pistons",
       "status": "Final",
-      "pdf_url": "https://statsdmz.nba.com/pdfs/20261127/20261127_MILDET_book.pdf"
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261127/20261127_MILDET_book.pdf",
+      "competition": "nba_cup"
     },
     {
       "id": "401909326",
       "date": "2026-11-27",
       "label": "Miami Heat @ New York Knicks",
       "status": "Final",
-      "pdf_url": "https://statsdmz.nba.com/pdfs/20261127/20261127_MIANYK_book.pdf"
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261127/20261127_MIANYK_book.pdf",
+      "competition": "nba_cup"
     },
     {
       "id": "401909331",
       "date": "2026-11-27",
       "label": "Memphis Grizzlies @ Minnesota Timberwolves",
       "status": "Final",
-      "pdf_url": "https://statsdmz.nba.com/pdfs/20261127/20261127_MEMMIN_book.pdf"
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261127/20261127_MEMMIN_book.pdf",
+      "competition": "nba_cup"
     },
     {
       "id": "401909333",
       "date": "2026-11-27",
       "label": "Los Angeles Lakers @ San Antonio Spurs",
       "status": "Final",
-      "pdf_url": "https://statsdmz.nba.com/pdfs/20261127/20261127_LALSAS_book.pdf"
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261127/20261127_LALSAS_book.pdf",
+      "competition": "nba_cup"
     },
     {
       "id": "401909336",
       "date": "2026-11-27",
       "label": "Golden State Warriors @ Portland Trail Blazers",
       "status": "Final",
-      "pdf_url": "https://statsdmz.nba.com/pdfs/20261127/20261127_GSWPOR_book.pdf"
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261127/20261127_GSWPOR_book.pdf",
+      "competition": "nba_cup"
     },
     {
       "id": "401909334",
       "date": "2026-11-27",
       "label": "Denver Nuggets @ Utah Jazz",
       "status": "Final",
-      "pdf_url": "https://statsdmz.nba.com/pdfs/20261127/20261127_DENUTA_book.pdf"
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261127/20261127_DENUTA_book.pdf",
+      "competition": "nba_cup"
     },
     {
       "id": "401909332",
       "date": "2026-11-27",
       "label": "Dallas Mavericks @ Phoenix Suns",
       "status": "Final",
-      "pdf_url": "https://statsdmz.nba.com/pdfs/20261127/20261127_DALPHX_book.pdf"
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261127/20261127_DALPHX_book.pdf",
+      "competition": "nba_cup"
     },
     {
       "id": "401909329",
       "date": "2026-11-27",
       "label": "Brooklyn Nets @ Toronto Raptors",
       "status": "Final",
-      "pdf_url": "https://statsdmz.nba.com/pdfs/20261127/20261127_BKNTOR_book.pdf"
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261127/20261127_BKNTOR_book.pdf",
+      "competition": "nba_cup"
     },
     {
       "id": "401909330",
       "date": "2026-11-27",
       "label": "Atlanta Hawks @ Boston Celtics",
       "status": "Final",
-      "pdf_url": "https://statsdmz.nba.com/pdfs/20261127/20261127_ATLBOS_book.pdf"
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261127/20261127_ATLBOS_book.pdf",
+      "competition": "nba_cup"
     },
     {
       "id": "401909325",
