@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-11-28T05:17:33.506266+00:00",
+  "updated_at": "2026-11-29T01:37:35.838482+00:00",
   "games": [
+    {
+      "id": "401910046",
+      "date": "2026-11-28",
+      "label": "Orlando Magic @ Washington Wizards",
+      "status": "Final",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261128/20261128_ORLWAS_book.pdf"
+    },
     {
       "id": "401909328",
       "date": "2026-11-27",

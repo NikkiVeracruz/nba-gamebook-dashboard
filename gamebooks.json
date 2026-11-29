@@ -5,7 +5,7 @@
     "2026-11-28",
     "2026-11-29"
   ],
-  "updated_at": "2026-11-29T00:17:47.680582+00:00",
+  "updated_at": "2026-11-29T01:37:35.781838+00:00",
   "games": [
     {
       "id": "401909330",
@@ -88,25 +88,26 @@
       "id": "401910047",
       "date": "2026-11-28",
       "label": "Brooklyn Nets @ Charlotte Hornets",
-      "status": "Halftime"
+      "status": "In Progress"
     },
     {
       "id": "401910048",
       "date": "2026-11-28",
       "label": "Indiana Pacers @ Chicago Bulls",
-      "status": "Scheduled"
+      "status": "In Progress"
     },
     {
       "id": "401910049",
       "date": "2026-11-28",
       "label": "Oklahoma City Thunder @ Milwaukee Bucks",
-      "status": "Scheduled"
+      "status": "In Progress"
     },
     {
       "id": "401910046",
       "date": "2026-11-28",
       "label": "Orlando Magic @ Washington Wizards",
-      "status": "In Progress"
+      "status": "Final",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261128/20261128_ORLWAS_book.pdf"
     },
     {
       "id": "401910050",
