@@ -130,5 +130,29 @@ class CompetitionMetadataTests(unittest.TestCase):
                         archived = archive.build_archive({"games": games}, {"games": []})
                         self.assertEqual(archived["games"][0]["competition"], want)
 
+class ReferenceMetadataTests(unittest.TestCase):
+    def test_final_score_and_period_totals_are_retained_only_for_final(self):
+        import monitor
+        import wnba_monitor
+        for mod in (monitor,wnba_monitor):
+            g={}
+            a={"score":"10","linescores":[{"value":2},{"value":8}]}
+            h={"score":"12","linescores":[{"value":4},{"value":8}]}
+            event={"date":"2026-11-28T20:00Z"}
+            comp={"neutralSite":True,"venue":{"fullName":"Arena","address":{"city":"London","country":"England"}}}
+            status={"completed":True,"state":"post","name":"STATUS_FINAL"}
+            mod.retain_reference(g,event,comp,a,h,status)
+            self.assertEqual((g["away_score"],g["home_score"]),(10,12))
+            self.assertEqual(g["period_scores"],{"away":[2,8],"home":[4,8]})
+            self.assertTrue(g["neutral_site"])
+            self.assertTrue(g["international_game"])
+            wrong={}
+            mod.retain_reference(wrong,event,comp,dict(a,score="11"),h,status)
+            self.assertNotIn("period_scores",wrong)
+            pending={}
+            mod.retain_reference(pending,event,comp,a,h,{"state":"in","completed":False})
+            self.assertNotIn("away_score",pending)
+            self.assertNotIn("period_scores",pending)
+
 if __name__ == "__main__":
     unittest.main()
