@@ -84,6 +84,15 @@ def games_on(session: requests.Session, day) -> list[dict]:
             kind = {"1": "preseason", "2": "regular_season", "3": "playoffs"}.get(str((event.get("season") or {}).get("type")))
         if kind:
             game["competition"] = kind
+        # Optional display metadata only; never changes official PDF eligibility.
+        period = (event.get("status") or {}).get("period")
+        if is_final and type(period) is int and 4 < period <= 99:
+            game["final_period"] = period
+        if kind == "playoffs":
+            for note in notes:
+                if note and len(note) <= 180:
+                    game["playoff_note"] = note
+                    break
         if is_final and valid_pdf(session, pdf_url):
             game["pdf_url"] = pdf_url
             LOG.info("Verified official PDF: %s", pdf_url)
