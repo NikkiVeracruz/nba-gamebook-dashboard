@@ -77,6 +77,17 @@ def games_on(session: requests.Session, day) -> list[dict]:
             "label": f"{away_team.get('displayName', away_code)} @ {home_team.get('displayName', home_code)}",
             "status": status.get("description", "Scheduled"),
         }
+        # Retain explicit scoreboard competition metadata for future archive display.
+        notes = [str(n.get("headline", "")) for n in (comp.get("notes") or []) if isinstance(n, dict)]
+        kind = None
+        if any("all-star" in n.lower() for n in notes):
+            kind = "nba_all_star"
+        elif any("nba cup" in n.lower() or "in-season tournament" in n.lower() for n in notes):
+            kind = "nba_cup"
+        else:
+            kind = {"1": "preseason", "2": "regular_season", "3": "playoffs"}.get(str((event.get("season") or {}).get("type")))
+        if kind:
+            game["competition"] = kind
         if is_final and valid_pdf(session, pdf_url):
             game["pdf_url"] = pdf_url
             LOG.info("Verified official PDF: %s", pdf_url)

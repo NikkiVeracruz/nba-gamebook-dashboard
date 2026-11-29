@@ -73,6 +73,17 @@ def games_on(session: requests.Session, day) -> list[dict]:
             "status": status.get("description", "Scheduled"),
         }
         # Only display a PDF when its bytes are verified; URL patterns are candidates, not proof.
+        # Retain explicit scoreboard competition metadata for future archive display.
+        notes = [str(n.get("headline", "")) for n in (comp.get("notes") or []) if isinstance(n, dict)]
+        kind = None
+        if any("all-star" in n.lower() for n in notes):
+            kind = "wnba_all_star"
+        elif any("commissioner's cup" in n.lower().replace("’", "'") for n in notes):
+            kind = "commissioners_cup"
+        else:
+            kind = {"1": "preseason", "2": "regular_season", "3": "playoffs"}.get(str((event.get("season") or {}).get("type")))
+        if kind:
+            game["competition"] = kind
         if is_final and valid_pdf(session, pdf_url):
             game["pdf_url"] = pdf_url
             LOG.info("Verified official PDF: %s", pdf_url)

@@ -100,5 +100,35 @@ class ThreeDayWindowTests(unittest.TestCase):
             self.assertEqual(feed.read_text(), original)
 
 
+
+class CompetitionMetadataTests(unittest.TestCase):
+    def test_scoreboard_metadata_retained_without_changing_report_eligibility(self):
+        from unittest.mock import Mock
+        import monitor
+        import wnba_monitor
+        for mod, cup, expected in [(monitor, "Emirates NBA Cup - Group Play", "nba_cup"),
+                                   (wnba_monitor, "Commissioner's Cup", "commissioners_cup")]:
+            for season, headline, want in [(1, "", "preseason"), (2, "", "regular_season"),
+                                           (3, "", "playoffs"), (2, cup, expected),
+                                           (2, "All-Star Game", "nba_all_star" if mod is monitor else "wnba_all_star"),
+                                           (None, "", None)]:
+                with self.subTest(module=mod.__name__, season=season, headline=headline):
+                    event = {"id": "123", "season": {"type": season},
+                             "status": {"type": {"completed": False, "description": "Scheduled"}},
+                             "competitions": [{"notes": [{"headline": headline}],
+                                 "competitors": [{"homeAway": "away", "team": {"abbreviation": "ABC"}},
+                                                 {"homeAway": "home", "team": {"abbreviation": "XYZ"}}]}]}
+                    session = Mock()
+                    session.get.return_value.json.return_value = {"events": [event]}
+                    with patch.object(mod, "valid_pdf") as pdf:
+                        games = mod.games_on(session, date(2026, 11, 28))
+                        pdf.assert_not_called()
+                    self.assertEqual(len(games), 1)
+                    self.assertEqual(games[0].get("competition"), want)
+                    self.assertNotIn("pdf_url", games[0])
+                    if want:
+                        archived = archive.build_archive({"games": games}, {"games": []})
+                        self.assertEqual(archived["games"][0]["competition"], want)
+
 if __name__ == "__main__":
     unittest.main()
