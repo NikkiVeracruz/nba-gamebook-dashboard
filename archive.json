@@ -1,6 +1,31 @@
 {
-  "updated_at": "2026-11-29T21:52:19.401039+00:00",
+  "updated_at": "2026-11-29T23:20:53.897038+00:00",
   "games": [
+    {
+      "id": "401910054",
+      "date": "2026-11-29",
+      "label": "Miami Heat @ Cleveland Cavaliers",
+      "status": "Final",
+      "start_time": "2026-11-29T20:30Z",
+      "away_score": 124,
+      "home_score": 119,
+      "period_scores": {
+        "away": [
+          36,
+          20,
+          32,
+          36
+        ],
+        "home": [
+          29,
+          29,
+          20,
+          41
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261129/20261129_MIACLE_book.pdf"
+    },
     {
       "id": "401910050",
       "date": "2026-11-28",
