@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T02:31:57.929564+00:00",
+  "updated_at": "2026-11-30T04:51:24.635501+00:00",
   "games": [
     {
       "id": "401910053",
@@ -77,6 +77,31 @@
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261129/20261129_NOPPOR_book.pdf"
     },
     {
+      "id": "401910060",
+      "date": "2026-11-29",
+      "label": "Minnesota Timberwolves @ Sacramento Kings",
+      "status": "Final",
+      "start_time": "2026-11-30T02:00Z",
+      "away_score": 116,
+      "home_score": 98,
+      "period_scores": {
+        "away": [
+          25,
+          36,
+          26,
+          29
+        ],
+        "home": [
+          27,
+          20,
+          23,
+          28
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261129/20261129_MINSAC_book.pdf"
+    },
+    {
       "id": "401910054",
       "date": "2026-11-29",
       "label": "Miami Heat @ Cleveland Cavaliers",
@@ -125,6 +150,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261129/20261129_LALMEM_book.pdf"
+    },
+    {
+      "id": "401910059",
+      "date": "2026-11-29",
+      "label": "LA Clippers @ Golden State Warriors",
+      "status": "Final",
+      "start_time": "2026-11-30T01:30Z",
+      "away_score": 103,
+      "home_score": 105,
+      "period_scores": {
+        "away": [
+          31,
+          28,
+          25,
+          19
+        ],
+        "home": [
+          22,
+          28,
+          30,
+          25
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261129/20261129_LACGSW_book.pdf"
     },
     {
       "id": "401910057",
