@@ -1,6 +1,31 @@
 {
-  "updated_at": "2026-11-30T00:07:03.527833+00:00",
+  "updated_at": "2026-11-30T01:20:04.788407+00:00",
   "games": [
+    {
+      "id": "401910053",
+      "date": "2026-11-29",
+      "label": "Phoenix Suns @ Utah Jazz",
+      "status": "Final",
+      "start_time": "2026-11-29T22:00Z",
+      "away_score": 105,
+      "home_score": 112,
+      "period_scores": {
+        "away": [
+          27,
+          25,
+          30,
+          23
+        ],
+        "home": [
+          29,
+          24,
+          29,
+          30
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261129/20261129_PHXUTA_book.pdf"
+    },
     {
       "id": "401910054",
       "date": "2026-11-29",

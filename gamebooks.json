@@ -5,7 +5,7 @@
     "2026-11-29",
     "2026-11-30"
   ],
-  "updated_at": "2026-11-30T00:07:03.466371+00:00",
+  "updated_at": "2026-11-30T01:20:04.733850+00:00",
   "games": [
     {
       "id": "401910047",
@@ -136,7 +136,7 @@
       "id": "401910056",
       "date": "2026-11-29",
       "label": "Atlanta Hawks @ New York Knicks",
-      "status": "Halftime",
+      "status": "In Progress",
       "start_time": "2026-11-29T23:00Z",
       "competition": "regular_season"
     },
@@ -251,7 +251,7 @@
       "id": "401910055",
       "date": "2026-11-29",
       "label": "Orlando Magic @ Detroit Pistons",
-      "status": "Halftime",
+      "status": "In Progress",
       "start_time": "2026-11-29T23:00Z",
       "competition": "regular_season"
     },
@@ -259,9 +259,26 @@
       "id": "401910053",
       "date": "2026-11-29",
       "label": "Phoenix Suns @ Utah Jazz",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-11-29T22:00Z",
-      "competition": "regular_season"
+      "away_score": 105,
+      "home_score": 112,
+      "period_scores": {
+        "away": [
+          27,
+          25,
+          30,
+          23
+        ],
+        "home": [
+          29,
+          24,
+          29,
+          30
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261129/20261129_PHXUTA_book.pdf"
     },
     {
       "id": "401910065",
