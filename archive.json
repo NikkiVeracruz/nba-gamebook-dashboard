@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T01:20:04.788407+00:00",
+  "updated_at": "2026-11-30T02:31:57.929564+00:00",
   "games": [
     {
       "id": "401910053",
@@ -25,6 +25,56 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261129/20261129_PHXUTA_book.pdf"
+    },
+    {
+      "id": "401910055",
+      "date": "2026-11-29",
+      "label": "Orlando Magic @ Detroit Pistons",
+      "status": "Final",
+      "start_time": "2026-11-29T23:00Z",
+      "away_score": 108,
+      "home_score": 101,
+      "period_scores": {
+        "away": [
+          29,
+          23,
+          29,
+          27
+        ],
+        "home": [
+          18,
+          34,
+          23,
+          26
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261129/20261129_ORLDET_book.pdf"
+    },
+    {
+      "id": "401910058",
+      "date": "2026-11-29",
+      "label": "New Orleans Pelicans @ Portland Trail Blazers",
+      "status": "Final",
+      "start_time": "2026-11-29T23:00Z",
+      "away_score": 109,
+      "home_score": 112,
+      "period_scores": {
+        "away": [
+          23,
+          31,
+          28,
+          27
+        ],
+        "home": [
+          25,
+          25,
+          25,
+          37
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261129/20261129_NOPPOR_book.pdf"
     },
     {
       "id": "401910054",
@@ -77,6 +127,31 @@
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261129/20261129_LALMEM_book.pdf"
     },
     {
+      "id": "401910057",
+      "date": "2026-11-29",
+      "label": "Denver Nuggets @ Toronto Raptors",
+      "status": "Final",
+      "start_time": "2026-11-29T23:00Z",
+      "away_score": 105,
+      "home_score": 118,
+      "period_scores": {
+        "away": [
+          27,
+          25,
+          35,
+          18
+        ],
+        "home": [
+          30,
+          22,
+          35,
+          31
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261129/20261129_DENTOR_book.pdf"
+    },
+    {
       "id": "401910052",
       "date": "2026-11-29",
       "label": "Boston Celtics @ San Antonio Spurs",
@@ -100,6 +175,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261129/20261129_BOSSAS_book.pdf"
+    },
+    {
+      "id": "401910056",
+      "date": "2026-11-29",
+      "label": "Atlanta Hawks @ New York Knicks",
+      "status": "Final",
+      "start_time": "2026-11-29T23:00Z",
+      "away_score": 132,
+      "home_score": 108,
+      "period_scores": {
+        "away": [
+          37,
+          34,
+          32,
+          29
+        ],
+        "home": [
+          22,
+          30,
+          23,
+          33
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261129/20261129_ATLNYK_book.pdf"
     },
     {
       "id": "401910050",
