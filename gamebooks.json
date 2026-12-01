@@ -5,7 +5,7 @@
     "2026-11-30",
     "2026-12-01"
   ],
-  "updated_at": "2026-11-30T08:53:58.352838+00:00",
+  "updated_at": "2026-12-01T00:27:01.288603+00:00",
   "games": [
     {
       "id": "401910056",
@@ -269,7 +269,7 @@
       "id": "401910062",
       "date": "2026-11-30",
       "label": "Denver Nuggets @ Detroit Pistons",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-01T00:00Z",
       "competition": "regular_season"
     },
@@ -309,7 +309,7 @@
       "id": "401910061",
       "date": "2026-11-30",
       "label": "Washington Wizards @ Charlotte Hornets",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-01T00:00Z",
       "competition": "regular_season"
     },
