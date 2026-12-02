@@ -5,7 +5,7 @@
     "2026-12-01",
     "2026-12-02"
   ],
-  "updated_at": "2026-12-01T09:08:20.528612+00:00",
+  "updated_at": "2026-12-02T00:41:25.683844+00:00",
   "games": [
     {
       "id": "401910065",
@@ -194,7 +194,7 @@
       "id": "401910068",
       "date": "2026-12-01",
       "label": "Indiana Pacers @ Cleveland Cavaliers",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-02T00:00Z",
       "competition": "regular_season"
     },
@@ -210,7 +210,7 @@
       "id": "401910069",
       "date": "2026-12-01",
       "label": "Memphis Grizzlies @ Philadelphia 76ers",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-02T00:00Z",
       "competition": "regular_season"
     },
