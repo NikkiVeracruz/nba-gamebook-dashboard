@@ -5,7 +5,7 @@
     "2026-12-01",
     "2026-12-02"
   ],
-  "updated_at": "2026-12-02T00:41:25.683844+00:00",
+  "updated_at": "2026-12-02T03:00:50.818764+00:00",
   "games": [
     {
       "id": "401910065",
@@ -186,7 +186,7 @@
       "id": "401910070",
       "date": "2026-12-01",
       "label": "Atlanta Hawks @ Miami Heat",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-02T00:30Z",
       "competition": "regular_season"
     },
@@ -194,15 +194,32 @@
       "id": "401910068",
       "date": "2026-12-01",
       "label": "Indiana Pacers @ Cleveland Cavaliers",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-02T00:00Z",
-      "competition": "regular_season"
+      "away_score": 124,
+      "home_score": 107,
+      "period_scores": {
+        "away": [
+          20,
+          35,
+          38,
+          31
+        ],
+        "home": [
+          31,
+          32,
+          28,
+          16
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261201/20261201_INDCLE_book.pdf"
     },
     {
       "id": "401910073",
       "date": "2026-12-01",
       "label": "LA Clippers @ Phoenix Suns",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-02T02:00Z",
       "competition": "regular_season"
     },
@@ -210,9 +227,26 @@
       "id": "401910069",
       "date": "2026-12-01",
       "label": "Memphis Grizzlies @ Philadelphia 76ers",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-02T00:00Z",
-      "competition": "regular_season"
+      "away_score": 97,
+      "home_score": 103,
+      "period_scores": {
+        "away": [
+          25,
+          33,
+          27,
+          12
+        ],
+        "home": [
+          30,
+          22,
+          28,
+          23
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261201/20261201_MEMPHI_book.pdf"
     },
     {
       "id": "401910074",
@@ -226,7 +260,7 @@
       "id": "401910071",
       "date": "2026-12-01",
       "label": "New York Knicks @ Chicago Bulls",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-02T01:00Z",
       "competition": "regular_season"
     },
@@ -234,7 +268,7 @@
       "id": "401910072",
       "date": "2026-12-01",
       "label": "Toronto Raptors @ Houston Rockets",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-02T01:30Z",
       "competition": "regular_season"
     },
