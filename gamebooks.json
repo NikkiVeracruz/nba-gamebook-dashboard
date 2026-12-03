@@ -5,7 +5,7 @@
     "2026-12-02",
     "2026-12-03"
   ],
-  "updated_at": "2026-12-03T04:10:30.381377+00:00",
+  "updated_at": "2026-12-03T06:27:53.307636+00:00",
   "games": [
     {
       "id": "401910070",
@@ -361,9 +361,26 @@
       "id": "401910084",
       "date": "2026-12-02",
       "label": "Minnesota Timberwolves @ LA Clippers",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-03T03:30Z",
-      "competition": "regular_season"
+      "away_score": 124,
+      "home_score": 122,
+      "period_scores": {
+        "away": [
+          19,
+          31,
+          42,
+          32
+        ],
+        "home": [
+          36,
+          37,
+          26,
+          23
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261202/20261202_MINLAC_book.pdf"
     },
     {
       "id": "401910080",
@@ -419,9 +436,26 @@
       "id": "401910083",
       "date": "2026-12-02",
       "label": "Sacramento Kings @ Phoenix Suns",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-03T02:00Z",
-      "competition": "regular_season"
+      "away_score": 101,
+      "home_score": 116,
+      "period_scores": {
+        "away": [
+          23,
+          24,
+          30,
+          24
+        ],
+        "home": [
+          25,
+          39,
+          30,
+          22
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261202/20261202_SACPHX_book.pdf"
     },
     {
       "id": "401910088",
