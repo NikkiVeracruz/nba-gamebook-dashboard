@@ -1,212 +1,12 @@
 {
-  "window_label": "Dec 01, 2026 – Dec 03, 2026 (ET; 3 AM rollover)",
+  "window_label": "Dec 02, 2026 – Dec 04, 2026 (ET; 3 AM rollover)",
   "window_dates": [
-    "2026-12-01",
     "2026-12-02",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-04"
   ],
-  "updated_at": "2026-12-03T06:27:53.307636+00:00",
+  "updated_at": "2026-12-03T09:10:23.849074+00:00",
   "games": [
-    {
-      "id": "401910070",
-      "date": "2026-12-01",
-      "label": "Atlanta Hawks @ Miami Heat",
-      "status": "Final",
-      "start_time": "2026-12-02T00:30Z",
-      "away_score": 100,
-      "home_score": 105,
-      "period_scores": {
-        "away": [
-          21,
-          34,
-          21,
-          24
-        ],
-        "home": [
-          31,
-          24,
-          25,
-          25
-        ]
-      },
-      "competition": "regular_season",
-      "pdf_url": "https://statsdmz.nba.com/pdfs/20261201/20261201_ATLMIA_book.pdf"
-    },
-    {
-      "id": "401910068",
-      "date": "2026-12-01",
-      "label": "Indiana Pacers @ Cleveland Cavaliers",
-      "status": "Final",
-      "start_time": "2026-12-02T00:00Z",
-      "away_score": 124,
-      "home_score": 107,
-      "period_scores": {
-        "away": [
-          20,
-          35,
-          38,
-          31
-        ],
-        "home": [
-          31,
-          32,
-          28,
-          16
-        ]
-      },
-      "competition": "regular_season",
-      "pdf_url": "https://statsdmz.nba.com/pdfs/20261201/20261201_INDCLE_book.pdf"
-    },
-    {
-      "id": "401910073",
-      "date": "2026-12-01",
-      "label": "LA Clippers @ Phoenix Suns",
-      "status": "Final",
-      "start_time": "2026-12-02T02:00Z",
-      "away_score": 104,
-      "home_score": 94,
-      "period_scores": {
-        "away": [
-          33,
-          22,
-          28,
-          21
-        ],
-        "home": [
-          22,
-          22,
-          28,
-          22
-        ]
-      },
-      "competition": "regular_season",
-      "pdf_url": "https://statsdmz.nba.com/pdfs/20261201/20261201_LACPHX_book.pdf"
-    },
-    {
-      "id": "401910069",
-      "date": "2026-12-01",
-      "label": "Memphis Grizzlies @ Philadelphia 76ers",
-      "status": "Final",
-      "start_time": "2026-12-02T00:00Z",
-      "away_score": 97,
-      "home_score": 103,
-      "period_scores": {
-        "away": [
-          25,
-          33,
-          27,
-          12
-        ],
-        "home": [
-          30,
-          22,
-          28,
-          23
-        ]
-      },
-      "competition": "regular_season",
-      "pdf_url": "https://statsdmz.nba.com/pdfs/20261201/20261201_MEMPHI_book.pdf"
-    },
-    {
-      "id": "401910074",
-      "date": "2026-12-01",
-      "label": "Minnesota Timberwolves @ Portland Trail Blazers",
-      "status": "Final",
-      "start_time": "2026-12-02T04:00Z",
-      "away_score": 113,
-      "home_score": 104,
-      "period_scores": {
-        "away": [
-          21,
-          38,
-          28,
-          26
-        ],
-        "home": [
-          29,
-          30,
-          27,
-          18
-        ]
-      },
-      "competition": "regular_season",
-      "pdf_url": "https://statsdmz.nba.com/pdfs/20261201/20261201_MINPOR_book.pdf"
-    },
-    {
-      "id": "401910071",
-      "date": "2026-12-01",
-      "label": "New York Knicks @ Chicago Bulls",
-      "status": "Final",
-      "start_time": "2026-12-02T01:00Z",
-      "away_score": 117,
-      "home_score": 123,
-      "period_scores": {
-        "away": [
-          31,
-          37,
-          22,
-          27
-        ],
-        "home": [
-          36,
-          26,
-          24,
-          37
-        ]
-      },
-      "competition": "regular_season",
-      "pdf_url": "https://statsdmz.nba.com/pdfs/20261201/20261201_NYKCHI_book.pdf"
-    },
-    {
-      "id": "401910072",
-      "date": "2026-12-01",
-      "label": "Toronto Raptors @ Houston Rockets",
-      "status": "Final",
-      "start_time": "2026-12-02T01:30Z",
-      "away_score": 114,
-      "home_score": 119,
-      "period_scores": {
-        "away": [
-          33,
-          27,
-          23,
-          31
-        ],
-        "home": [
-          32,
-          26,
-          32,
-          29
-        ]
-      },
-      "competition": "regular_season",
-      "pdf_url": "https://statsdmz.nba.com/pdfs/20261201/20261201_TORHOU_book.pdf"
-    },
-    {
-      "id": "401910075",
-      "date": "2026-12-01",
-      "label": "Utah Jazz @ Golden State Warriors",
-      "status": "Final",
-      "start_time": "2026-12-02T03:00Z",
-      "away_score": 114,
-      "home_score": 110,
-      "period_scores": {
-        "away": [
-          18,
-          29,
-          27,
-          40
-        ],
-        "home": [
-          34,
-          26,
-          14,
-          36
-        ]
-      },
-      "competition": "regular_season",
-      "pdf_url": "https://statsdmz.nba.com/pdfs/20261201/20261201_UTAGSW_book.pdf"
-    },
     {
       "id": "401910082",
       "date": "2026-12-02",
@@ -505,6 +305,24 @@
       "status": "Scheduled",
       "start_time": "2026-12-04T00:30Z",
       "competition": "regular_season"
+    },
+    {
+      "id": "401909450",
+      "date": "2026-12-04",
+      "label": "Philadelphia 76ers @ Atlanta Hawks",
+      "status": "Scheduled",
+      "start_time": "2026-12-05T00:00Z",
+      "competition": "nba_cup",
+      "tournament_note": "NBA Cup - Quarterfinals"
+    },
+    {
+      "id": "401909451",
+      "date": "2026-12-04",
+      "label": "San Antonio Spurs @ Dallas Mavericks",
+      "status": "Scheduled",
+      "start_time": "2026-12-05T02:30Z",
+      "competition": "nba_cup",
+      "tournament_note": "NBA Cup - Quarterfinals"
     }
   ]
 }
