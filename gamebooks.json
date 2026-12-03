@@ -5,7 +5,7 @@
     "2026-12-02",
     "2026-12-03"
   ],
-  "updated_at": "2026-12-02T09:53:17.333635+00:00",
+  "updated_at": "2026-12-03T01:32:40.256046+00:00",
   "games": [
     {
       "id": "401910070",
@@ -211,7 +211,7 @@
       "id": "401910082",
       "date": "2026-12-02",
       "label": "Brooklyn Nets @ Oklahoma City Thunder",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-03T01:00Z",
       "competition": "regular_season"
     },
@@ -219,7 +219,7 @@
       "id": "401910078",
       "date": "2026-12-02",
       "label": "Charlotte Hornets @ Boston Celtics",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-03T00:30Z",
       "competition": "regular_season"
     },
@@ -227,7 +227,7 @@
       "id": "401910077",
       "date": "2026-12-02",
       "label": "Denver Nuggets @ Philadelphia 76ers",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-03T00:00Z",
       "competition": "regular_season"
     },
@@ -235,7 +235,7 @@
       "id": "401910085",
       "date": "2026-12-02",
       "label": "Indiana Pacers @ Atlanta Hawks",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-03T01:00Z",
       "competition": "regular_season"
     },
@@ -243,7 +243,7 @@
       "id": "401910081",
       "date": "2026-12-02",
       "label": "Los Angeles Lakers @ New Orleans Pelicans",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-03T01:00Z",
       "competition": "regular_season"
     },
@@ -251,7 +251,7 @@
       "id": "401910076",
       "date": "2026-12-02",
       "label": "Memphis Grizzlies @ Detroit Pistons",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-03T00:00Z",
       "competition": "regular_season"
     },
@@ -267,7 +267,7 @@
       "id": "401910080",
       "date": "2026-12-02",
       "label": "New York Knicks @ Milwaukee Bucks",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-03T01:00Z",
       "competition": "regular_season"
     },
@@ -275,7 +275,7 @@
       "id": "401910079",
       "date": "2026-12-02",
       "label": "Orlando Magic @ Dallas Mavericks",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-03T01:00Z",
       "competition": "regular_season"
     },
@@ -291,7 +291,7 @@
       "id": "401910088",
       "date": "2026-12-02",
       "label": "Toronto Raptors @ San Antonio Spurs",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-03T01:00Z",
       "competition": "regular_season"
     },
