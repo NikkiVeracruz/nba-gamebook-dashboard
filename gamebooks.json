@@ -5,7 +5,7 @@
     "2026-12-03",
     "2026-12-04"
   ],
-  "updated_at": "2026-12-04T01:33:55.529839+00:00",
+  "updated_at": "2026-12-04T03:20:21.288776+00:00",
   "games": [
     {
       "id": "401910082",
@@ -294,7 +294,7 @@
       "id": "401910089",
       "date": "2026-12-03",
       "label": "Utah Jazz @ Portland Trail Blazers",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-04T03:00Z",
       "competition": "regular_season"
     },
@@ -302,9 +302,26 @@
       "id": "401910086",
       "date": "2026-12-03",
       "label": "Washington Wizards @ Miami Heat",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-04T00:30Z",
-      "competition": "regular_season"
+      "away_score": 121,
+      "home_score": 125,
+      "period_scores": {
+        "away": [
+          25,
+          37,
+          26,
+          33
+        ],
+        "home": [
+          28,
+          23,
+          32,
+          42
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261203/20261203_WASMIA_book.pdf"
     },
     {
       "id": "401909450",

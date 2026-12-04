@@ -1,6 +1,31 @@
 {
-  "updated_at": "2026-12-03T06:27:53.373668+00:00",
+  "updated_at": "2026-12-04T03:20:21.345483+00:00",
   "games": [
+    {
+      "id": "401910086",
+      "date": "2026-12-03",
+      "label": "Washington Wizards @ Miami Heat",
+      "status": "Final",
+      "start_time": "2026-12-04T00:30Z",
+      "away_score": 121,
+      "home_score": 125,
+      "period_scores": {
+        "away": [
+          25,
+          37,
+          26,
+          33
+        ],
+        "home": [
+          28,
+          23,
+          32,
+          42
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261203/20261203_WASMIA_book.pdf"
+    },
     {
       "id": "401910088",
       "date": "2026-12-02",
