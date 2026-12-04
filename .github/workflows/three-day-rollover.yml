@@ -34,7 +34,7 @@ jobs:
       - name: Retry unresolved games after rollover
         run: python recover_reports.py NBA recent
       - name: Reject loss of previously archived games and verified official reports
-        run: python tests/archive_integrity_gate.py archive.json
+        run: python tests/archive_integrity_gate.py archive.json --live
       - name: Confirm published feed has exactly the proper three dates
         run: |
           python - <<'PY'
@@ -60,7 +60,7 @@ jobs:
             for attempt in 1 2 3 4; do
               if git push; then exit 0; fi
               git pull --rebase -X theirs origin main
-              python tests/archive_integrity_gate.py archive.json --baseline-ref FETCH_HEAD
+              python tests/archive_integrity_gate.py archive.json --baseline-ref FETCH_HEAD --live
               sleep 2
             done
             echo "Unable to publish NBA rollover safely" >&2
@@ -90,7 +90,7 @@ jobs:
       - name: Retry unresolved games after rollover
         run: python recover_reports.py WNBA recent
       - name: Reject loss of previously archived games and verified official reports
-        run: python tests/archive_integrity_gate.py wnba/archive.json
+        run: python tests/archive_integrity_gate.py wnba/archive.json --live
       - name: Confirm published feed has exactly the proper three dates
         run: |
           python - <<'PY'
@@ -116,7 +116,7 @@ jobs:
             for attempt in 1 2 3 4; do
               if git push; then exit 0; fi
               git pull --rebase -X theirs origin main
-              python tests/archive_integrity_gate.py wnba/archive.json --baseline-ref FETCH_HEAD
+              python tests/archive_integrity_gate.py wnba/archive.json --baseline-ref FETCH_HEAD --live
               sleep 2
             done
             echo "Unable to publish WNBA rollover safely" >&2

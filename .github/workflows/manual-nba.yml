@@ -25,7 +25,7 @@ jobs:
       - name: Record successful scan
         run: python adaptive_monitor.py heartbeat NBA
       - name: Check historical record and report safety
-        run: python tests/archive_integrity_gate.py archive.json
+        run: python tests/archive_integrity_gate.py archive.json --live
       - name: Publish only changed data
         run: |
           if [[ -n "$(git status --porcelain gamebooks.json archive.json pending-games.json nba-poll-status.json)" ]]; then
@@ -36,7 +36,7 @@ jobs:
             for attempt in 1 2 3 4; do
               if git push; then exit 0; fi
               git pull --rebase -X theirs origin main
-              python tests/archive_integrity_gate.py archive.json --baseline-ref FETCH_HEAD
+              python tests/archive_integrity_gate.py archive.json --baseline-ref FETCH_HEAD --live
             done
             exit 1
           fi
