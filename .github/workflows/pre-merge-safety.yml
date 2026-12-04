@@ -25,10 +25,14 @@ jobs:
         run: python -m pip install -r requirements.txt
       - name: Ensure production monitor code compiles
         run: python -m py_compile archive.py forward_only.py monitor.py pending_reports.py adaptive_monitor.py recover_reports.py
+      - name: Test shared adaptive monitoring behavior
+        run: python -m unittest discover -s tests -p 'test_adaptive_monitor.py' -v
       - name: Pending-report recovery regression tests
         run: python -m unittest discover -s tests -p 'test_pending_reports.py' -v
       - name: Preserve complete-report forward-only retention
         run: python -m unittest discover -s tests -p 'test_forward_only.py' -v
+      - name: Test current-feed, pending-queue, and report replacement publication gates
+        run: python -m unittest discover -s tests -p 'test_archive_integrity_gate.py' -v
       - name: Preserve archive integrity safeguards
         run: python -m unittest discover -s tests -p 'test_archive_safety.py' -v
       - name: NBA, WNBA and rolling-window safety tests

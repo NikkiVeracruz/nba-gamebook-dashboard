@@ -7,6 +7,7 @@ the monitor via the GitHub Actions API, with a separate manual escape hatch.
 import argparse
 import json
 import os
+import re
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -58,6 +59,9 @@ def reports_missing(game, league):
     if league in ("NBA", "WNBA"):
         return not game.get("pdf_url")
     if league == "NHL":
+        # The official type 09 IDs are international events, without NHL club reports.
+        if game.get("competition") == "international_hockey" or re.fullmatch(r"\d{4}09\d{4}", str(game.get("id", ""))):
+            return False
         return not (game.get("gs_url") and game.get("es_url"))
     return not ((game.get("box_url") or game.get("boxscore_url")) and
                 (game.get("plays_url") or game.get("play_url") or

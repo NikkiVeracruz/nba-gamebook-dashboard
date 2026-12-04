@@ -38,12 +38,56 @@ class ArchiveGateTests(unittest.TestCase):
             verify_change({"games": [entry("1", "https://example.org/book.pdf")]},
                           {"games": [entry("1")]})
 
-    def test_verified_link_replacement_is_permitted(self):
-        self.assertEqual(
-            verify_change({"games": [entry("1", "https://a.example/book.pdf")]},
-                          {"games": [entry("1", "https://b.example/book.pdf")]}),
-            (1, 1),
-        )
+    def test_changed_link_requires_verification(self):
+        from unittest.mock import Mock
+
+        old = {"games": [entry("1", "https://example.org/old.pdf")]}
+        replacement = entry("1", "https://example.org/new.pdf")
+        new = {"games": [replacement]}
+        with self.assertRaisesRegex(ArchiveIntegrityError, "cannot verify replacement"):
+            verify_change(old, new)
+        verifier = Mock(return_value=False)
+        with self.assertRaisesRegex(ArchiveIntegrityError, "cannot verify replacement"):
+            verify_change(old, new, verify_replacement=verifier)
+        verifier.assert_called_once_with(replacement, "pdf_url", replacement["pdf_url"])
+        verifier.return_value = True
+        self.assertEqual(verify_change(old, new, verify_replacement=verifier), (1, 1))
+
+    def test_unchanged_links_never_require_a_new_request(self):
+        from unittest.mock import Mock
+
+        old = {"games": [entry("1", "https://example.org/old.pdf")]}
+        verifier = Mock()
+        self.assertEqual(verify_change(old, old, verify_replacement=verifier), (1, 1))
+        verifier.assert_not_called()
+
+    def test_live_retry_rejects_duplicate_rows_even_with_safe_archive(self):
+        from unittest.mock import patch
+        import archive_integrity_gate as gate
+
+        path = "archive.json"
+        existing = {"games": [entry("1")]}
+        duplicated = {"games": [entry("1"), entry("1")]}
+        with patch.object(gate, "baseline_json", return_value=existing), \
+             patch.object(gate, "load_payload", side_effect=[existing, duplicated]):
+            with self.assertRaisesRegex(ArchiveIntegrityError, "duplicate game identity"):
+                gate.main(path, "FETCH_HEAD", live=True)
+
+    def test_pending_queue_validation_is_part_of_the_live_gate(self):
+        from unittest.mock import patch
+        from forward_only import ARCHIVES
+        import archive_integrity_gate as gate
+
+        league = ARCHIVES["archive.json"]["league"]
+        game = {"slug": "bears-at-lions-2026-reg-12", "date": "2026-11-26",
+                "label": "Bears at Lions"} if league == "NFL" else entry("1")
+        current = {"games": [game]}
+        target = "nfl_pending.pending_games" if league == "NFL" else "pending_reports.read_queue"
+        with patch.object(gate, "load_payload", return_value=current), \
+             patch.object(gate, "baseline_json", return_value=current), \
+             patch(target, side_effect=ValueError("bad queue")):
+            with self.assertRaisesRegex(ValueError, "bad queue"):
+                gate.validate_live("archive.json", "HEAD", None)
 
     def test_invalid_candidate_blocked(self):
         with self.assertRaises(ArchiveIntegrityError):
