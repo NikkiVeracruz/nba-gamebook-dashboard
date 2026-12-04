@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T03:20:21.345483+00:00",
+  "updated_at": "2026-12-04T04:41:47.756799+00:00",
   "games": [
     {
       "id": "401910086",
@@ -25,6 +25,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261203/20261203_WASMIA_book.pdf"
+    },
+    {
+      "id": "401910087",
+      "date": "2026-12-03",
+      "label": "Cleveland Cavaliers @ Chicago Bulls",
+      "status": "Final",
+      "start_time": "2026-12-04T01:00Z",
+      "away_score": 116,
+      "home_score": 104,
+      "period_scores": {
+        "away": [
+          26,
+          32,
+          27,
+          31
+        ],
+        "home": [
+          23,
+          31,
+          24,
+          26
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261203/20261203_CLECHI_book.pdf"
     },
     {
       "id": "401910088",
