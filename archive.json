@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T04:41:47.756799+00:00",
+  "updated_at": "2026-12-04T05:44:33.871515+00:00",
   "games": [
     {
       "id": "401910086",
@@ -25,6 +25,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261203/20261203_WASMIA_book.pdf"
+    },
+    {
+      "id": "401910089",
+      "date": "2026-12-03",
+      "label": "Utah Jazz @ Portland Trail Blazers",
+      "status": "Final",
+      "start_time": "2026-12-04T03:00Z",
+      "away_score": 109,
+      "home_score": 118,
+      "period_scores": {
+        "away": [
+          23,
+          29,
+          24,
+          33
+        ],
+        "home": [
+          13,
+          40,
+          33,
+          32
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261203/20261203_UTAPOR_book.pdf"
     },
     {
       "id": "401910087",
