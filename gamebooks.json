@@ -5,7 +5,7 @@
     "2026-12-04",
     "2026-12-05"
   ],
-  "updated_at": "2026-12-05T03:42:03.965616+00:00",
+  "updated_at": "2026-12-05T05:35:53.367212+00:00",
   "games": [
     {
       "id": "401910087",
@@ -112,10 +112,27 @@
       "id": "401909451",
       "date": "2026-12-04",
       "label": "San Antonio Spurs @ Dallas Mavericks",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-05T02:30Z",
+      "away_score": 129,
+      "home_score": 122,
+      "period_scores": {
+        "away": [
+          34,
+          29,
+          37,
+          29
+        ],
+        "home": [
+          33,
+          15,
+          38,
+          36
+        ]
+      },
       "competition": "nba_cup",
-      "tournament_note": "NBA Cup - Quarterfinals"
+      "tournament_note": "NBA Cup - Quarterfinals",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261204/20261204_SASDAL_book.pdf"
     },
     {
       "id": "401909452",
