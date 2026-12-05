@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-04T05:44:33.871515+00:00",
+  "updated_at": "2026-12-05T02:42:29.231514+00:00",
   "games": [
+    {
+      "id": "401909450",
+      "date": "2026-12-04",
+      "label": "Philadelphia 76ers @ Atlanta Hawks",
+      "status": "Final",
+      "start_time": "2026-12-05T00:00Z",
+      "away_score": 98,
+      "home_score": 107,
+      "period_scores": {
+        "away": [
+          28,
+          31,
+          23,
+          16
+        ],
+        "home": [
+          28,
+          23,
+          26,
+          30
+        ]
+      },
+      "competition": "nba_cup",
+      "tournament_note": "NBA Cup - Quarterfinals",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261204/20261204_PHIATL_book.pdf"
+    },
     {
       "id": "401910086",
       "date": "2026-12-03",
