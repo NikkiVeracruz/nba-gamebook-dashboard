@@ -5,7 +5,7 @@
     "2026-12-05",
     "2026-12-06"
   ],
-  "updated_at": "2026-12-06T01:40:31.755714+00:00",
+  "updated_at": "2026-12-06T02:37:13.846505+00:00",
   "games": [
     {
       "id": "401909450",
@@ -63,7 +63,7 @@
       "id": "401909452",
       "date": "2026-12-05",
       "label": "Boston Celtics @ Detroit Pistons",
-      "status": "Halftime",
+      "status": "In Progress",
       "start_time": "2026-12-06T00:30Z",
       "competition": "nba_cup",
       "tournament_note": "NBA Cup - Quarterfinals"
