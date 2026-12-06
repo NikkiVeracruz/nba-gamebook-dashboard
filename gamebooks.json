@@ -5,7 +5,7 @@
     "2026-12-06",
     "2026-12-07"
   ],
-  "updated_at": "2026-12-06T08:37:31.319301+00:00",
+  "updated_at": "2026-12-06T21:09:41.619790+00:00",
   "games": [
     {
       "id": "401909452",
@@ -95,7 +95,7 @@
       "id": "401937096",
       "date": "2026-12-06",
       "label": "Phoenix Suns @ Houston Rockets",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-06T20:30Z",
       "competition": "regular_season"
     },
