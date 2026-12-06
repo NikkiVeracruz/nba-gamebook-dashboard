@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-06T03:34:00.278541+00:00",
+  "updated_at": "2026-12-06T05:36:33.777992+00:00",
   "games": [
+    {
+      "id": "401909453",
+      "date": "2026-12-05",
+      "label": "Memphis Grizzlies @ Portland Trail Blazers",
+      "status": "Final",
+      "start_time": "2026-12-06T03:00Z",
+      "away_score": 102,
+      "home_score": 88,
+      "period_scores": {
+        "away": [
+          19,
+          32,
+          23,
+          28
+        ],
+        "home": [
+          23,
+          19,
+          18,
+          28
+        ]
+      },
+      "competition": "nba_cup",
+      "tournament_note": "NBA Cup - Quarterfinals",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261205/20261205_MEMPOR_book.pdf"
+    },
     {
       "id": "401909452",
       "date": "2026-12-05",
