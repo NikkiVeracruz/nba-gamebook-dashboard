@@ -1,64 +1,12 @@
 {
-  "window_label": "Dec 04, 2026 – Dec 06, 2026 (ET; 3 AM rollover)",
+  "window_label": "Dec 05, 2026 – Dec 07, 2026 (ET; 3 AM rollover)",
   "window_dates": [
-    "2026-12-04",
     "2026-12-05",
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-07"
   ],
-  "updated_at": "2026-12-06T05:36:33.723147+00:00",
+  "updated_at": "2026-12-06T08:37:31.319301+00:00",
   "games": [
-    {
-      "id": "401909450",
-      "date": "2026-12-04",
-      "label": "Philadelphia 76ers @ Atlanta Hawks",
-      "status": "Final",
-      "start_time": "2026-12-05T00:00Z",
-      "away_score": 98,
-      "home_score": 107,
-      "period_scores": {
-        "away": [
-          28,
-          31,
-          23,
-          16
-        ],
-        "home": [
-          28,
-          23,
-          26,
-          30
-        ]
-      },
-      "competition": "nba_cup",
-      "tournament_note": "NBA Cup - Quarterfinals",
-      "pdf_url": "https://statsdmz.nba.com/pdfs/20261204/20261204_PHIATL_book.pdf"
-    },
-    {
-      "id": "401909451",
-      "date": "2026-12-04",
-      "label": "San Antonio Spurs @ Dallas Mavericks",
-      "status": "Final",
-      "start_time": "2026-12-05T02:30Z",
-      "away_score": 129,
-      "home_score": 122,
-      "period_scores": {
-        "away": [
-          34,
-          29,
-          37,
-          29
-        ],
-        "home": [
-          33,
-          15,
-          38,
-          36
-        ]
-      },
-      "competition": "nba_cup",
-      "tournament_note": "NBA Cup - Quarterfinals",
-      "pdf_url": "https://statsdmz.nba.com/pdfs/20261204/20261204_SASDAL_book.pdf"
-    },
     {
       "id": "401909452",
       "date": "2026-12-05",
@@ -165,6 +113,38 @@
       "label": "Washington Wizards @ New York Knicks",
       "status": "Scheduled",
       "start_time": "2026-12-06T23:00Z",
+      "competition": "regular_season"
+    },
+    {
+      "id": "401937105",
+      "date": "2026-12-07",
+      "label": "Brooklyn Nets @ Chicago Bulls",
+      "status": "Scheduled",
+      "start_time": "2026-12-08T01:00Z",
+      "competition": "regular_season"
+    },
+    {
+      "id": "401937104",
+      "date": "2026-12-07",
+      "label": "Charlotte Hornets @ Toronto Raptors",
+      "status": "Scheduled",
+      "start_time": "2026-12-08T00:30Z",
+      "competition": "regular_season"
+    },
+    {
+      "id": "401937106",
+      "date": "2026-12-07",
+      "label": "Golden State Warriors @ New Orleans Pelicans",
+      "status": "Scheduled",
+      "start_time": "2026-12-08T01:00Z",
+      "competition": "regular_season"
+    },
+    {
+      "id": "401937103",
+      "date": "2026-12-07",
+      "label": "Miami Heat @ Indiana Pacers",
+      "status": "Scheduled",
+      "start_time": "2026-12-08T00:00Z",
       "competition": "regular_season"
     }
   ]
