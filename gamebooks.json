@@ -5,7 +5,7 @@
     "2026-12-06",
     "2026-12-07"
   ],
-  "updated_at": "2026-12-06T22:35:18.112814+00:00",
+  "updated_at": "2026-12-06T23:22:30.468122+00:00",
   "games": [
     {
       "id": "401909452",
@@ -79,7 +79,7 @@
       "id": "401937097",
       "date": "2026-12-06",
       "label": "Milwaukee Bucks @ Utah Jazz",
-      "status": "In Progress",
+      "status": "Halftime",
       "start_time": "2026-12-06T22:00Z",
       "competition": "regular_season"
     },
@@ -87,7 +87,7 @@
       "id": "401937098",
       "date": "2026-12-06",
       "label": "Orlando Magic @ Cleveland Cavaliers",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-06T23:00Z",
       "competition": "regular_season"
     },
@@ -95,9 +95,26 @@
       "id": "401937096",
       "date": "2026-12-06",
       "label": "Phoenix Suns @ Houston Rockets",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-06T20:30Z",
-      "competition": "regular_season"
+      "away_score": 110,
+      "home_score": 121,
+      "period_scores": {
+        "away": [
+          25,
+          26,
+          26,
+          33
+        ],
+        "home": [
+          31,
+          41,
+          22,
+          27
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261206/20261206_PHXHOU_book.pdf"
     },
     {
       "id": "401937102",
@@ -111,7 +128,7 @@
       "id": "401937099",
       "date": "2026-12-06",
       "label": "Washington Wizards @ New York Knicks",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-06T23:00Z",
       "competition": "regular_season"
     },

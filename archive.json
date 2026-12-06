@@ -1,6 +1,31 @@
 {
-  "updated_at": "2026-12-06T05:36:33.777992+00:00",
+  "updated_at": "2026-12-06T23:22:30.532426+00:00",
   "games": [
+    {
+      "id": "401937096",
+      "date": "2026-12-06",
+      "label": "Phoenix Suns @ Houston Rockets",
+      "status": "Final",
+      "start_time": "2026-12-06T20:30Z",
+      "away_score": 110,
+      "home_score": 121,
+      "period_scores": {
+        "away": [
+          25,
+          26,
+          26,
+          33
+        ],
+        "home": [
+          31,
+          41,
+          22,
+          27
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261206/20261206_PHXHOU_book.pdf"
+    },
     {
       "id": "401909453",
       "date": "2026-12-05",
