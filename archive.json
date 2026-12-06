@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-05T05:35:53.422468+00:00",
+  "updated_at": "2026-12-06T03:34:00.278541+00:00",
   "games": [
+    {
+      "id": "401909452",
+      "date": "2026-12-05",
+      "label": "Boston Celtics @ Detroit Pistons",
+      "status": "Final",
+      "start_time": "2026-12-06T00:30Z",
+      "away_score": 117,
+      "home_score": 103,
+      "period_scores": {
+        "away": [
+          25,
+          26,
+          38,
+          28
+        ],
+        "home": [
+          28,
+          31,
+          23,
+          21
+        ]
+      },
+      "competition": "nba_cup",
+      "tournament_note": "NBA Cup - Quarterfinals",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261205/20261205_BOSDET_book.pdf"
+    },
     {
       "id": "401909451",
       "date": "2026-12-04",
