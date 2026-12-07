@@ -5,7 +5,7 @@
     "2026-12-06",
     "2026-12-07"
   ],
-  "updated_at": "2026-12-07T00:06:40.019135+00:00",
+  "updated_at": "2026-12-07T01:16:16.294708+00:00",
   "games": [
     {
       "id": "401909452",
@@ -63,7 +63,7 @@
       "id": "401937100",
       "date": "2026-12-06",
       "label": "LA Clippers @ Minnesota Timberwolves",
-      "status": "Scheduled",
+      "status": "Halftime",
       "start_time": "2026-12-07T00:00Z",
       "competition": "regular_season"
     },
@@ -71,7 +71,7 @@
       "id": "401937101",
       "date": "2026-12-06",
       "label": "Los Angeles Lakers @ Oklahoma City Thunder",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-07T00:00Z",
       "competition": "regular_season"
     },
@@ -79,15 +79,32 @@
       "id": "401937097",
       "date": "2026-12-06",
       "label": "Milwaukee Bucks @ Utah Jazz",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-06T22:00Z",
-      "competition": "regular_season"
+      "away_score": 109,
+      "home_score": 136,
+      "period_scores": {
+        "away": [
+          32,
+          27,
+          24,
+          26
+        ],
+        "home": [
+          30,
+          32,
+          30,
+          44
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261206/20261206_MILUTA_book.pdf"
     },
     {
       "id": "401937098",
       "date": "2026-12-06",
       "label": "Orlando Magic @ Cleveland Cavaliers",
-      "status": "Halftime",
+      "status": "In Progress",
       "start_time": "2026-12-06T23:00Z",
       "competition": "regular_season"
     },
