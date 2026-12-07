@@ -1,6 +1,31 @@
 {
-  "updated_at": "2026-12-07T01:16:16.350763+00:00",
+  "updated_at": "2026-12-07T02:28:42.479546+00:00",
   "games": [
+    {
+      "id": "401937099",
+      "date": "2026-12-06",
+      "label": "Washington Wizards @ New York Knicks",
+      "status": "Final",
+      "start_time": "2026-12-06T23:00Z",
+      "away_score": 115,
+      "home_score": 112,
+      "period_scores": {
+        "away": [
+          29,
+          26,
+          32,
+          28
+        ],
+        "home": [
+          25,
+          31,
+          27,
+          29
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261206/20261206_WASNYK_book.pdf"
+    },
     {
       "id": "401937096",
       "date": "2026-12-06",
@@ -27,6 +52,31 @@
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261206/20261206_PHXHOU_book.pdf"
     },
     {
+      "id": "401937098",
+      "date": "2026-12-06",
+      "label": "Orlando Magic @ Cleveland Cavaliers",
+      "status": "Final",
+      "start_time": "2026-12-06T23:00Z",
+      "away_score": 118,
+      "home_score": 105,
+      "period_scores": {
+        "away": [
+          18,
+          29,
+          31,
+          40
+        ],
+        "home": [
+          21,
+          22,
+          29,
+          33
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261206/20261206_ORLCLE_book.pdf"
+    },
+    {
       "id": "401937097",
       "date": "2026-12-06",
       "label": "Milwaukee Bucks @ Utah Jazz",
@@ -50,6 +100,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261206/20261206_MILUTA_book.pdf"
+    },
+    {
+      "id": "401937101",
+      "date": "2026-12-06",
+      "label": "Los Angeles Lakers @ Oklahoma City Thunder",
+      "status": "Final",
+      "start_time": "2026-12-07T00:00Z",
+      "away_score": 117,
+      "home_score": 113,
+      "period_scores": {
+        "away": [
+          34,
+          27,
+          23,
+          33
+        ],
+        "home": [
+          38,
+          20,
+          28,
+          27
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261206/20261206_LALOKC_book.pdf"
     },
     {
       "id": "401909453",
