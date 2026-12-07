@@ -5,7 +5,7 @@
     "2026-12-06",
     "2026-12-07"
   ],
-  "updated_at": "2026-12-06T23:22:30.468122+00:00",
+  "updated_at": "2026-12-07T00:06:40.019135+00:00",
   "games": [
     {
       "id": "401909452",
@@ -79,7 +79,7 @@
       "id": "401937097",
       "date": "2026-12-06",
       "label": "Milwaukee Bucks @ Utah Jazz",
-      "status": "Halftime",
+      "status": "In Progress",
       "start_time": "2026-12-06T22:00Z",
       "competition": "regular_season"
     },
@@ -87,7 +87,7 @@
       "id": "401937098",
       "date": "2026-12-06",
       "label": "Orlando Magic @ Cleveland Cavaliers",
-      "status": "In Progress",
+      "status": "Halftime",
       "start_time": "2026-12-06T23:00Z",
       "competition": "regular_season"
     },
