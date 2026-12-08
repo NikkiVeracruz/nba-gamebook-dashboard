@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T03:39:01.518362+00:00",
+  "updated_at": "2026-12-08T04:41:05.041613+00:00",
   "games": [
     {
       "id": "401937103",
@@ -25,6 +25,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261207/20261207_MIAIND_book.pdf"
+    },
+    {
+      "id": "401937106",
+      "date": "2026-12-07",
+      "label": "Golden State Warriors @ New Orleans Pelicans",
+      "status": "Final",
+      "start_time": "2026-12-08T01:00Z",
+      "away_score": 120,
+      "home_score": 119,
+      "period_scores": {
+        "away": [
+          23,
+          33,
+          35,
+          29
+        ],
+        "home": [
+          20,
+          34,
+          33,
+          32
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261207/20261207_GSWNOP_book.pdf"
     },
     {
       "id": "401937104",
