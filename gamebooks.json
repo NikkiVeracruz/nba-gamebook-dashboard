@@ -5,7 +5,7 @@
     "2026-12-07",
     "2026-12-08"
   ],
-  "updated_at": "2026-12-08T00:12:41.955353+00:00",
+  "updated_at": "2026-12-08T01:28:39.450353+00:00",
   "games": [
     {
       "id": "401937100",
@@ -186,7 +186,7 @@
       "id": "401937105",
       "date": "2026-12-07",
       "label": "Brooklyn Nets @ Chicago Bulls",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-08T01:00Z",
       "competition": "regular_season"
     },
@@ -194,7 +194,7 @@
       "id": "401937104",
       "date": "2026-12-07",
       "label": "Charlotte Hornets @ Toronto Raptors",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-08T00:30Z",
       "competition": "regular_season"
     },
@@ -202,7 +202,7 @@
       "id": "401937106",
       "date": "2026-12-07",
       "label": "Golden State Warriors @ New Orleans Pelicans",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-08T01:00Z",
       "competition": "regular_season"
     },
