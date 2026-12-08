@@ -5,7 +5,7 @@
     "2026-12-07",
     "2026-12-08"
   ],
-  "updated_at": "2026-12-08T02:36:42.442522+00:00",
+  "updated_at": "2026-12-08T03:39:01.455439+00:00",
   "games": [
     {
       "id": "401937100",
@@ -186,17 +186,51 @@
       "id": "401937105",
       "date": "2026-12-07",
       "label": "Brooklyn Nets @ Chicago Bulls",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-08T01:00Z",
-      "competition": "regular_season"
+      "away_score": 118,
+      "home_score": 91,
+      "period_scores": {
+        "away": [
+          38,
+          25,
+          35,
+          20
+        ],
+        "home": [
+          27,
+          26,
+          14,
+          24
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261207/20261207_BKNCHI_book.pdf"
     },
     {
       "id": "401937104",
       "date": "2026-12-07",
       "label": "Charlotte Hornets @ Toronto Raptors",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-08T00:30Z",
-      "competition": "regular_season"
+      "away_score": 111,
+      "home_score": 117,
+      "period_scores": {
+        "away": [
+          23,
+          30,
+          30,
+          28
+        ],
+        "home": [
+          26,
+          35,
+          22,
+          34
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261207/20261207_CHATOR_book.pdf"
     },
     {
       "id": "401937106",
@@ -228,7 +262,8 @@
           25
         ]
       },
-      "competition": "regular_season"
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261207/20261207_MIAIND_book.pdf"
     },
     {
       "id": "401937079",

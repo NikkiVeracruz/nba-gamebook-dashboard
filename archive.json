@@ -1,6 +1,81 @@
 {
-  "updated_at": "2026-12-07T04:49:33.342820+00:00",
+  "updated_at": "2026-12-08T03:39:01.518362+00:00",
   "games": [
+    {
+      "id": "401937103",
+      "date": "2026-12-07",
+      "label": "Miami Heat @ Indiana Pacers",
+      "status": "Final",
+      "start_time": "2026-12-08T00:00Z",
+      "away_score": 110,
+      "home_score": 138,
+      "period_scores": {
+        "away": [
+          34,
+          36,
+          24,
+          16
+        ],
+        "home": [
+          33,
+          41,
+          39,
+          25
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261207/20261207_MIAIND_book.pdf"
+    },
+    {
+      "id": "401937104",
+      "date": "2026-12-07",
+      "label": "Charlotte Hornets @ Toronto Raptors",
+      "status": "Final",
+      "start_time": "2026-12-08T00:30Z",
+      "away_score": 111,
+      "home_score": 117,
+      "period_scores": {
+        "away": [
+          23,
+          30,
+          30,
+          28
+        ],
+        "home": [
+          26,
+          35,
+          22,
+          34
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261207/20261207_CHATOR_book.pdf"
+    },
+    {
+      "id": "401937105",
+      "date": "2026-12-07",
+      "label": "Brooklyn Nets @ Chicago Bulls",
+      "status": "Final",
+      "start_time": "2026-12-08T01:00Z",
+      "away_score": 118,
+      "home_score": 91,
+      "period_scores": {
+        "away": [
+          38,
+          25,
+          35,
+          20
+        ],
+        "home": [
+          27,
+          26,
+          14,
+          24
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261207/20261207_BKNCHI_book.pdf"
+    },
     {
       "id": "401937099",
       "date": "2026-12-06",
