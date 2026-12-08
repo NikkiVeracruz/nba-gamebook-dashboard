@@ -5,7 +5,7 @@
     "2026-12-07",
     "2026-12-08"
   ],
-  "updated_at": "2026-12-08T01:28:39.450353+00:00",
+  "updated_at": "2026-12-08T02:36:42.442522+00:00",
   "games": [
     {
       "id": "401937100",
@@ -210,8 +210,24 @@
       "id": "401937103",
       "date": "2026-12-07",
       "label": "Miami Heat @ Indiana Pacers",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-08T00:00Z",
+      "away_score": 110,
+      "home_score": 138,
+      "period_scores": {
+        "away": [
+          34,
+          36,
+          24,
+          16
+        ],
+        "home": [
+          33,
+          41,
+          39,
+          25
+        ]
+      },
       "competition": "regular_season"
     },
     {
