@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-08T04:41:05.041613+00:00",
+  "updated_at": "2026-12-09T02:52:07.869711+00:00",
   "games": [
+    {
+      "id": "401937079",
+      "date": "2026-12-08",
+      "label": "Boston Celtics @ Atlanta Hawks",
+      "status": "Final",
+      "start_time": "2026-12-09T00:00Z",
+      "away_score": 111,
+      "home_score": 97,
+      "period_scores": {
+        "away": [
+          32,
+          30,
+          27,
+          22
+        ],
+        "home": [
+          23,
+          22,
+          38,
+          14
+        ]
+      },
+      "competition": "nba_cup",
+      "tournament_note": "NBA Cup - Semifinals",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261208/20261208_BOSATL_book.pdf"
+    },
     {
       "id": "401937103",
       "date": "2026-12-07",
