@@ -5,7 +5,7 @@
     "2026-12-08",
     "2026-12-09"
   ],
-  "updated_at": "2026-12-08T08:58:44.679647+00:00",
+  "updated_at": "2026-12-09T00:18:01.466907+00:00",
   "games": [
     {
       "id": "401937105",
@@ -111,7 +111,7 @@
       "id": "401937079",
       "date": "2026-12-08",
       "label": "Boston Celtics @ Atlanta Hawks",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-09T00:00Z",
       "competition": "nba_cup",
       "tournament_note": "NBA Cup - Semifinals"
