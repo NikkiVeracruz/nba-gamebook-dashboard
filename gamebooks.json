@@ -1,64 +1,12 @@
 {
-  "window_label": "Dec 08, 2026 – Dec 10, 2026 (ET; 3 AM rollover)",
+  "window_label": "Dec 09, 2026 – Dec 11, 2026 (ET; 3 AM rollover)",
   "window_dates": [
-    "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
   ],
-  "updated_at": "2026-12-09T09:51:24.817813+00:00",
+  "updated_at": "2026-12-10T09:00:00.993436+00:00",
   "games": [
-    {
-      "id": "401937079",
-      "date": "2026-12-08",
-      "label": "Boston Celtics @ Atlanta Hawks",
-      "status": "Final",
-      "start_time": "2026-12-09T00:00Z",
-      "away_score": 111,
-      "home_score": 97,
-      "period_scores": {
-        "away": [
-          32,
-          30,
-          27,
-          22
-        ],
-        "home": [
-          23,
-          22,
-          38,
-          14
-        ]
-      },
-      "competition": "nba_cup",
-      "tournament_note": "NBA Cup - Semifinals",
-      "pdf_url": "https://statsdmz.nba.com/pdfs/20261208/20261208_BOSATL_book.pdf"
-    },
-    {
-      "id": "401937080",
-      "date": "2026-12-08",
-      "label": "San Antonio Spurs @ Memphis Grizzlies",
-      "status": "Final",
-      "start_time": "2026-12-09T02:30Z",
-      "away_score": 109,
-      "home_score": 91,
-      "period_scores": {
-        "away": [
-          28,
-          34,
-          26,
-          21
-        ],
-        "home": [
-          19,
-          30,
-          21,
-          21
-        ]
-      },
-      "competition": "nba_cup",
-      "tournament_note": "NBA Cup - Semifinals",
-      "pdf_url": "https://statsdmz.nba.com/pdfs/20261208/20261208_SASMEM_book.pdf"
-    },
     {
       "id": "401937108",
       "date": "2026-12-10",
@@ -162,6 +110,18 @@
       "status": "Scheduled",
       "start_time": "2026-12-11T03:00Z",
       "competition": "regular_season"
+    },
+    {
+      "id": "401909456",
+      "date": "2026-12-11",
+      "label": "San Antonio Spurs @ Boston Celtics",
+      "status": "Scheduled",
+      "start_time": "2026-12-12T01:00Z",
+      "neutral_site": true,
+      "venue_name": "Hinkle Fieldhouse",
+      "venue_city": "Indianapolis",
+      "competition": "nba_cup",
+      "tournament_note": "NBA Cup Championship"
     }
   ]
 }
