@@ -1,11 +1,11 @@
 {
-  "window_label": "Dec 09, 2026 – Dec 11, 2026 (ET; 3 AM rollover)",
+  "window_label": "Dec 10, 2026 – Dec 12, 2026 (ET; 3 AM rollover)",
   "window_dates": [
-    "2026-12-09",
     "2026-12-10",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-12"
   ],
-  "updated_at": "2026-12-11T06:03:33.994686+00:00",
+  "updated_at": "2026-12-11T09:16:45.201808+00:00",
   "games": [
     {
       "id": "401937108",
@@ -346,6 +346,70 @@
       "venue_city": "Indianapolis",
       "competition": "nba_cup",
       "tournament_note": "NBA Cup Championship"
+    },
+    {
+      "id": "401910097",
+      "date": "2026-12-12",
+      "label": "Atlanta Hawks @ Portland Trail Blazers",
+      "status": "Scheduled",
+      "start_time": "2026-12-13T03:00Z",
+      "competition": "regular_season"
+    },
+    {
+      "id": "401910091",
+      "date": "2026-12-12",
+      "label": "Charlotte Hornets @ Washington Wizards",
+      "status": "Scheduled",
+      "start_time": "2026-12-13T00:00Z",
+      "competition": "regular_season"
+    },
+    {
+      "id": "401910096",
+      "date": "2026-12-12",
+      "label": "Denver Nuggets @ Utah Jazz",
+      "status": "Scheduled",
+      "start_time": "2026-12-13T02:30Z",
+      "competition": "regular_season"
+    },
+    {
+      "id": "401910093",
+      "date": "2026-12-12",
+      "label": "Golden State Warriors @ Cleveland Cavaliers",
+      "status": "Scheduled",
+      "start_time": "2026-12-13T01:00Z",
+      "competition": "regular_season"
+    },
+    {
+      "id": "401910090",
+      "date": "2026-12-12",
+      "label": "Milwaukee Bucks @ Memphis Grizzlies",
+      "status": "Scheduled",
+      "start_time": "2026-12-12T22:00Z",
+      "competition": "regular_season"
+    },
+    {
+      "id": "401910095",
+      "date": "2026-12-12",
+      "label": "Minnesota Timberwolves @ Phoenix Suns",
+      "status": "Scheduled",
+      "start_time": "2026-12-13T02:00Z",
+      "competition": "regular_season"
+    },
+    {
+      "id": "401910094",
+      "date": "2026-12-12",
+      "label": "New York Knicks @ Miami Heat",
+      "status": "Scheduled",
+      "start_time": "2026-12-13T01:30Z",
+      "competition": "regular_season"
+    },
+    {
+      "id": "401910092",
+      "date": "2026-12-12",
+      "label": "Orlando Magic @ Philadelphia 76ers",
+      "status": "Scheduled",
+      "start_time": "2026-12-13T00:30Z",
+      "competition": "regular_season"
     }
   ]
 }
