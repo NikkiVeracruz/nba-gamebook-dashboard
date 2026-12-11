@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T03:58:05.898305+00:00",
+  "updated_at": "2026-12-11T05:38:17.666132+00:00",
   "games": [
     {
       "id": "401937112",
@@ -50,6 +50,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261210/20261210_PORDAL_book.pdf"
+    },
+    {
+      "id": "401937113",
+      "date": "2026-12-10",
+      "label": "Oklahoma City Thunder @ Phoenix Suns",
+      "status": "Final",
+      "start_time": "2026-12-11T02:00Z",
+      "away_score": 123,
+      "home_score": 104,
+      "period_scores": {
+        "away": [
+          33,
+          26,
+          31,
+          33
+        ],
+        "home": [
+          29,
+          28,
+          21,
+          26
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261210/20261210_OKCPHX_book.pdf"
     },
     {
       "id": "401937107",
@@ -105,6 +130,31 @@
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261210/20261210_NOPBKN_book.pdf"
     },
     {
+      "id": "401937116",
+      "date": "2026-12-10",
+      "label": "Minnesota Timberwolves @ Sacramento Kings",
+      "status": "Final",
+      "start_time": "2026-12-11T03:00Z",
+      "away_score": 106,
+      "home_score": 109,
+      "period_scores": {
+        "away": [
+          22,
+          30,
+          29,
+          25
+        ],
+        "home": [
+          24,
+          26,
+          23,
+          36
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261210/20261210_MINSAC_book.pdf"
+    },
+    {
       "id": "401937109",
       "date": "2026-12-10",
       "label": "Indiana Pacers @ Washington Wizards",
@@ -153,6 +203,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261210/20261210_DETPHI_book.pdf"
+    },
+    {
+      "id": "401937114",
+      "date": "2026-12-10",
+      "label": "Denver Nuggets @ Golden State Warriors",
+      "status": "Final",
+      "start_time": "2026-12-11T03:00Z",
+      "away_score": 117,
+      "home_score": 142,
+      "period_scores": {
+        "away": [
+          26,
+          29,
+          31,
+          31
+        ],
+        "home": [
+          35,
+          26,
+          38,
+          43
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261210/20261210_DENGSW_book.pdf"
     },
     {
       "id": "401937111",
