@@ -5,7 +5,7 @@
     "2026-12-10",
     "2026-12-11"
   ],
-  "updated_at": "2026-12-11T05:38:17.610325+00:00",
+  "updated_at": "2026-12-11T05:47:18.991042+00:00",
   "games": [
     {
       "id": "401937108",
@@ -297,9 +297,26 @@
       "id": "401937115",
       "date": "2026-12-10",
       "label": "Utah Jazz @ Los Angeles Lakers",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-11T03:00Z",
-      "competition": "regular_season"
+      "away_score": 120,
+      "home_score": 119,
+      "period_scores": {
+        "away": [
+          35,
+          29,
+          23,
+          33
+        ],
+        "home": [
+          39,
+          23,
+          39,
+          18
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261210/20261210_UTALAL_book.pdf"
     },
     {
       "id": "401909456",
