@@ -5,13 +5,13 @@
     "2026-12-10",
     "2026-12-11"
   ],
-  "updated_at": "2026-12-10T09:00:00.993436+00:00",
+  "updated_at": "2026-12-11T00:23:41.421304+00:00",
   "games": [
     {
       "id": "401937108",
       "date": "2026-12-10",
       "label": "Chicago Bulls @ Orlando Magic",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-11T00:00Z",
       "competition": "regular_season"
     },
@@ -35,7 +35,7 @@
       "id": "401938680",
       "date": "2026-12-10",
       "label": "Detroit Pistons @ Philadelphia 76ers",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-11T00:00Z",
       "competition": "regular_season"
     },
@@ -51,7 +51,7 @@
       "id": "401937109",
       "date": "2026-12-10",
       "label": "Indiana Pacers @ Washington Wizards",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-11T00:00Z",
       "competition": "regular_season"
     },
@@ -75,7 +75,7 @@
       "id": "401937107",
       "date": "2026-12-10",
       "label": "New York Knicks @ Charlotte Hornets",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-11T00:00Z",
       "competition": "regular_season"
     },
