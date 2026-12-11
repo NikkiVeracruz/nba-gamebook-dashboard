@@ -5,7 +5,7 @@
     "2026-12-10",
     "2026-12-11"
   ],
-  "updated_at": "2026-12-11T00:23:41.421304+00:00",
+  "updated_at": "2026-12-11T02:14:09.247771+00:00",
   "games": [
     {
       "id": "401937108",
@@ -19,7 +19,7 @@
       "id": "401937111",
       "date": "2026-12-10",
       "label": "Cleveland Cavaliers @ Miami Heat",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-11T00:30Z",
       "competition": "regular_season"
     },
@@ -67,7 +67,7 @@
       "id": "401937110",
       "date": "2026-12-10",
       "label": "New Orleans Pelicans @ Brooklyn Nets",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-11T00:30Z",
       "competition": "regular_season"
     },
@@ -83,7 +83,7 @@
       "id": "401937113",
       "date": "2026-12-10",
       "label": "Oklahoma City Thunder @ Phoenix Suns",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-11T02:00Z",
       "competition": "regular_season"
     },
@@ -91,7 +91,7 @@
       "id": "401938765",
       "date": "2026-12-10",
       "label": "Portland Trail Blazers @ Dallas Mavericks",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-11T01:00Z",
       "competition": "regular_season"
     },
@@ -99,7 +99,7 @@
       "id": "401937112",
       "date": "2026-12-10",
       "label": "Toronto Raptors @ Milwaukee Bucks",
-      "status": "Scheduled",
+      "status": "Halftime",
       "start_time": "2026-12-11T01:00Z",
       "competition": "regular_season"
     },
