@@ -450,6 +450,7 @@ class WorkflowWiringTests(unittest.TestCase):
             text = self.text(name)
             self.assertIn("fast_lane:", text)
             self.assertIn("default: \"off\"", text)
+            self.assertIn("vars.FAST_LANE != 'off'", text)
             self.assertIn("github.event_name == 'schedule' || inputs.fast_lane == 'on'", text)
             self.assertIn(f"gh workflow run {name} --ref main -f fast_lane=on", text)
 
