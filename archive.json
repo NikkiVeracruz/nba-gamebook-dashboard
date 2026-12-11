@@ -1,6 +1,209 @@
 {
-  "updated_at": "2026-12-09T07:17:19.526772+00:00",
+  "updated_at": "2026-12-11T03:58:05.898305+00:00",
   "games": [
+    {
+      "id": "401937112",
+      "date": "2026-12-10",
+      "label": "Toronto Raptors @ Milwaukee Bucks",
+      "status": "Final",
+      "start_time": "2026-12-11T01:00Z",
+      "away_score": 130,
+      "home_score": 119,
+      "period_scores": {
+        "away": [
+          31,
+          28,
+          40,
+          31
+        ],
+        "home": [
+          24,
+          29,
+          37,
+          29
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261210/20261210_TORMIL_book.pdf"
+    },
+    {
+      "id": "401938765",
+      "date": "2026-12-10",
+      "label": "Portland Trail Blazers @ Dallas Mavericks",
+      "status": "Final",
+      "start_time": "2026-12-11T01:00Z",
+      "away_score": 95,
+      "home_score": 129,
+      "period_scores": {
+        "away": [
+          39,
+          16,
+          22,
+          18
+        ],
+        "home": [
+          41,
+          28,
+          32,
+          28
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261210/20261210_PORDAL_book.pdf"
+    },
+    {
+      "id": "401937107",
+      "date": "2026-12-10",
+      "label": "New York Knicks @ Charlotte Hornets",
+      "status": "Final",
+      "start_time": "2026-12-11T00:00Z",
+      "away_score": 114,
+      "home_score": 103,
+      "period_scores": {
+        "away": [
+          29,
+          22,
+          27,
+          36
+        ],
+        "home": [
+          34,
+          28,
+          24,
+          17
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261210/20261210_NYKCHA_book.pdf"
+    },
+    {
+      "id": "401937110",
+      "date": "2026-12-10",
+      "label": "New Orleans Pelicans @ Brooklyn Nets",
+      "status": "Final",
+      "start_time": "2026-12-11T00:30Z",
+      "away_score": 116,
+      "home_score": 121,
+      "period_scores": {
+        "away": [
+          29,
+          24,
+          26,
+          29,
+          8
+        ],
+        "home": [
+          25,
+          28,
+          25,
+          30,
+          13
+        ]
+      },
+      "competition": "regular_season",
+      "final_period": 5,
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261210/20261210_NOPBKN_book.pdf"
+    },
+    {
+      "id": "401937109",
+      "date": "2026-12-10",
+      "label": "Indiana Pacers @ Washington Wizards",
+      "status": "Final",
+      "start_time": "2026-12-11T00:00Z",
+      "away_score": 105,
+      "home_score": 106,
+      "period_scores": {
+        "away": [
+          28,
+          26,
+          26,
+          25
+        ],
+        "home": [
+          22,
+          32,
+          24,
+          28
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261210/20261210_INDWAS_book.pdf"
+    },
+    {
+      "id": "401938680",
+      "date": "2026-12-10",
+      "label": "Detroit Pistons @ Philadelphia 76ers",
+      "status": "Final",
+      "start_time": "2026-12-11T00:00Z",
+      "away_score": 110,
+      "home_score": 93,
+      "period_scores": {
+        "away": [
+          31,
+          34,
+          27,
+          18
+        ],
+        "home": [
+          24,
+          19,
+          28,
+          22
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261210/20261210_DETPHI_book.pdf"
+    },
+    {
+      "id": "401937111",
+      "date": "2026-12-10",
+      "label": "Cleveland Cavaliers @ Miami Heat",
+      "status": "Final",
+      "start_time": "2026-12-11T00:30Z",
+      "away_score": 89,
+      "home_score": 139,
+      "period_scores": {
+        "away": [
+          15,
+          27,
+          26,
+          21
+        ],
+        "home": [
+          39,
+          30,
+          36,
+          34
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261210/20261210_CLEMIA_book.pdf"
+    },
+    {
+      "id": "401937108",
+      "date": "2026-12-10",
+      "label": "Chicago Bulls @ Orlando Magic",
+      "status": "Final",
+      "start_time": "2026-12-11T00:00Z",
+      "away_score": 106,
+      "home_score": 101,
+      "period_scores": {
+        "away": [
+          27,
+          27,
+          28,
+          24
+        ],
+        "home": [
+          24,
+          29,
+          22,
+          26
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261210/20261210_CHIORL_book.pdf"
+    },
     {
       "id": "401937080",
       "date": "2026-12-08",
