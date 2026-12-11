@@ -2,6 +2,11 @@ name: Update NBA Gamebook Dashboard
 
 on:
   workflow_dispatch:
+    inputs:
+      fast_lane:
+        description: "Game-night fast lane: wait for reports that are about to be posted (leave off for an immediate manual check)"
+        required: false
+        default: "off"
   schedule:
     - cron: "*/5 * * * *"
       timezone: "America/New_York"
@@ -17,7 +22,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 38
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
@@ -42,6 +47,18 @@ jobs:
       - name: Install dependencies
         if: steps.demand.outputs.active == 'true'
         run: pip install -r requirements.txt
+      - name: Game-night fast lane - wait for a report that is about to be posted
+        id: fastlane
+        if: steps.demand.outputs.active == 'true' && (github.event_name == 'schedule' || inputs.fast_lane == 'on') && vars.FAST_LANE != 'off'
+        continue-on-error: true
+        timeout-minutes: 25
+        run: python fast_lane.py wait NBA
+      - name: Game-night fast lane - bring this run up to date after waiting
+        if: steps.fastlane.outputs.waited == 'true'
+        continue-on-error: true
+        run: |
+          git fetch --depth=1 origin main
+          git reset --hard FETCH_HEAD
       - name: Check official NBA gamebooks
         if: steps.demand.outputs.active == 'true'
         run: python monitor.py
@@ -76,6 +93,15 @@ jobs:
             echo "Could not publish after retries" >&2
             exit 1
           fi
+      - name: Game-night fast lane - decide whether to keep watching
+        id: chain
+        if: steps.demand.outputs.active == 'true' && vars.FAST_LANE != 'off'
+        run: python fast_lane.py chain NBA
+      - name: Game-night fast lane - request the next watch while games are still finishing
+        if: steps.chain.outputs.chain == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run update.yml --ref main -f fast_lane=on
       - name: Disable five-minute NBA checks after the last missing report is found
         if: steps.demand.outputs.active == 'true' && github.event_name == 'schedule'
         env:
