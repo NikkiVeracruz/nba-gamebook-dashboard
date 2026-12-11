@@ -5,7 +5,7 @@
     "2026-12-10",
     "2026-12-11"
   ],
-  "updated_at": "2026-12-11T05:47:18.991042+00:00",
+  "updated_at": "2026-12-11T06:03:33.994686+00:00",
   "games": [
     {
       "id": "401937108",
@@ -111,9 +111,26 @@
       "id": "401937117",
       "date": "2026-12-10",
       "label": "Houston Rockets @ LA Clippers",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-11T03:30Z",
-      "competition": "regular_season"
+      "away_score": 127,
+      "home_score": 113,
+      "period_scores": {
+        "away": [
+          40,
+          30,
+          23,
+          34
+        ],
+        "home": [
+          28,
+          27,
+          27,
+          31
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261210/20261210_HOULAC_book.pdf"
     },
     {
       "id": "401937109",
