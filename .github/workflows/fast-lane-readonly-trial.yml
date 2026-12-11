@@ -1,0 +1,21 @@
+# THROWAWAY READ-ONLY TRIAL. Never merge. Reads public sources only; writes nothing.
+name: Fast lane read-only rehearsal
+on:
+  push:
+    branches: ["trial/fast-lane-readonly-20261211"]
+permissions:
+  contents: read
+jobs:
+  rehearse:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Rehearse NBA
+        run: python trial_fast_lane.py NBA
+      - name: Rehearse WNBA
+        run: python trial_fast_lane.py WNBA
