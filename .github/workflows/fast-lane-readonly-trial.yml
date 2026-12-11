@@ -19,3 +19,5 @@ jobs:
         run: python trial_fast_lane.py NBA
       - name: Rehearse WNBA
         run: python trial_fast_lane.py WNBA
+      - name: Rehearse WNBA with finished games from earlier in the 2026 season
+        run: python trial_offseason.py WNBA
