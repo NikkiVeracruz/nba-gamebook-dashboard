@@ -5,7 +5,7 @@
     "2026-12-12",
     "2026-12-13"
   ],
-  "updated_at": "2026-12-12T08:57:19.036073+00:00",
+  "updated_at": "2026-12-12T22:55:23.276564+00:00",
   "games": [
     {
       "id": "401909456",
@@ -72,7 +72,7 @@
       "id": "401910090",
       "date": "2026-12-12",
       "label": "Milwaukee Bucks @ Memphis Grizzlies",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-12T22:00Z",
       "competition": "regular_season"
     },
