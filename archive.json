@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-11T06:03:34.059054+00:00",
+  "updated_at": "2026-12-12T03:40:12.621047+00:00",
   "games": [
+    {
+      "id": "401909456",
+      "date": "2026-12-11",
+      "label": "San Antonio Spurs @ Boston Celtics",
+      "status": "Final",
+      "start_time": "2026-12-12T01:00Z",
+      "neutral_site": true,
+      "venue_name": "Hinkle Fieldhouse",
+      "venue_city": "Indianapolis",
+      "away_score": 84,
+      "home_score": 94,
+      "period_scores": {
+        "away": [
+          21,
+          19,
+          19,
+          25
+        ],
+        "home": [
+          28,
+          25,
+          18,
+          23
+        ]
+      },
+      "competition": "nba_cup",
+      "tournament_note": "NBA Cup Championship",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261211/20261211_SASBOS_book.pdf"
+    },
     {
       "id": "401937115",
       "date": "2026-12-10",
