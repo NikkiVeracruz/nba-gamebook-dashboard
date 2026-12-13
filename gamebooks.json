@@ -5,7 +5,7 @@
     "2026-12-12",
     "2026-12-13"
   ],
-  "updated_at": "2026-12-13T02:34:15.885573+00:00",
+  "updated_at": "2026-12-13T02:54:33.830650+00:00",
   "games": [
     {
       "id": "401909456",
@@ -73,7 +73,7 @@
       "id": "401910096",
       "date": "2026-12-12",
       "label": "Denver Nuggets @ Utah Jazz",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-13T02:30Z",
       "competition": "regular_season"
     },
@@ -122,7 +122,7 @@
       "id": "401910094",
       "date": "2026-12-12",
       "label": "New York Knicks @ Miami Heat",
-      "status": "In Progress",
+      "status": "Halftime",
       "start_time": "2026-12-13T01:30Z",
       "competition": "regular_season"
     },
