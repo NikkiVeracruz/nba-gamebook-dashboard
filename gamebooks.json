@@ -5,7 +5,7 @@
     "2026-12-13",
     "2026-12-14"
   ],
-  "updated_at": "2026-12-13T09:22:20.993794+00:00",
+  "updated_at": "2026-12-13T20:20:44.980070+00:00",
   "games": [
     {
       "id": "401910097",
@@ -211,7 +211,7 @@
       "id": "401910098",
       "date": "2026-12-13",
       "label": "Boston Celtics @ Brooklyn Nets",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-13T20:00Z",
       "competition": "regular_season"
     },
