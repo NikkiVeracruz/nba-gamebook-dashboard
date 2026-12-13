@@ -5,7 +5,7 @@
     "2026-12-12",
     "2026-12-13"
   ],
-  "updated_at": "2026-12-13T03:14:57.896201+00:00",
+  "updated_at": "2026-12-13T03:17:01.263279+00:00",
   "games": [
     {
       "id": "401909456",
@@ -148,7 +148,8 @@
           18
         ]
       },
-      "competition": "regular_season"
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261212/20261212_ORLPHI_book.pdf"
     },
     {
       "id": "401910098",
