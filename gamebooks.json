@@ -5,7 +5,7 @@
     "2026-12-12",
     "2026-12-13"
   ],
-  "updated_at": "2026-12-13T04:08:18.889665+00:00",
+  "updated_at": "2026-12-13T04:28:35.058201+00:00",
   "games": [
     {
       "id": "401909456",
@@ -40,7 +40,7 @@
       "id": "401910097",
       "date": "2026-12-12",
       "label": "Atlanta Hawks @ Portland Trail Blazers",
-      "status": "In Progress",
+      "status": "Halftime",
       "start_time": "2026-12-13T03:00Z",
       "competition": "regular_season"
     },
@@ -73,7 +73,7 @@
       "id": "401910096",
       "date": "2026-12-12",
       "label": "Denver Nuggets @ Utah Jazz",
-      "status": "In Progress",
+      "status": "End of Period",
       "start_time": "2026-12-13T02:30Z",
       "competition": "regular_season"
     },
