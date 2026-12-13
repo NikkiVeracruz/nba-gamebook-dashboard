@@ -1,6 +1,31 @@
 {
-  "updated_at": "2026-12-12T03:40:12.621047+00:00",
+  "updated_at": "2026-12-13T00:20:20.801983+00:00",
   "games": [
+    {
+      "id": "401910090",
+      "date": "2026-12-12",
+      "label": "Milwaukee Bucks @ Memphis Grizzlies",
+      "status": "Final",
+      "start_time": "2026-12-12T22:00Z",
+      "away_score": 103,
+      "home_score": 136,
+      "period_scores": {
+        "away": [
+          21,
+          22,
+          37,
+          23
+        ],
+        "home": [
+          28,
+          39,
+          31,
+          38
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261212/20261212_MILMEM_book.pdf"
+    },
     {
       "id": "401909456",
       "date": "2026-12-11",
