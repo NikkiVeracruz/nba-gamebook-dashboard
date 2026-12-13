@@ -1,6 +1,31 @@
 {
-  "updated_at": "2026-12-13T22:34:19.124781+00:00",
+  "updated_at": "2026-12-13T23:10:00.989540+00:00",
   "games": [
+    {
+      "id": "401910099",
+      "date": "2026-12-13",
+      "label": "Toronto Raptors @ Oklahoma City Thunder",
+      "status": "Final",
+      "start_time": "2026-12-13T20:30Z",
+      "away_score": 110,
+      "home_score": 116,
+      "period_scores": {
+        "away": [
+          26,
+          28,
+          34,
+          22
+        ],
+        "home": [
+          27,
+          32,
+          26,
+          31
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261213/20261213_TOROKC_book.pdf"
+    },
     {
       "id": "401910098",
       "date": "2026-12-13",
