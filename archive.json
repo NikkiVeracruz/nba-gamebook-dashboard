@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T04:36:35.793256+00:00",
+  "updated_at": "2026-12-13T05:01:00.184640+00:00",
   "games": [
     {
       "id": "401910092",
@@ -125,6 +125,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261212/20261212_GSWCLE_book.pdf"
+    },
+    {
+      "id": "401910096",
+      "date": "2026-12-12",
+      "label": "Denver Nuggets @ Utah Jazz",
+      "status": "Final",
+      "start_time": "2026-12-13T02:30Z",
+      "away_score": 137,
+      "home_score": 123,
+      "period_scores": {
+        "away": [
+          38,
+          32,
+          36,
+          31
+        ],
+        "home": [
+          33,
+          32,
+          26,
+          32
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261212/20261212_DENUTA_book.pdf"
     },
     {
       "id": "401910091",
