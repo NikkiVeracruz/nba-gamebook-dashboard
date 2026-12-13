@@ -1,41 +1,12 @@
 {
-  "window_label": "Dec 11, 2026 – Dec 13, 2026 (ET; 3 AM rollover)",
+  "window_label": "Dec 12, 2026 – Dec 14, 2026 (ET; 3 AM rollover)",
   "window_dates": [
-    "2026-12-11",
     "2026-12-12",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-14"
   ],
-  "updated_at": "2026-12-13T05:28:38.495055+00:00",
+  "updated_at": "2026-12-13T09:22:20.993794+00:00",
   "games": [
-    {
-      "id": "401909456",
-      "date": "2026-12-11",
-      "label": "San Antonio Spurs @ Boston Celtics",
-      "status": "Final",
-      "start_time": "2026-12-12T01:00Z",
-      "neutral_site": true,
-      "venue_name": "Hinkle Fieldhouse",
-      "venue_city": "Indianapolis",
-      "away_score": 84,
-      "home_score": 94,
-      "period_scores": {
-        "away": [
-          21,
-          19,
-          19,
-          25
-        ],
-        "home": [
-          28,
-          25,
-          18,
-          23
-        ]
-      },
-      "competition": "nba_cup",
-      "tournament_note": "NBA Cup Championship",
-      "pdf_url": "https://statsdmz.nba.com/pdfs/20261211/20261211_SASBOS_book.pdf"
-    },
     {
       "id": "401910097",
       "date": "2026-12-12",
@@ -282,6 +253,94 @@
       "label": "Toronto Raptors @ Oklahoma City Thunder",
       "status": "Scheduled",
       "start_time": "2026-12-13T20:30Z",
+      "competition": "regular_season"
+    },
+    {
+      "id": "401910112",
+      "date": "2026-12-14",
+      "label": "Atlanta Hawks @ Phoenix Suns",
+      "status": "Scheduled",
+      "start_time": "2026-12-15T02:00Z",
+      "competition": "regular_season"
+    },
+    {
+      "id": "401910105",
+      "date": "2026-12-14",
+      "label": "Brooklyn Nets @ Detroit Pistons",
+      "status": "Scheduled",
+      "start_time": "2026-12-15T00:00Z",
+      "competition": "regular_season"
+    },
+    {
+      "id": "401910110",
+      "date": "2026-12-14",
+      "label": "Golden State Warriors @ Memphis Grizzlies",
+      "status": "Scheduled",
+      "start_time": "2026-12-15T01:00Z",
+      "competition": "regular_season"
+    },
+    {
+      "id": "401910108",
+      "date": "2026-12-14",
+      "label": "Miami Heat @ Chicago Bulls",
+      "status": "Scheduled",
+      "start_time": "2026-12-15T01:00Z",
+      "competition": "regular_season"
+    },
+    {
+      "id": "401910109",
+      "date": "2026-12-14",
+      "label": "Milwaukee Bucks @ Dallas Mavericks",
+      "status": "Scheduled",
+      "start_time": "2026-12-15T01:00Z",
+      "competition": "regular_season"
+    },
+    {
+      "id": "401910113",
+      "date": "2026-12-14",
+      "label": "Minnesota Timberwolves @ Utah Jazz",
+      "status": "Scheduled",
+      "start_time": "2026-12-15T02:00Z",
+      "competition": "regular_season"
+    },
+    {
+      "id": "401910114",
+      "date": "2026-12-14",
+      "label": "New Orleans Pelicans @ Los Angeles Lakers",
+      "status": "Scheduled",
+      "start_time": "2026-12-15T03:00Z",
+      "competition": "regular_season"
+    },
+    {
+      "id": "401910111",
+      "date": "2026-12-14",
+      "label": "New York Knicks @ Houston Rockets",
+      "status": "Scheduled",
+      "start_time": "2026-12-15T01:30Z",
+      "competition": "regular_season"
+    },
+    {
+      "id": "401910106",
+      "date": "2026-12-14",
+      "label": "Philadelphia 76ers @ Orlando Magic",
+      "status": "Scheduled",
+      "start_time": "2026-12-15T00:00Z",
+      "competition": "regular_season"
+    },
+    {
+      "id": "401910104",
+      "date": "2026-12-14",
+      "label": "Toronto Raptors @ Charlotte Hornets",
+      "status": "Scheduled",
+      "start_time": "2026-12-15T00:00Z",
+      "competition": "regular_season"
+    },
+    {
+      "id": "401910107",
+      "date": "2026-12-14",
+      "label": "Washington Wizards @ Boston Celtics",
+      "status": "Scheduled",
+      "start_time": "2026-12-15T00:30Z",
       "competition": "regular_season"
     }
   ]
