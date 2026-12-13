@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T04:08:18.952318+00:00",
+  "updated_at": "2026-12-13T04:36:35.793256+00:00",
   "games": [
     {
       "id": "401910092",
@@ -50,6 +50,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261212/20261212_NYKMIA_book.pdf"
+    },
+    {
+      "id": "401910095",
+      "date": "2026-12-12",
+      "label": "Minnesota Timberwolves @ Phoenix Suns",
+      "status": "Final",
+      "start_time": "2026-12-13T02:00Z",
+      "away_score": 131,
+      "home_score": 119,
+      "period_scores": {
+        "away": [
+          43,
+          28,
+          32,
+          28
+        ],
+        "home": [
+          20,
+          28,
+          37,
+          34
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261212/20261212_MINPHX_book.pdf"
     },
     {
       "id": "401910090",
