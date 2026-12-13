@@ -1,6 +1,31 @@
 {
-  "updated_at": "2026-12-13T05:28:38.549500+00:00",
+  "updated_at": "2026-12-13T22:34:19.124781+00:00",
   "games": [
+    {
+      "id": "401910098",
+      "date": "2026-12-13",
+      "label": "Boston Celtics @ Brooklyn Nets",
+      "status": "Final",
+      "start_time": "2026-12-13T20:00Z",
+      "away_score": 115,
+      "home_score": 105,
+      "period_scores": {
+        "away": [
+          23,
+          24,
+          44,
+          24
+        ],
+        "home": [
+          29,
+          26,
+          22,
+          28
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261213/20261213_BOSBKN_book.pdf"
+    },
     {
       "id": "401910092",
       "date": "2026-12-12",
