@@ -5,7 +5,7 @@
     "2026-12-12",
     "2026-12-13"
   ],
-  "updated_at": "2026-12-12T22:55:23.276564+00:00",
+  "updated_at": "2026-12-13T00:17:40.572625+00:00",
   "games": [
     {
       "id": "401909456",
@@ -48,7 +48,7 @@
       "id": "401910091",
       "date": "2026-12-12",
       "label": "Charlotte Hornets @ Washington Wizards",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-13T00:00Z",
       "competition": "regular_season"
     },
