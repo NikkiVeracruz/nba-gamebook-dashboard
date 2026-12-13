@@ -5,7 +5,7 @@
     "2026-12-12",
     "2026-12-13"
   ],
-  "updated_at": "2026-12-13T02:20:13.917537+00:00",
+  "updated_at": "2026-12-13T02:34:15.885573+00:00",
   "games": [
     {
       "id": "401909456",
@@ -48,9 +48,26 @@
       "id": "401910091",
       "date": "2026-12-12",
       "label": "Charlotte Hornets @ Washington Wizards",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-13T00:00Z",
-      "competition": "regular_season"
+      "away_score": 96,
+      "home_score": 90,
+      "period_scores": {
+        "away": [
+          19,
+          24,
+          29,
+          24
+        ],
+        "home": [
+          33,
+          25,
+          17,
+          15
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261212/20261212_CHAWAS_book.pdf"
     },
     {
       "id": "401910096",
@@ -64,7 +81,7 @@
       "id": "401910093",
       "date": "2026-12-12",
       "label": "Golden State Warriors @ Cleveland Cavaliers",
-      "status": "Halftime",
+      "status": "In Progress",
       "start_time": "2026-12-13T01:00Z",
       "competition": "regular_season"
     },

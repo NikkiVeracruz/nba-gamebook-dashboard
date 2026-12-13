@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T00:20:20.801983+00:00",
+  "updated_at": "2026-12-13T02:34:15.946029+00:00",
   "games": [
     {
       "id": "401910090",
@@ -25,6 +25,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261212/20261212_MILMEM_book.pdf"
+    },
+    {
+      "id": "401910091",
+      "date": "2026-12-12",
+      "label": "Charlotte Hornets @ Washington Wizards",
+      "status": "Final",
+      "start_time": "2026-12-13T00:00Z",
+      "away_score": 96,
+      "home_score": 90,
+      "period_scores": {
+        "away": [
+          19,
+          24,
+          29,
+          24
+        ],
+        "home": [
+          33,
+          25,
+          17,
+          15
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261212/20261212_CHAWAS_book.pdf"
     },
     {
       "id": "401909456",
