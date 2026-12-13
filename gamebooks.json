@@ -5,7 +5,7 @@
     "2026-12-12",
     "2026-12-13"
   ],
-  "updated_at": "2026-12-13T02:54:33.830650+00:00",
+  "updated_at": "2026-12-13T03:14:57.896201+00:00",
   "games": [
     {
       "id": "401909456",
@@ -40,7 +40,7 @@
       "id": "401910097",
       "date": "2026-12-12",
       "label": "Atlanta Hawks @ Portland Trail Blazers",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-13T03:00Z",
       "competition": "regular_season"
     },
@@ -114,7 +114,7 @@
       "id": "401910095",
       "date": "2026-12-12",
       "label": "Minnesota Timberwolves @ Phoenix Suns",
-      "status": "In Progress",
+      "status": "Halftime",
       "start_time": "2026-12-13T02:00Z",
       "competition": "regular_season"
     },
@@ -122,7 +122,7 @@
       "id": "401910094",
       "date": "2026-12-12",
       "label": "New York Knicks @ Miami Heat",
-      "status": "Halftime",
+      "status": "In Progress",
       "start_time": "2026-12-13T01:30Z",
       "competition": "regular_season"
     },
@@ -130,8 +130,24 @@
       "id": "401910092",
       "date": "2026-12-12",
       "label": "Orlando Magic @ Philadelphia 76ers",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-13T00:30Z",
+      "away_score": 118,
+      "home_score": 100,
+      "period_scores": {
+        "away": [
+          37,
+          31,
+          30,
+          20
+        ],
+        "home": [
+          25,
+          27,
+          30,
+          18
+        ]
+      },
       "competition": "regular_season"
     },
     {
