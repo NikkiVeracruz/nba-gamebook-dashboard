@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T03:17:01.338959+00:00",
+  "updated_at": "2026-12-13T03:30:03.818381+00:00",
   "games": [
     {
       "id": "401910092",
@@ -50,6 +50,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261212/20261212_MILMEM_book.pdf"
+    },
+    {
+      "id": "401910093",
+      "date": "2026-12-12",
+      "label": "Golden State Warriors @ Cleveland Cavaliers",
+      "status": "Final",
+      "start_time": "2026-12-13T01:00Z",
+      "away_score": 116,
+      "home_score": 106,
+      "period_scores": {
+        "away": [
+          23,
+          28,
+          32,
+          33
+        ],
+        "home": [
+          31,
+          26,
+          24,
+          25
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261212/20261212_GSWCLE_book.pdf"
     },
     {
       "id": "401910091",

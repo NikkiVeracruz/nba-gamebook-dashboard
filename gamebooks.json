@@ -5,7 +5,7 @@
     "2026-12-12",
     "2026-12-13"
   ],
-  "updated_at": "2026-12-13T03:17:01.263279+00:00",
+  "updated_at": "2026-12-13T03:30:03.761516+00:00",
   "games": [
     {
       "id": "401909456",
@@ -81,9 +81,26 @@
       "id": "401910093",
       "date": "2026-12-12",
       "label": "Golden State Warriors @ Cleveland Cavaliers",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-13T01:00Z",
-      "competition": "regular_season"
+      "away_score": 116,
+      "home_score": 106,
+      "period_scores": {
+        "away": [
+          23,
+          28,
+          32,
+          33
+        ],
+        "home": [
+          31,
+          26,
+          24,
+          25
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261212/20261212_GSWCLE_book.pdf"
     },
     {
       "id": "401910090",
@@ -114,7 +131,7 @@
       "id": "401910095",
       "date": "2026-12-12",
       "label": "Minnesota Timberwolves @ Phoenix Suns",
-      "status": "Halftime",
+      "status": "In Progress",
       "start_time": "2026-12-13T02:00Z",
       "competition": "regular_season"
     },
@@ -122,7 +139,7 @@
       "id": "401910094",
       "date": "2026-12-12",
       "label": "New York Knicks @ Miami Heat",
-      "status": "In Progress",
+      "status": "End of Period",
       "start_time": "2026-12-13T01:30Z",
       "competition": "regular_season"
     },
