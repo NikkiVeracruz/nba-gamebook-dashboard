@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T05:01:00.184640+00:00",
+  "updated_at": "2026-12-13T05:28:38.549500+00:00",
   "games": [
     {
       "id": "401910092",
@@ -175,6 +175,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261212/20261212_CHAWAS_book.pdf"
+    },
+    {
+      "id": "401910097",
+      "date": "2026-12-12",
+      "label": "Atlanta Hawks @ Portland Trail Blazers",
+      "status": "Final",
+      "start_time": "2026-12-13T03:00Z",
+      "away_score": 121,
+      "home_score": 114,
+      "period_scores": {
+        "away": [
+          24,
+          38,
+          38,
+          21
+        ],
+        "home": [
+          39,
+          22,
+          23,
+          30
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261212/20261212_ATLPOR_book.pdf"
     },
     {
       "id": "401909456",
