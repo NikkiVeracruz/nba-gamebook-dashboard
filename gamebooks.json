@@ -5,7 +5,7 @@
     "2026-12-12",
     "2026-12-13"
   ],
-  "updated_at": "2026-12-13T00:20:20.742935+00:00",
+  "updated_at": "2026-12-13T01:59:55.924908+00:00",
   "games": [
     {
       "id": "401909456",
@@ -64,7 +64,7 @@
       "id": "401910093",
       "date": "2026-12-12",
       "label": "Golden State Warriors @ Cleveland Cavaliers",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-13T01:00Z",
       "competition": "regular_season"
     },
@@ -105,7 +105,7 @@
       "id": "401910094",
       "date": "2026-12-12",
       "label": "New York Knicks @ Miami Heat",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-13T01:30Z",
       "competition": "regular_season"
     },
@@ -113,7 +113,7 @@
       "id": "401910092",
       "date": "2026-12-12",
       "label": "Orlando Magic @ Philadelphia 76ers",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-13T00:30Z",
       "competition": "regular_season"
     },
