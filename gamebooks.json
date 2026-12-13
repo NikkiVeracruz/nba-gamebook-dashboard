@@ -5,7 +5,7 @@
     "2026-12-12",
     "2026-12-13"
   ],
-  "updated_at": "2026-12-13T03:50:19.478059+00:00",
+  "updated_at": "2026-12-13T04:08:18.889665+00:00",
   "games": [
     {
       "id": "401909456",
@@ -73,7 +73,7 @@
       "id": "401910096",
       "date": "2026-12-12",
       "label": "Denver Nuggets @ Utah Jazz",
-      "status": "Halftime",
+      "status": "In Progress",
       "start_time": "2026-12-13T02:30Z",
       "competition": "regular_season"
     },
@@ -139,9 +139,26 @@
       "id": "401910094",
       "date": "2026-12-12",
       "label": "New York Knicks @ Miami Heat",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-13T01:30Z",
-      "competition": "regular_season"
+      "away_score": 98,
+      "home_score": 104,
+      "period_scores": {
+        "away": [
+          17,
+          27,
+          24,
+          30
+        ],
+        "home": [
+          27,
+          27,
+          29,
+          21
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261212/20261212_NYKMIA_book.pdf"
     },
     {
       "id": "401910092",

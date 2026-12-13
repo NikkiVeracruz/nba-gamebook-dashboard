@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T03:30:03.818381+00:00",
+  "updated_at": "2026-12-13T04:08:18.952318+00:00",
   "games": [
     {
       "id": "401910092",
@@ -25,6 +25,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261212/20261212_ORLPHI_book.pdf"
+    },
+    {
+      "id": "401910094",
+      "date": "2026-12-12",
+      "label": "New York Knicks @ Miami Heat",
+      "status": "Final",
+      "start_time": "2026-12-13T01:30Z",
+      "away_score": 98,
+      "home_score": 104,
+      "period_scores": {
+        "away": [
+          17,
+          27,
+          24,
+          30
+        ],
+        "home": [
+          27,
+          27,
+          29,
+          21
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261212/20261212_NYKMIA_book.pdf"
     },
     {
       "id": "401910090",
