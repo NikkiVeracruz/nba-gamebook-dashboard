@@ -5,7 +5,7 @@
     "2026-12-13",
     "2026-12-14"
   ],
-  "updated_at": "2026-12-13T23:57:48.561018+00:00",
+  "updated_at": "2026-12-14T00:18:08.078104+00:00",
   "games": [
     {
       "id": "401910097",
@@ -244,7 +244,7 @@
       "id": "401910101",
       "date": "2026-12-13",
       "label": "Houston Rockets @ Chicago Bulls",
-      "status": "In Progress",
+      "status": "Halftime",
       "start_time": "2026-12-13T23:00Z",
       "competition": "regular_season"
     },
@@ -252,7 +252,7 @@
       "id": "401910102",
       "date": "2026-12-13",
       "label": "LA Clippers @ San Antonio Spurs",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-14T00:00Z",
       "competition": "regular_season"
     },
