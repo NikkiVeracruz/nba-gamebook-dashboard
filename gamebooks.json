@@ -5,7 +5,7 @@
     "2026-12-13",
     "2026-12-14"
   ],
-  "updated_at": "2026-12-14T00:38:30.662066+00:00",
+  "updated_at": "2026-12-14T00:47:39.203120+00:00",
   "games": [
     {
       "id": "401910097",
@@ -254,13 +254,14 @@
           29
         ]
       },
-      "competition": "regular_season"
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261213/20261213_DETIND_book.pdf"
     },
     {
       "id": "401910101",
       "date": "2026-12-13",
       "label": "Houston Rockets @ Chicago Bulls",
-      "status": "In Progress",
+      "status": "End of Period",
       "start_time": "2026-12-13T23:00Z",
       "competition": "regular_season"
     },
@@ -268,7 +269,7 @@
       "id": "401910102",
       "date": "2026-12-13",
       "label": "LA Clippers @ San Antonio Spurs",
-      "status": "End of Period",
+      "status": "In Progress",
       "start_time": "2026-12-14T00:00Z",
       "competition": "regular_season"
     },
