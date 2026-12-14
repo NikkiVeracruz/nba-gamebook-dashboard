@@ -5,7 +5,7 @@
     "2026-12-13",
     "2026-12-14"
   ],
-  "updated_at": "2026-12-14T00:47:39.203120+00:00",
+  "updated_at": "2026-12-14T01:07:58.012730+00:00",
   "games": [
     {
       "id": "401910097",
@@ -261,7 +261,7 @@
       "id": "401910101",
       "date": "2026-12-13",
       "label": "Houston Rockets @ Chicago Bulls",
-      "status": "End of Period",
+      "status": "In Progress",
       "start_time": "2026-12-13T23:00Z",
       "competition": "regular_season"
     },
