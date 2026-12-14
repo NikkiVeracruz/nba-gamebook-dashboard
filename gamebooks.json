@@ -5,7 +5,7 @@
     "2026-12-13",
     "2026-12-14"
   ],
-  "updated_at": "2026-12-14T01:19:16.673067+00:00",
+  "updated_at": "2026-12-14T02:48:22.524781+00:00",
   "games": [
     {
       "id": "401910097",
@@ -286,15 +286,35 @@
       "id": "401910102",
       "date": "2026-12-13",
       "label": "LA Clippers @ San Antonio Spurs",
-      "status": "Halftime",
+      "status": "Final",
       "start_time": "2026-12-14T00:00Z",
-      "competition": "regular_season"
+      "away_score": 106,
+      "home_score": 111,
+      "period_scores": {
+        "away": [
+          36,
+          26,
+          15,
+          20,
+          9
+        ],
+        "home": [
+          15,
+          29,
+          26,
+          27,
+          14
+        ]
+      },
+      "competition": "regular_season",
+      "final_period": 5,
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261213/20261213_LACSAS_book.pdf"
     },
     {
       "id": "401910103",
       "date": "2026-12-13",
       "label": "New Orleans Pelicans @ Sacramento Kings",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-14T02:00Z",
       "competition": "regular_season"
     },

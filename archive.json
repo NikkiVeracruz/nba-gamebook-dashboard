@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T01:19:16.745504+00:00",
+  "updated_at": "2026-12-14T02:48:22.578247+00:00",
   "games": [
     {
       "id": "401910099",
@@ -25,6 +25,34 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261213/20261213_TOROKC_book.pdf"
+    },
+    {
+      "id": "401910102",
+      "date": "2026-12-13",
+      "label": "LA Clippers @ San Antonio Spurs",
+      "status": "Final",
+      "start_time": "2026-12-14T00:00Z",
+      "away_score": 106,
+      "home_score": 111,
+      "period_scores": {
+        "away": [
+          36,
+          26,
+          15,
+          20,
+          9
+        ],
+        "home": [
+          15,
+          29,
+          26,
+          27,
+          14
+        ]
+      },
+      "competition": "regular_season",
+      "final_period": 5,
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261213/20261213_LACSAS_book.pdf"
     },
     {
       "id": "401910101",
