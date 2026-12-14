@@ -5,7 +5,7 @@
     "2026-12-13",
     "2026-12-14"
   ],
-  "updated_at": "2026-12-14T02:48:22.524781+00:00",
+  "updated_at": "2026-12-14T04:32:09.034620+00:00",
   "games": [
     {
       "id": "401910097",
@@ -314,9 +314,26 @@
       "id": "401910103",
       "date": "2026-12-13",
       "label": "New Orleans Pelicans @ Sacramento Kings",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-14T02:00Z",
-      "competition": "regular_season"
+      "away_score": 122,
+      "home_score": 110,
+      "period_scores": {
+        "away": [
+          27,
+          41,
+          24,
+          30
+        ],
+        "home": [
+          27,
+          27,
+          24,
+          32
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261213/20261213_NOPSAC_book.pdf"
     },
     {
       "id": "401910099",
