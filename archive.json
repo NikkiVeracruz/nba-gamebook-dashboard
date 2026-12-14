@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T00:47:39.265064+00:00",
+  "updated_at": "2026-12-14T01:19:16.745504+00:00",
   "games": [
     {
       "id": "401910099",
@@ -25,6 +25,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261213/20261213_TOROKC_book.pdf"
+    },
+    {
+      "id": "401910101",
+      "date": "2026-12-13",
+      "label": "Houston Rockets @ Chicago Bulls",
+      "status": "Final",
+      "start_time": "2026-12-13T23:00Z",
+      "away_score": 107,
+      "home_score": 115,
+      "period_scores": {
+        "away": [
+          29,
+          24,
+          36,
+          18
+        ],
+        "home": [
+          25,
+          30,
+          35,
+          25
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261213/20261213_HOUCHI_book.pdf"
     },
     {
       "id": "401910100",
