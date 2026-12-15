@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T03:25:29.610851+00:00",
+  "updated_at": "2026-12-15T04:08:36.124445+00:00",
   "games": [
     {
       "id": "401910107",
@@ -77,6 +77,31 @@
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261214/20261214_PHIORL_book.pdf"
     },
     {
+      "id": "401910111",
+      "date": "2026-12-14",
+      "label": "New York Knicks @ Houston Rockets",
+      "status": "Final",
+      "start_time": "2026-12-15T01:30Z",
+      "away_score": 113,
+      "home_score": 107,
+      "period_scores": {
+        "away": [
+          31,
+          24,
+          37,
+          21
+        ],
+        "home": [
+          24,
+          32,
+          23,
+          28
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261214/20261214_NYKHOU_book.pdf"
+    },
+    {
       "id": "401910109",
       "date": "2026-12-14",
       "label": "Milwaukee Bucks @ Dallas Mavericks",
@@ -100,6 +125,56 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261214/20261214_MILDAL_book.pdf"
+    },
+    {
+      "id": "401910108",
+      "date": "2026-12-14",
+      "label": "Miami Heat @ Chicago Bulls",
+      "status": "Final",
+      "start_time": "2026-12-15T01:00Z",
+      "away_score": 125,
+      "home_score": 120,
+      "period_scores": {
+        "away": [
+          27,
+          47,
+          28,
+          23
+        ],
+        "home": [
+          33,
+          24,
+          34,
+          29
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261214/20261214_MIACHI_book.pdf"
+    },
+    {
+      "id": "401910110",
+      "date": "2026-12-14",
+      "label": "Golden State Warriors @ Memphis Grizzlies",
+      "status": "Final",
+      "start_time": "2026-12-15T01:00Z",
+      "away_score": 129,
+      "home_score": 135,
+      "period_scores": {
+        "away": [
+          34,
+          29,
+          35,
+          31
+        ],
+        "home": [
+          43,
+          24,
+          34,
+          34
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261214/20261214_GSWMEM_book.pdf"
     },
     {
       "id": "401910105",
