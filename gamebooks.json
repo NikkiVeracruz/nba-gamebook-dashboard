@@ -5,7 +5,7 @@
     "2026-12-14",
     "2026-12-15"
   ],
-  "updated_at": "2026-12-15T03:00:08.835673+00:00",
+  "updated_at": "2026-12-15T03:20:28.583223+00:00",
   "games": [
     {
       "id": "401910098",
@@ -164,7 +164,7 @@
       "id": "401910112",
       "date": "2026-12-14",
       "label": "Atlanta Hawks @ Phoenix Suns",
-      "status": "In Progress",
+      "status": "Halftime",
       "start_time": "2026-12-15T02:00Z",
       "competition": "regular_season"
     },
@@ -221,7 +221,7 @@
       "id": "401910113",
       "date": "2026-12-14",
       "label": "Minnesota Timberwolves @ Utah Jazz",
-      "status": "In Progress",
+      "status": "Halftime",
       "start_time": "2026-12-15T02:00Z",
       "competition": "regular_season"
     },
@@ -229,7 +229,7 @@
       "id": "401910114",
       "date": "2026-12-14",
       "label": "New Orleans Pelicans @ Los Angeles Lakers",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-15T03:00Z",
       "competition": "regular_season"
     },
@@ -237,7 +237,7 @@
       "id": "401910111",
       "date": "2026-12-14",
       "label": "New York Knicks @ Houston Rockets",
-      "status": "Halftime",
+      "status": "In Progress",
       "start_time": "2026-12-15T01:30Z",
       "competition": "regular_season"
     },
