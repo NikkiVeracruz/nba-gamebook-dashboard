@@ -5,7 +5,7 @@
     "2026-12-14",
     "2026-12-15"
   ],
-  "updated_at": "2026-12-15T02:41:02.102205+00:00",
+  "updated_at": "2026-12-15T03:00:08.835673+00:00",
   "games": [
     {
       "id": "401910098",
@@ -237,7 +237,7 @@
       "id": "401910111",
       "date": "2026-12-14",
       "label": "New York Knicks @ Houston Rockets",
-      "status": "In Progress",
+      "status": "Halftime",
       "start_time": "2026-12-15T01:30Z",
       "competition": "regular_season"
     },
@@ -295,9 +295,26 @@
       "id": "401910107",
       "date": "2026-12-14",
       "label": "Washington Wizards @ Boston Celtics",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-15T00:30Z",
-      "competition": "regular_season"
+      "away_score": 103,
+      "home_score": 134,
+      "period_scores": {
+        "away": [
+          22,
+          25,
+          29,
+          27
+        ],
+        "home": [
+          40,
+          31,
+          33,
+          30
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261214/20261214_WASBOS_book.pdf"
     },
     {
       "id": "401910116",

@@ -1,6 +1,31 @@
 {
-  "updated_at": "2026-12-15T02:41:02.168090+00:00",
+  "updated_at": "2026-12-15T03:00:08.891664+00:00",
   "games": [
+    {
+      "id": "401910107",
+      "date": "2026-12-14",
+      "label": "Washington Wizards @ Boston Celtics",
+      "status": "Final",
+      "start_time": "2026-12-15T00:30Z",
+      "away_score": 103,
+      "home_score": 134,
+      "period_scores": {
+        "away": [
+          22,
+          25,
+          29,
+          27
+        ],
+        "home": [
+          40,
+          31,
+          33,
+          30
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261214/20261214_WASBOS_book.pdf"
+    },
     {
       "id": "401910104",
       "date": "2026-12-14",
