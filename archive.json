@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T02:33:53.726798+00:00",
+  "updated_at": "2026-12-15T02:41:02.168090+00:00",
   "games": [
     {
       "id": "401910104",
@@ -50,6 +50,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261214/20261214_PHIORL_book.pdf"
+    },
+    {
+      "id": "401910105",
+      "date": "2026-12-14",
+      "label": "Brooklyn Nets @ Detroit Pistons",
+      "status": "Final",
+      "start_time": "2026-12-15T00:00Z",
+      "away_score": 108,
+      "home_score": 106,
+      "period_scores": {
+        "away": [
+          22,
+          30,
+          25,
+          31
+        ],
+        "home": [
+          28,
+          24,
+          29,
+          25
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261214/20261214_BKNDET_book.pdf"
     },
     {
       "id": "401910099",
