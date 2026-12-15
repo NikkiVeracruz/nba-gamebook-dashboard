@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T03:00:08.891664+00:00",
+  "updated_at": "2026-12-15T03:25:29.610851+00:00",
   "games": [
     {
       "id": "401910107",
@@ -75,6 +75,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261214/20261214_PHIORL_book.pdf"
+    },
+    {
+      "id": "401910109",
+      "date": "2026-12-14",
+      "label": "Milwaukee Bucks @ Dallas Mavericks",
+      "status": "Final",
+      "start_time": "2026-12-15T01:00Z",
+      "away_score": 104,
+      "home_score": 119,
+      "period_scores": {
+        "away": [
+          26,
+          26,
+          24,
+          28
+        ],
+        "home": [
+          20,
+          28,
+          40,
+          31
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261214/20261214_MILDAL_book.pdf"
     },
     {
       "id": "401910105",
