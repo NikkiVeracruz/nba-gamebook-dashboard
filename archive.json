@@ -1,6 +1,31 @@
 {
-  "updated_at": "2026-12-14T04:32:09.101445+00:00",
+  "updated_at": "2026-12-15T02:28:49.427741+00:00",
   "games": [
+    {
+      "id": "401910106",
+      "date": "2026-12-14",
+      "label": "Philadelphia 76ers @ Orlando Magic",
+      "status": "Final",
+      "start_time": "2026-12-15T00:00Z",
+      "away_score": 101,
+      "home_score": 133,
+      "period_scores": {
+        "away": [
+          29,
+          23,
+          23,
+          26
+        ],
+        "home": [
+          34,
+          34,
+          33,
+          32
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261214/20261214_PHIORL_book.pdf"
+    },
     {
       "id": "401910099",
       "date": "2026-12-13",

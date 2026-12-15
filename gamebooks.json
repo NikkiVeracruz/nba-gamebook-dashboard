@@ -5,7 +5,7 @@
     "2026-12-14",
     "2026-12-15"
   ],
-  "updated_at": "2026-12-15T00:49:27.337099+00:00",
+  "updated_at": "2026-12-15T02:28:49.361372+00:00",
   "games": [
     {
       "id": "401910098",
@@ -164,7 +164,7 @@
       "id": "401910112",
       "date": "2026-12-14",
       "label": "Atlanta Hawks @ Phoenix Suns",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-15T02:00Z",
       "competition": "regular_season"
     },
@@ -180,7 +180,7 @@
       "id": "401910110",
       "date": "2026-12-14",
       "label": "Golden State Warriors @ Memphis Grizzlies",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-15T01:00Z",
       "competition": "regular_season"
     },
@@ -188,7 +188,7 @@
       "id": "401910108",
       "date": "2026-12-14",
       "label": "Miami Heat @ Chicago Bulls",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-15T01:00Z",
       "competition": "regular_season"
     },
@@ -196,7 +196,7 @@
       "id": "401910109",
       "date": "2026-12-14",
       "label": "Milwaukee Bucks @ Dallas Mavericks",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-15T01:00Z",
       "competition": "regular_season"
     },
@@ -204,7 +204,7 @@
       "id": "401910113",
       "date": "2026-12-14",
       "label": "Minnesota Timberwolves @ Utah Jazz",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-15T02:00Z",
       "competition": "regular_season"
     },
@@ -220,7 +220,7 @@
       "id": "401910111",
       "date": "2026-12-14",
       "label": "New York Knicks @ Houston Rockets",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-15T01:30Z",
       "competition": "regular_season"
     },
@@ -228,9 +228,26 @@
       "id": "401910106",
       "date": "2026-12-14",
       "label": "Philadelphia 76ers @ Orlando Magic",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-15T00:00Z",
-      "competition": "regular_season"
+      "away_score": 101,
+      "home_score": 133,
+      "period_scores": {
+        "away": [
+          29,
+          23,
+          23,
+          26
+        ],
+        "home": [
+          34,
+          34,
+          33,
+          32
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261214/20261214_PHIORL_book.pdf"
     },
     {
       "id": "401910104",
