@@ -5,7 +5,7 @@
     "2026-12-14",
     "2026-12-15"
   ],
-  "updated_at": "2026-12-14T09:17:34.168767+00:00",
+  "updated_at": "2026-12-15T00:49:27.337099+00:00",
   "games": [
     {
       "id": "401910098",
@@ -172,7 +172,7 @@
       "id": "401910105",
       "date": "2026-12-14",
       "label": "Brooklyn Nets @ Detroit Pistons",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-15T00:00Z",
       "competition": "regular_season"
     },
@@ -228,7 +228,7 @@
       "id": "401910106",
       "date": "2026-12-14",
       "label": "Philadelphia 76ers @ Orlando Magic",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-15T00:00Z",
       "competition": "regular_season"
     },
@@ -236,7 +236,7 @@
       "id": "401910104",
       "date": "2026-12-14",
       "label": "Toronto Raptors @ Charlotte Hornets",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-15T00:00Z",
       "competition": "regular_season"
     },
@@ -244,7 +244,7 @@
       "id": "401910107",
       "date": "2026-12-14",
       "label": "Washington Wizards @ Boston Celtics",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-15T00:30Z",
       "competition": "regular_season"
     },
