@@ -5,7 +5,7 @@
     "2026-12-14",
     "2026-12-15"
   ],
-  "updated_at": "2026-12-15T03:25:29.556729+00:00",
+  "updated_at": "2026-12-15T03:32:44.952438+00:00",
   "games": [
     {
       "id": "401910098",
@@ -205,8 +205,24 @@
       "id": "401910108",
       "date": "2026-12-14",
       "label": "Miami Heat @ Chicago Bulls",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-15T01:00Z",
+      "away_score": 125,
+      "home_score": 120,
+      "period_scores": {
+        "away": [
+          27,
+          47,
+          28,
+          23
+        ],
+        "home": [
+          33,
+          24,
+          34,
+          29
+        ]
+      },
       "competition": "regular_season"
     },
     {
@@ -254,7 +270,7 @@
       "id": "401910111",
       "date": "2026-12-14",
       "label": "New York Knicks @ Houston Rockets",
-      "status": "In Progress",
+      "status": "End of Period",
       "start_time": "2026-12-15T01:30Z",
       "competition": "regular_season"
     },
