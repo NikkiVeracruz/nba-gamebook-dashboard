@@ -5,7 +5,7 @@
     "2026-12-14",
     "2026-12-15"
   ],
-  "updated_at": "2026-12-15T02:28:49.361372+00:00",
+  "updated_at": "2026-12-15T02:33:53.669738+00:00",
   "games": [
     {
       "id": "401910098",
@@ -253,9 +253,26 @@
       "id": "401910104",
       "date": "2026-12-14",
       "label": "Toronto Raptors @ Charlotte Hornets",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-15T00:00Z",
-      "competition": "regular_season"
+      "away_score": 99,
+      "home_score": 110,
+      "period_scores": {
+        "away": [
+          28,
+          21,
+          29,
+          21
+        ],
+        "home": [
+          23,
+          30,
+          29,
+          28
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261214/20261214_TORCHA_book.pdf"
     },
     {
       "id": "401910107",
