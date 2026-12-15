@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T04:26:41.265507+00:00",
+  "updated_at": "2026-12-15T05:31:04.628921+00:00",
   "games": [
     {
       "id": "401910107",
@@ -100,6 +100,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261214/20261214_NYKHOU_book.pdf"
+    },
+    {
+      "id": "401910114",
+      "date": "2026-12-14",
+      "label": "New Orleans Pelicans @ Los Angeles Lakers",
+      "status": "Final",
+      "start_time": "2026-12-15T03:00Z",
+      "away_score": 103,
+      "home_score": 111,
+      "period_scores": {
+        "away": [
+          30,
+          25,
+          26,
+          22
+        ],
+        "home": [
+          28,
+          29,
+          22,
+          32
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261214/20261214_NOPLAL_book.pdf"
     },
     {
       "id": "401910113",
