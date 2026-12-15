@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T04:08:36.124445+00:00",
+  "updated_at": "2026-12-15T04:26:41.265507+00:00",
   "games": [
     {
       "id": "401910107",
@@ -102,6 +102,31 @@
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261214/20261214_NYKHOU_book.pdf"
     },
     {
+      "id": "401910113",
+      "date": "2026-12-14",
+      "label": "Minnesota Timberwolves @ Utah Jazz",
+      "status": "Final",
+      "start_time": "2026-12-15T02:00Z",
+      "away_score": 119,
+      "home_score": 115,
+      "period_scores": {
+        "away": [
+          35,
+          26,
+          27,
+          31
+        ],
+        "home": [
+          23,
+          19,
+          37,
+          36
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261214/20261214_MINUTA_book.pdf"
+    },
+    {
       "id": "401910109",
       "date": "2026-12-14",
       "label": "Milwaukee Bucks @ Dallas Mavericks",
@@ -200,6 +225,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261214/20261214_BKNDET_book.pdf"
+    },
+    {
+      "id": "401910112",
+      "date": "2026-12-14",
+      "label": "Atlanta Hawks @ Phoenix Suns",
+      "status": "Final",
+      "start_time": "2026-12-15T02:00Z",
+      "away_score": 106,
+      "home_score": 124,
+      "period_scores": {
+        "away": [
+          31,
+          27,
+          23,
+          25
+        ],
+        "home": [
+          29,
+          35,
+          37,
+          23
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261214/20261214_ATLPHX_book.pdf"
     },
     {
       "id": "401910099",
