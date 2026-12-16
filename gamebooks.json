@@ -5,7 +5,7 @@
     "2026-12-15",
     "2026-12-16"
   ],
-  "updated_at": "2026-12-16T02:23:38.611143+00:00",
+  "updated_at": "2026-12-16T03:26:22.346997+00:00",
   "games": [
     {
       "id": "401910112",
@@ -294,7 +294,7 @@
       "id": "401910115",
       "date": "2026-12-15",
       "label": "San Antonio Spurs @ Cleveland Cavaliers",
-      "status": "Halftime",
+      "status": "In Progress",
       "start_time": "2026-12-16T01:00Z",
       "competition": "regular_season"
     },
