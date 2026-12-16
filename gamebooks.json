@@ -5,7 +5,7 @@
     "2026-12-15",
     "2026-12-16"
   ],
-  "updated_at": "2026-12-16T03:51:15.404197+00:00",
+  "updated_at": "2026-12-16T04:30:18.110339+00:00",
   "games": [
     {
       "id": "401910112",
@@ -286,7 +286,7 @@
       "id": "401910116",
       "date": "2026-12-15",
       "label": "Denver Nuggets @ Portland Trail Blazers",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-16T04:00Z",
       "competition": "regular_season"
     },
