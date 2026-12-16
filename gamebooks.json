@@ -5,7 +5,7 @@
     "2026-12-15",
     "2026-12-16"
   ],
-  "updated_at": "2026-12-16T03:26:22.346997+00:00",
+  "updated_at": "2026-12-16T03:51:01.315368+00:00",
   "games": [
     {
       "id": "401910112",
@@ -294,9 +294,26 @@
       "id": "401910115",
       "date": "2026-12-15",
       "label": "San Antonio Spurs @ Cleveland Cavaliers",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-16T01:00Z",
-      "competition": "regular_season"
+      "away_score": 117,
+      "home_score": 113,
+      "period_scores": {
+        "away": [
+          34,
+          31,
+          24,
+          28
+        ],
+        "home": [
+          34,
+          25,
+          28,
+          26
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261215/20261215_SASCLE_book.pdf"
     },
     {
       "id": "401910121",
