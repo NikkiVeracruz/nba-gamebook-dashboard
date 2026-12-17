@@ -5,7 +5,7 @@
     "2026-12-16",
     "2026-12-17"
   ],
-  "updated_at": "2026-12-17T04:02:25.998388+00:00",
+  "updated_at": "2026-12-17T05:10:06.000888+00:00",
   "games": [
     {
       "id": "401910116",
@@ -161,7 +161,7 @@
       "id": "401910129",
       "date": "2026-12-16",
       "label": "Los Angeles Lakers @ Minnesota Timberwolves",
-      "status": "Halftime",
+      "status": "In Progress",
       "start_time": "2026-12-17T02:47Z",
       "competition": "regular_season"
     },
