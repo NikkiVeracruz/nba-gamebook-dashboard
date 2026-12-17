@@ -5,7 +5,7 @@
     "2026-12-16",
     "2026-12-17"
   ],
-  "updated_at": "2026-12-17T05:10:06.000888+00:00",
+  "updated_at": "2026-12-17T05:11:25.542011+00:00",
   "games": [
     {
       "id": "401910116",
@@ -161,9 +161,26 @@
       "id": "401910129",
       "date": "2026-12-16",
       "label": "Los Angeles Lakers @ Minnesota Timberwolves",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-17T02:47Z",
-      "competition": "regular_season"
+      "away_score": 121,
+      "home_score": 118,
+      "period_scores": {
+        "away": [
+          49,
+          18,
+          28,
+          26
+        ],
+        "home": [
+          30,
+          27,
+          36,
+          25
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261216/20261216_LALMIN_book.pdf"
     },
     {
       "id": "401910125",
