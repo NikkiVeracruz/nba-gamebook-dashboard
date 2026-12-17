@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T03:10:25.655162+00:00",
+  "updated_at": "2026-12-17T03:26:29.738800+00:00",
   "games": [
     {
       "id": "401910117",
@@ -27,6 +27,31 @@
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261216/20261216_WASBOS_book.pdf"
     },
     {
+      "id": "401910124",
+      "date": "2026-12-16",
+      "label": "Utah Jazz @ Chicago Bulls",
+      "status": "Final",
+      "start_time": "2026-12-17T01:00Z",
+      "away_score": 96,
+      "home_score": 131,
+      "period_scores": {
+        "away": [
+          30,
+          21,
+          20,
+          25
+        ],
+        "home": [
+          38,
+          34,
+          26,
+          33
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261216/20261216_UTACHI_book.pdf"
+    },
+    {
       "id": "401910123",
       "date": "2026-12-16",
       "label": "San Antonio Spurs @ Toronto Raptors",
@@ -50,6 +75,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261216/20261216_SASTOR_book.pdf"
+    },
+    {
+      "id": "401910127",
+      "date": "2026-12-16",
+      "label": "Sacramento Kings @ Oklahoma City Thunder",
+      "status": "Final",
+      "start_time": "2026-12-17T01:00Z",
+      "away_score": 102,
+      "home_score": 113,
+      "period_scores": {
+        "away": [
+          25,
+          22,
+          22,
+          33
+        ],
+        "home": [
+          26,
+          30,
+          33,
+          24
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261216/20261216_SACOKC_book.pdf"
     },
     {
       "id": "401910119",

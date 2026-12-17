@@ -5,7 +5,7 @@
     "2026-12-16",
     "2026-12-17"
   ],
-  "updated_at": "2026-12-17T03:10:25.585616+00:00",
+  "updated_at": "2026-12-17T03:26:29.675446+00:00",
   "games": [
     {
       "id": "401910116",
@@ -218,9 +218,26 @@
       "id": "401910127",
       "date": "2026-12-16",
       "label": "Sacramento Kings @ Oklahoma City Thunder",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-17T01:00Z",
-      "competition": "regular_season"
+      "away_score": 102,
+      "home_score": 113,
+      "period_scores": {
+        "away": [
+          25,
+          22,
+          22,
+          33
+        ],
+        "home": [
+          26,
+          30,
+          33,
+          24
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261216/20261216_SACOKC_book.pdf"
     },
     {
       "id": "401910123",
@@ -251,9 +268,26 @@
       "id": "401910124",
       "date": "2026-12-16",
       "label": "Utah Jazz @ Chicago Bulls",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-17T01:00Z",
-      "competition": "regular_season"
+      "away_score": 96,
+      "home_score": 131,
+      "period_scores": {
+        "away": [
+          30,
+          21,
+          20,
+          25
+        ],
+        "home": [
+          38,
+          34,
+          26,
+          33
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261216/20261216_UTACHI_book.pdf"
     },
     {
       "id": "401910117",
