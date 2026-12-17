@@ -5,7 +5,7 @@
     "2026-12-16",
     "2026-12-17"
   ],
-  "updated_at": "2026-12-17T02:59:25.377247+00:00",
+  "updated_at": "2026-12-17T03:10:25.585616+00:00",
   "games": [
     {
       "id": "401910116",
@@ -86,9 +86,26 @@
       "id": "401910122",
       "date": "2026-12-16",
       "label": "Dallas Mavericks @ Brooklyn Nets",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-17T00:30Z",
-      "competition": "regular_season"
+      "away_score": 124,
+      "home_score": 118,
+      "period_scores": {
+        "away": [
+          35,
+          23,
+          30,
+          36
+        ],
+        "home": [
+          17,
+          44,
+          24,
+          33
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261216/20261216_DALBKN_book.pdf"
     },
     {
       "id": "401910120",
@@ -168,7 +185,7 @@
       "id": "401910126",
       "date": "2026-12-16",
       "label": "New York Knicks @ New Orleans Pelicans",
-      "status": "End of Period",
+      "status": "In Progress",
       "start_time": "2026-12-17T01:00Z",
       "competition": "regular_season"
     },
@@ -201,7 +218,7 @@
       "id": "401910127",
       "date": "2026-12-16",
       "label": "Sacramento Kings @ Oklahoma City Thunder",
-      "status": "End of Period",
+      "status": "In Progress",
       "start_time": "2026-12-17T01:00Z",
       "competition": "regular_season"
     },

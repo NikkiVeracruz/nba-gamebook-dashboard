@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T02:59:25.429802+00:00",
+  "updated_at": "2026-12-17T03:10:25.655162+00:00",
   "games": [
     {
       "id": "401910117",
@@ -125,6 +125,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261216/20261216_GSWIND_book.pdf"
+    },
+    {
+      "id": "401910122",
+      "date": "2026-12-16",
+      "label": "Dallas Mavericks @ Brooklyn Nets",
+      "status": "Final",
+      "start_time": "2026-12-17T00:30Z",
+      "away_score": 124,
+      "home_score": 118,
+      "period_scores": {
+        "away": [
+          35,
+          23,
+          30,
+          36
+        ],
+        "home": [
+          17,
+          44,
+          24,
+          33
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261216/20261216_DALBKN_book.pdf"
     },
     {
       "id": "401910121",
