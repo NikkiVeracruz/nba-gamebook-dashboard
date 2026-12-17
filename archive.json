@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T02:48:07.847295+00:00",
+  "updated_at": "2026-12-17T02:59:25.429802+00:00",
   "games": [
     {
       "id": "401910117",
@@ -25,6 +25,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261216/20261216_WASBOS_book.pdf"
+    },
+    {
+      "id": "401910123",
+      "date": "2026-12-16",
+      "label": "San Antonio Spurs @ Toronto Raptors",
+      "status": "Final",
+      "start_time": "2026-12-17T00:30Z",
+      "away_score": 106,
+      "home_score": 93,
+      "period_scores": {
+        "away": [
+          23,
+          33,
+          31,
+          19
+        ],
+        "home": [
+          28,
+          22,
+          23,
+          20
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261216/20261216_SASTOR_book.pdf"
     },
     {
       "id": "401910119",
