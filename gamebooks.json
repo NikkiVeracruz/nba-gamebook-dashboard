@@ -5,7 +5,7 @@
     "2026-12-16",
     "2026-12-17"
   ],
-  "updated_at": "2026-12-17T02:26:03.261236+00:00",
+  "updated_at": "2026-12-17T02:30:09.544552+00:00",
   "games": [
     {
       "id": "401910116",
@@ -61,8 +61,24 @@
       "id": "401910121",
       "date": "2026-12-16",
       "label": "Cleveland Cavaliers @ Orlando Magic",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-17T00:00Z",
+      "away_score": 130,
+      "home_score": 112,
+      "period_scores": {
+        "away": [
+          32,
+          31,
+          39,
+          28
+        ],
+        "home": [
+          20,
+          25,
+          28,
+          39
+        ]
+      },
       "competition": "regular_season"
     },
     {
@@ -135,7 +151,7 @@
       "id": "401910125",
       "date": "2026-12-16",
       "label": "Miami Heat @ Memphis Grizzlies",
-      "status": "Halftime",
+      "status": "In Progress",
       "start_time": "2026-12-17T01:00Z",
       "competition": "regular_season"
     },
@@ -192,7 +208,7 @@
       "id": "401910123",
       "date": "2026-12-16",
       "label": "San Antonio Spurs @ Toronto Raptors",
-      "status": "End of Period",
+      "status": "In Progress",
       "start_time": "2026-12-17T00:30Z",
       "competition": "regular_season"
     },
@@ -200,7 +216,7 @@
       "id": "401910124",
       "date": "2026-12-16",
       "label": "Utah Jazz @ Chicago Bulls",
-      "status": "Halftime",
+      "status": "In Progress",
       "start_time": "2026-12-17T01:00Z",
       "competition": "regular_season"
     },
