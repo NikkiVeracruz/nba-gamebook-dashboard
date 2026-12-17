@@ -5,7 +5,7 @@
     "2026-12-16",
     "2026-12-17"
   ],
-  "updated_at": "2026-12-17T03:54:07.883279+00:00",
+  "updated_at": "2026-12-17T04:02:25.998388+00:00",
   "games": [
     {
       "id": "401910116",
@@ -194,9 +194,26 @@
       "id": "401910128",
       "date": "2026-12-16",
       "label": "Milwaukee Bucks @ Houston Rockets",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-17T01:30Z",
-      "competition": "regular_season"
+      "away_score": 111,
+      "home_score": 122,
+      "period_scores": {
+        "away": [
+          18,
+          25,
+          23,
+          45
+        ],
+        "home": [
+          35,
+          34,
+          33,
+          20
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261216/20261216_MILHOU_book.pdf"
     },
     {
       "id": "401910126",
