@@ -1,6 +1,31 @@
 {
-  "updated_at": "2026-12-16T06:55:52.224992+00:00",
+  "updated_at": "2026-12-17T02:16:55.439751+00:00",
   "games": [
+    {
+      "id": "401910118",
+      "date": "2026-12-16",
+      "label": "LA Clippers @ Charlotte Hornets",
+      "status": "Final",
+      "start_time": "2026-12-17T00:00Z",
+      "away_score": 86,
+      "home_score": 109,
+      "period_scores": {
+        "away": [
+          27,
+          20,
+          16,
+          23
+        ],
+        "home": [
+          35,
+          13,
+          32,
+          29
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261216/20261216_LACCHA_book.pdf"
+    },
     {
       "id": "401910115",
       "date": "2026-12-15",

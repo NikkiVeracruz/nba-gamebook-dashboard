@@ -5,7 +5,7 @@
     "2026-12-16",
     "2026-12-17"
   ],
-  "updated_at": "2026-12-17T02:10:51.017492+00:00",
+  "updated_at": "2026-12-17T02:16:55.380255+00:00",
   "games": [
     {
       "id": "401910116",
@@ -85,9 +85,26 @@
       "id": "401910118",
       "date": "2026-12-16",
       "label": "LA Clippers @ Charlotte Hornets",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-17T00:00Z",
-      "competition": "regular_season"
+      "away_score": 86,
+      "home_score": 109,
+      "period_scores": {
+        "away": [
+          27,
+          20,
+          16,
+          23
+        ],
+        "home": [
+          35,
+          13,
+          32,
+          29
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261216/20261216_LACCHA_book.pdf"
     },
     {
       "id": "401910129",
@@ -109,7 +126,7 @@
       "id": "401910128",
       "date": "2026-12-16",
       "label": "Milwaukee Bucks @ Houston Rockets",
-      "status": "End of Period",
+      "status": "In Progress",
       "start_time": "2026-12-17T01:30Z",
       "competition": "regular_season"
     },
@@ -149,7 +166,7 @@
       "id": "401910124",
       "date": "2026-12-16",
       "label": "Utah Jazz @ Chicago Bulls",
-      "status": "In Progress",
+      "status": "Halftime",
       "start_time": "2026-12-17T01:00Z",
       "competition": "regular_season"
     },
@@ -157,7 +174,7 @@
       "id": "401910117",
       "date": "2026-12-16",
       "label": "Washington Wizards @ Boston Celtics",
-      "status": "In Progress",
+      "status": "End of Period",
       "start_time": "2026-12-17T00:00Z",
       "competition": "regular_season"
     },
