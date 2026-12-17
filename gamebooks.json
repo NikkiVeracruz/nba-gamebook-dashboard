@@ -5,7 +5,7 @@
     "2026-12-16",
     "2026-12-17"
   ],
-  "updated_at": "2026-12-17T03:33:37.994699+00:00",
+  "updated_at": "2026-12-17T03:54:07.883279+00:00",
   "games": [
     {
       "id": "401910116",
@@ -161,7 +161,7 @@
       "id": "401910129",
       "date": "2026-12-16",
       "label": "Los Angeles Lakers @ Minnesota Timberwolves",
-      "status": "In Progress",
+      "status": "Halftime",
       "start_time": "2026-12-17T02:47Z",
       "competition": "regular_season"
     },
@@ -202,9 +202,26 @@
       "id": "401910126",
       "date": "2026-12-16",
       "label": "New York Knicks @ New Orleans Pelicans",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-17T01:00Z",
-      "competition": "regular_season"
+      "away_score": 114,
+      "home_score": 113,
+      "period_scores": {
+        "away": [
+          35,
+          22,
+          31,
+          26
+        ],
+        "home": [
+          23,
+          25,
+          44,
+          21
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261216/20261216_NYKNOP_book.pdf"
     },
     {
       "id": "401910119",
