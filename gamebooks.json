@@ -5,7 +5,7 @@
     "2026-12-16",
     "2026-12-17"
   ],
-  "updated_at": "2026-12-16T08:41:14.028915+00:00",
+  "updated_at": "2026-12-17T00:57:11.955591+00:00",
   "games": [
     {
       "id": "401910116",
@@ -61,7 +61,7 @@
       "id": "401910121",
       "date": "2026-12-16",
       "label": "Cleveland Cavaliers @ Orlando Magic",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-17T00:00Z",
       "competition": "regular_season"
     },
@@ -69,7 +69,7 @@
       "id": "401910122",
       "date": "2026-12-16",
       "label": "Dallas Mavericks @ Brooklyn Nets",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-17T00:30Z",
       "competition": "regular_season"
     },
@@ -77,7 +77,7 @@
       "id": "401910120",
       "date": "2026-12-16",
       "label": "Golden State Warriors @ Indiana Pacers",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-17T00:00Z",
       "competition": "regular_season"
     },
@@ -85,7 +85,7 @@
       "id": "401910118",
       "date": "2026-12-16",
       "label": "LA Clippers @ Charlotte Hornets",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-17T00:00Z",
       "competition": "regular_season"
     },
@@ -125,7 +125,7 @@
       "id": "401910119",
       "date": "2026-12-16",
       "label": "Phoenix Suns @ Detroit Pistons",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-17T00:00Z",
       "competition": "regular_season"
     },
@@ -141,7 +141,7 @@
       "id": "401910123",
       "date": "2026-12-16",
       "label": "San Antonio Spurs @ Toronto Raptors",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-17T00:30Z",
       "competition": "regular_season"
     },
@@ -157,7 +157,7 @@
       "id": "401910117",
       "date": "2026-12-16",
       "label": "Washington Wizards @ Boston Celtics",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-17T00:00Z",
       "competition": "regular_season"
     },
