@@ -1,6 +1,31 @@
 {
-  "updated_at": "2026-12-17T02:16:55.439751+00:00",
+  "updated_at": "2026-12-17T02:26:03.323839+00:00",
   "games": [
+    {
+      "id": "401910119",
+      "date": "2026-12-16",
+      "label": "Phoenix Suns @ Detroit Pistons",
+      "status": "Final",
+      "start_time": "2026-12-17T00:00Z",
+      "away_score": 120,
+      "home_score": 108,
+      "period_scores": {
+        "away": [
+          31,
+          33,
+          32,
+          24
+        ],
+        "home": [
+          27,
+          21,
+          30,
+          30
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261216/20261216_PHXDET_book.pdf"
+    },
     {
       "id": "401910118",
       "date": "2026-12-16",
@@ -25,6 +50,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261216/20261216_LACCHA_book.pdf"
+    },
+    {
+      "id": "401910120",
+      "date": "2026-12-16",
+      "label": "Golden State Warriors @ Indiana Pacers",
+      "status": "Final",
+      "start_time": "2026-12-17T00:00Z",
+      "away_score": 106,
+      "home_score": 129,
+      "period_scores": {
+        "away": [
+          22,
+          31,
+          18,
+          35
+        ],
+        "home": [
+          31,
+          32,
+          33,
+          33
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261216/20261216_GSWIND_book.pdf"
     },
     {
       "id": "401910115",

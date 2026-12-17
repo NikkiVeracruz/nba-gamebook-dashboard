@@ -5,7 +5,7 @@
     "2026-12-16",
     "2026-12-17"
   ],
-  "updated_at": "2026-12-17T02:16:55.380255+00:00",
+  "updated_at": "2026-12-17T02:26:03.261236+00:00",
   "games": [
     {
       "id": "401910116",
@@ -77,9 +77,26 @@
       "id": "401910120",
       "date": "2026-12-16",
       "label": "Golden State Warriors @ Indiana Pacers",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-17T00:00Z",
-      "competition": "regular_season"
+      "away_score": 106,
+      "home_score": 129,
+      "period_scores": {
+        "away": [
+          22,
+          31,
+          18,
+          35
+        ],
+        "home": [
+          31,
+          32,
+          33,
+          33
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261216/20261216_GSWIND_book.pdf"
     },
     {
       "id": "401910118",
@@ -134,7 +151,7 @@
       "id": "401910126",
       "date": "2026-12-16",
       "label": "New York Knicks @ New Orleans Pelicans",
-      "status": "Halftime",
+      "status": "In Progress",
       "start_time": "2026-12-17T01:00Z",
       "competition": "regular_season"
     },
@@ -142,15 +159,32 @@
       "id": "401910119",
       "date": "2026-12-16",
       "label": "Phoenix Suns @ Detroit Pistons",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-17T00:00Z",
-      "competition": "regular_season"
+      "away_score": 120,
+      "home_score": 108,
+      "period_scores": {
+        "away": [
+          31,
+          33,
+          32,
+          24
+        ],
+        "home": [
+          27,
+          21,
+          30,
+          30
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261216/20261216_PHXDET_book.pdf"
     },
     {
       "id": "401910127",
       "date": "2026-12-16",
       "label": "Sacramento Kings @ Oklahoma City Thunder",
-      "status": "Halftime",
+      "status": "In Progress",
       "start_time": "2026-12-17T01:00Z",
       "competition": "regular_season"
     },
@@ -158,7 +192,7 @@
       "id": "401910123",
       "date": "2026-12-16",
       "label": "San Antonio Spurs @ Toronto Raptors",
-      "status": "In Progress",
+      "status": "End of Period",
       "start_time": "2026-12-17T00:30Z",
       "competition": "regular_season"
     },
@@ -174,7 +208,7 @@
       "id": "401910117",
       "date": "2026-12-16",
       "label": "Washington Wizards @ Boston Celtics",
-      "status": "End of Period",
+      "status": "In Progress",
       "start_time": "2026-12-17T00:00Z",
       "competition": "regular_season"
     },
