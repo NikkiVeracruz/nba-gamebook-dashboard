@@ -5,7 +5,7 @@
     "2026-12-16",
     "2026-12-17"
   ],
-  "updated_at": "2026-12-17T02:30:09.544552+00:00",
+  "updated_at": "2026-12-17T02:40:06.415354+00:00",
   "games": [
     {
       "id": "401910116",
@@ -79,7 +79,8 @@
           39
         ]
       },
-      "competition": "regular_season"
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261216/20261216_CLEORL_book.pdf"
     },
     {
       "id": "401910122",
@@ -144,7 +145,7 @@
       "date": "2026-12-16",
       "label": "Los Angeles Lakers @ Minnesota Timberwolves",
       "status": "Scheduled",
-      "start_time": "2026-12-17T02:30Z",
+      "start_time": "2026-12-17T02:47Z",
       "competition": "regular_season"
     },
     {

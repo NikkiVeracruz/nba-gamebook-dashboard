@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T02:26:03.323839+00:00",
+  "updated_at": "2026-12-17T02:40:06.460348+00:00",
   "games": [
     {
       "id": "401910119",
@@ -75,6 +75,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261216/20261216_GSWIND_book.pdf"
+    },
+    {
+      "id": "401910121",
+      "date": "2026-12-16",
+      "label": "Cleveland Cavaliers @ Orlando Magic",
+      "status": "Final",
+      "start_time": "2026-12-17T00:00Z",
+      "away_score": 130,
+      "home_score": 112,
+      "period_scores": {
+        "away": [
+          32,
+          31,
+          39,
+          28
+        ],
+        "home": [
+          20,
+          25,
+          28,
+          39
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261216/20261216_CLEORL_book.pdf"
     },
     {
       "id": "401910115",
