@@ -5,7 +5,7 @@
     "2026-12-16",
     "2026-12-17"
   ],
-  "updated_at": "2026-12-17T00:57:11.955591+00:00",
+  "updated_at": "2026-12-17T02:10:51.017492+00:00",
   "games": [
     {
       "id": "401910116",
@@ -101,7 +101,7 @@
       "id": "401910125",
       "date": "2026-12-16",
       "label": "Miami Heat @ Memphis Grizzlies",
-      "status": "Scheduled",
+      "status": "Halftime",
       "start_time": "2026-12-17T01:00Z",
       "competition": "regular_season"
     },
@@ -109,7 +109,7 @@
       "id": "401910128",
       "date": "2026-12-16",
       "label": "Milwaukee Bucks @ Houston Rockets",
-      "status": "Scheduled",
+      "status": "End of Period",
       "start_time": "2026-12-17T01:30Z",
       "competition": "regular_season"
     },
@@ -117,7 +117,7 @@
       "id": "401910126",
       "date": "2026-12-16",
       "label": "New York Knicks @ New Orleans Pelicans",
-      "status": "Scheduled",
+      "status": "Halftime",
       "start_time": "2026-12-17T01:00Z",
       "competition": "regular_season"
     },
@@ -133,7 +133,7 @@
       "id": "401910127",
       "date": "2026-12-16",
       "label": "Sacramento Kings @ Oklahoma City Thunder",
-      "status": "Scheduled",
+      "status": "Halftime",
       "start_time": "2026-12-17T01:00Z",
       "competition": "regular_season"
     },
@@ -149,7 +149,7 @@
       "id": "401910124",
       "date": "2026-12-16",
       "label": "Utah Jazz @ Chicago Bulls",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-17T01:00Z",
       "competition": "regular_season"
     },
