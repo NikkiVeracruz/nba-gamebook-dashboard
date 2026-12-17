@@ -1,62 +1,12 @@
 {
-  "window_label": "Dec 15, 2026 – Dec 17, 2026 (ET; 3 AM rollover)",
+  "window_label": "Dec 16, 2026 – Dec 18, 2026 (ET; 3 AM rollover)",
   "window_dates": [
-    "2026-12-15",
     "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
   ],
-  "updated_at": "2026-12-17T05:11:25.542011+00:00",
+  "updated_at": "2026-12-17T08:23:41.274092+00:00",
   "games": [
-    {
-      "id": "401910116",
-      "date": "2026-12-15",
-      "label": "Denver Nuggets @ Portland Trail Blazers",
-      "status": "Final",
-      "start_time": "2026-12-16T04:00Z",
-      "away_score": 120,
-      "home_score": 111,
-      "period_scores": {
-        "away": [
-          24,
-          32,
-          34,
-          30
-        ],
-        "home": [
-          26,
-          19,
-          28,
-          38
-        ]
-      },
-      "competition": "regular_season",
-      "pdf_url": "https://statsdmz.nba.com/pdfs/20261215/20261215_DENPOR_book.pdf"
-    },
-    {
-      "id": "401910115",
-      "date": "2026-12-15",
-      "label": "San Antonio Spurs @ Cleveland Cavaliers",
-      "status": "Final",
-      "start_time": "2026-12-16T01:00Z",
-      "away_score": 117,
-      "home_score": 113,
-      "period_scores": {
-        "away": [
-          34,
-          31,
-          24,
-          28
-        ],
-        "home": [
-          34,
-          25,
-          28,
-          26
-        ]
-      },
-      "competition": "regular_season",
-      "pdf_url": "https://statsdmz.nba.com/pdfs/20261215/20261215_SASCLE_book.pdf"
-    },
     {
       "id": "401910121",
       "date": "2026-12-16",
@@ -404,6 +354,102 @@
       "label": "Portland Trail Blazers @ Indiana Pacers",
       "status": "Scheduled",
       "start_time": "2026-12-18T00:00Z",
+      "competition": "regular_season"
+    },
+    {
+      "id": "401910144",
+      "date": "2026-12-18",
+      "label": "Chicago Bulls @ San Antonio Spurs",
+      "status": "Scheduled",
+      "start_time": "2026-12-19T01:00Z",
+      "competition": "regular_season"
+    },
+    {
+      "id": "401910138",
+      "date": "2026-12-18",
+      "label": "Cleveland Cavaliers @ Detroit Pistons",
+      "status": "Scheduled",
+      "start_time": "2026-12-19T00:30Z",
+      "competition": "regular_season"
+    },
+    {
+      "id": "401910139",
+      "date": "2026-12-18",
+      "label": "Golden State Warriors @ Toronto Raptors",
+      "status": "Scheduled",
+      "start_time": "2026-12-19T00:00Z",
+      "competition": "regular_season"
+    },
+    {
+      "id": "401910140",
+      "date": "2026-12-18",
+      "label": "Houston Rockets @ Memphis Grizzlies",
+      "status": "Scheduled",
+      "start_time": "2026-12-19T01:00Z",
+      "competition": "regular_season"
+    },
+    {
+      "id": "401910134",
+      "date": "2026-12-18",
+      "label": "LA Clippers @ Miami Heat",
+      "status": "Scheduled",
+      "start_time": "2026-12-19T01:00Z",
+      "competition": "regular_season"
+    },
+    {
+      "id": "401910142",
+      "date": "2026-12-18",
+      "label": "Los Angeles Lakers @ Minnesota Timberwolves",
+      "status": "Scheduled",
+      "start_time": "2026-12-19T01:00Z",
+      "competition": "regular_season"
+    },
+    {
+      "id": "401910135",
+      "date": "2026-12-18",
+      "label": "New York Knicks @ Washington Wizards",
+      "status": "Scheduled",
+      "start_time": "2026-12-19T00:00Z",
+      "competition": "regular_season"
+    },
+    {
+      "id": "401910133",
+      "date": "2026-12-18",
+      "label": "Oklahoma City Thunder @ Charlotte Hornets",
+      "status": "Scheduled",
+      "start_time": "2026-12-19T00:00Z",
+      "competition": "regular_season"
+    },
+    {
+      "id": "401910137",
+      "date": "2026-12-18",
+      "label": "Orlando Magic @ Brooklyn Nets",
+      "status": "Scheduled",
+      "start_time": "2026-12-19T00:30Z",
+      "competition": "regular_season"
+    },
+    {
+      "id": "401910141",
+      "date": "2026-12-18",
+      "label": "Phoenix Suns @ Milwaukee Bucks",
+      "status": "Scheduled",
+      "start_time": "2026-12-19T01:00Z",
+      "competition": "regular_season"
+    },
+    {
+      "id": "401910143",
+      "date": "2026-12-18",
+      "label": "Sacramento Kings @ New Orleans Pelicans",
+      "status": "Scheduled",
+      "start_time": "2026-12-19T01:00Z",
+      "competition": "regular_season"
+    },
+    {
+      "id": "401910136",
+      "date": "2026-12-18",
+      "label": "Utah Jazz @ Boston Celtics",
+      "status": "Scheduled",
+      "start_time": "2026-12-19T00:30Z",
       "competition": "regular_season"
     }
   ]
