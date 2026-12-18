@@ -5,7 +5,7 @@
     "2026-12-17",
     "2026-12-18"
   ],
-  "updated_at": "2026-12-18T02:38:05.476855+00:00",
+  "updated_at": "2026-12-18T03:09:26.535305+00:00",
   "games": [
     {
       "id": "401910121",
@@ -336,7 +336,7 @@
       "id": "401910132",
       "date": "2026-12-17",
       "label": "Atlanta Hawks @ Denver Nuggets",
-      "status": "End of Period",
+      "status": "Halftime",
       "start_time": "2026-12-18T02:00Z",
       "competition": "regular_season"
     },
