@@ -5,7 +5,7 @@
     "2026-12-17",
     "2026-12-18"
   ],
-  "updated_at": "2026-12-18T02:29:41.021601+00:00",
+  "updated_at": "2026-12-18T02:38:05.476855+00:00",
   "games": [
     {
       "id": "401910121",
@@ -336,7 +336,7 @@
       "id": "401910132",
       "date": "2026-12-17",
       "label": "Atlanta Hawks @ Denver Nuggets",
-      "status": "In Progress",
+      "status": "End of Period",
       "start_time": "2026-12-18T02:00Z",
       "competition": "regular_season"
     },
@@ -369,9 +369,26 @@
       "id": "401910130",
       "date": "2026-12-17",
       "label": "Portland Trail Blazers @ Indiana Pacers",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-18T00:00Z",
-      "competition": "regular_season"
+      "away_score": 108,
+      "home_score": 100,
+      "period_scores": {
+        "away": [
+          27,
+          35,
+          21,
+          25
+        ],
+        "home": [
+          16,
+          31,
+          25,
+          28
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261217/20261217_PORIND_book.pdf"
     },
     {
       "id": "401910144",

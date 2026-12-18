@@ -1,6 +1,31 @@
 {
-  "updated_at": "2026-12-18T02:29:41.077185+00:00",
+  "updated_at": "2026-12-18T02:38:05.533673+00:00",
   "games": [
+    {
+      "id": "401910130",
+      "date": "2026-12-17",
+      "label": "Portland Trail Blazers @ Indiana Pacers",
+      "status": "Final",
+      "start_time": "2026-12-18T00:00Z",
+      "away_score": 108,
+      "home_score": 100,
+      "period_scores": {
+        "away": [
+          27,
+          35,
+          21,
+          25
+        ],
+        "home": [
+          16,
+          31,
+          25,
+          28
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261217/20261217_PORIND_book.pdf"
+    },
     {
       "id": "401910131",
       "date": "2026-12-17",
