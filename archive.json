@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T02:38:05.533673+00:00",
+  "updated_at": "2026-12-18T04:27:43.421845+00:00",
   "games": [
     {
       "id": "401910130",
@@ -50,6 +50,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261217/20261217_DALPHI_book.pdf"
+    },
+    {
+      "id": "401910132",
+      "date": "2026-12-17",
+      "label": "Atlanta Hawks @ Denver Nuggets",
+      "status": "Final",
+      "start_time": "2026-12-18T02:00Z",
+      "away_score": 122,
+      "home_score": 115,
+      "period_scores": {
+        "away": [
+          22,
+          34,
+          35,
+          31
+        ],
+        "home": [
+          36,
+          30,
+          25,
+          24
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261217/20261217_ATLDEN_book.pdf"
     },
     {
       "id": "401910117",
