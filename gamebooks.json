@@ -5,7 +5,7 @@
     "2026-12-17",
     "2026-12-18"
   ],
-  "updated_at": "2026-12-17T08:23:41.274092+00:00",
+  "updated_at": "2026-12-18T00:29:05.981274+00:00",
   "games": [
     {
       "id": "401910121",
@@ -344,7 +344,7 @@
       "id": "401910131",
       "date": "2026-12-17",
       "label": "Dallas Mavericks @ Philadelphia 76ers",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-18T00:00Z",
       "competition": "regular_season"
     },
@@ -352,7 +352,7 @@
       "id": "401910130",
       "date": "2026-12-17",
       "label": "Portland Trail Blazers @ Indiana Pacers",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-18T00:00Z",
       "competition": "regular_season"
     },
