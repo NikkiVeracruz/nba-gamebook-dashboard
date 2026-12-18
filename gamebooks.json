@@ -5,7 +5,7 @@
     "2026-12-17",
     "2026-12-18"
   ],
-  "updated_at": "2026-12-18T00:29:05.981274+00:00",
+  "updated_at": "2026-12-18T02:15:15.550968+00:00",
   "games": [
     {
       "id": "401910121",
@@ -336,7 +336,7 @@
       "id": "401910132",
       "date": "2026-12-17",
       "label": "Atlanta Hawks @ Denver Nuggets",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-18T02:00Z",
       "competition": "regular_season"
     },
