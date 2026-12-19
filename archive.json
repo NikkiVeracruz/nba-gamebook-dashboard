@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T02:30:01.550804+00:00",
+  "updated_at": "2026-12-19T02:31:09.334693+00:00",
   "games": [
     {
       "id": "401910133",
@@ -25,6 +25,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261218/20261218_OKCCHA_book.pdf"
+    },
+    {
+      "id": "401910135",
+      "date": "2026-12-18",
+      "label": "New York Knicks @ Washington Wizards",
+      "status": "Final",
+      "start_time": "2026-12-19T00:00Z",
+      "away_score": 105,
+      "home_score": 108,
+      "period_scores": {
+        "away": [
+          26,
+          26,
+          23,
+          30
+        ],
+        "home": [
+          35,
+          21,
+          29,
+          23
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261218/20261218_NYKWAS_book.pdf"
     },
     {
       "id": "401910130",
