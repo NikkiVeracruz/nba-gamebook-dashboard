@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T03:28:56.109942+00:00",
+  "updated_at": "2026-12-19T03:32:18.094247+00:00",
   "games": [
     {
       "id": "401910136",
@@ -25,6 +25,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261218/20261218_UTABOS_book.pdf"
+    },
+    {
+      "id": "401910143",
+      "date": "2026-12-18",
+      "label": "Sacramento Kings @ New Orleans Pelicans",
+      "status": "Final",
+      "start_time": "2026-12-19T01:00Z",
+      "away_score": 123,
+      "home_score": 112,
+      "period_scores": {
+        "away": [
+          31,
+          28,
+          30,
+          34
+        ],
+        "home": [
+          24,
+          33,
+          26,
+          29
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261218/20261218_SACNOP_book.pdf"
     },
     {
       "id": "401910141",
@@ -125,6 +150,56 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261218/20261218_NYKWAS_book.pdf"
+    },
+    {
+      "id": "401910142",
+      "date": "2026-12-18",
+      "label": "Los Angeles Lakers @ Minnesota Timberwolves",
+      "status": "Final",
+      "start_time": "2026-12-19T01:00Z",
+      "away_score": 131,
+      "home_score": 116,
+      "period_scores": {
+        "away": [
+          30,
+          36,
+          33,
+          32
+        ],
+        "home": [
+          34,
+          26,
+          34,
+          22
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261218/20261218_LALMIN_book.pdf"
+    },
+    {
+      "id": "401910134",
+      "date": "2026-12-18",
+      "label": "LA Clippers @ Miami Heat",
+      "status": "Final",
+      "start_time": "2026-12-19T01:00Z",
+      "away_score": 106,
+      "home_score": 117,
+      "period_scores": {
+        "away": [
+          33,
+          20,
+          23,
+          30
+        ],
+        "home": [
+          30,
+          28,
+          36,
+          23
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261218/20261218_LACMIA_book.pdf"
     },
     {
       "id": "401910140",
