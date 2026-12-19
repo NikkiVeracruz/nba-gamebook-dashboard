@@ -5,7 +5,7 @@
     "2026-12-18",
     "2026-12-19"
   ],
-  "updated_at": "2026-12-19T03:04:30.649548+00:00",
+  "updated_at": "2026-12-19T03:08:39.909694+00:00",
   "games": [
     {
       "id": "401910132",
@@ -218,9 +218,26 @@
       "id": "401910137",
       "date": "2026-12-18",
       "label": "Orlando Magic @ Brooklyn Nets",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-19T00:30Z",
-      "competition": "regular_season"
+      "away_score": 101,
+      "home_score": 97,
+      "period_scores": {
+        "away": [
+          18,
+          35,
+          22,
+          26
+        ],
+        "home": [
+          27,
+          29,
+          17,
+          24
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261218/20261218_ORLBKN_book.pdf"
     },
     {
       "id": "401910141",
