@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T02:55:09.541597+00:00",
+  "updated_at": "2026-12-19T03:04:30.702559+00:00",
   "games": [
     {
       "id": "401910136",
@@ -100,6 +100,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261218/20261218_GSWTOR_book.pdf"
+    },
+    {
+      "id": "401910138",
+      "date": "2026-12-18",
+      "label": "Cleveland Cavaliers @ Detroit Pistons",
+      "status": "Final",
+      "start_time": "2026-12-19T00:30Z",
+      "away_score": 109,
+      "home_score": 118,
+      "period_scores": {
+        "away": [
+          26,
+          27,
+          27,
+          29
+        ],
+        "home": [
+          33,
+          27,
+          30,
+          28
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261218/20261218_CLEDET_book.pdf"
     },
     {
       "id": "401910130",
