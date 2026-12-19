@@ -5,7 +5,7 @@
     "2026-12-18",
     "2026-12-19"
   ],
-  "updated_at": "2026-12-18T08:20:18.883971+00:00",
+  "updated_at": "2026-12-19T00:57:40.741797+00:00",
   "games": [
     {
       "id": "401910132",
@@ -94,7 +94,7 @@
       "id": "401910138",
       "date": "2026-12-18",
       "label": "Cleveland Cavaliers @ Detroit Pistons",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-19T00:30Z",
       "competition": "regular_season"
     },
@@ -102,7 +102,7 @@
       "id": "401910139",
       "date": "2026-12-18",
       "label": "Golden State Warriors @ Toronto Raptors",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-19T00:00Z",
       "competition": "regular_season"
     },
@@ -134,7 +134,7 @@
       "id": "401910135",
       "date": "2026-12-18",
       "label": "New York Knicks @ Washington Wizards",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-19T00:00Z",
       "competition": "regular_season"
     },
@@ -142,7 +142,7 @@
       "id": "401910133",
       "date": "2026-12-18",
       "label": "Oklahoma City Thunder @ Charlotte Hornets",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-19T00:00Z",
       "competition": "regular_season"
     },
@@ -150,7 +150,7 @@
       "id": "401910137",
       "date": "2026-12-18",
       "label": "Orlando Magic @ Brooklyn Nets",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-19T00:30Z",
       "competition": "regular_season"
     },
@@ -174,7 +174,7 @@
       "id": "401910136",
       "date": "2026-12-18",
       "label": "Utah Jazz @ Boston Celtics",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-19T00:30Z",
       "competition": "regular_season"
     },
