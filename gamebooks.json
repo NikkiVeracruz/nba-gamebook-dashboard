@@ -5,7 +5,7 @@
     "2026-12-18",
     "2026-12-19"
   ],
-  "updated_at": "2026-12-19T02:51:51.404828+00:00",
+  "updated_at": "2026-12-19T02:54:00.595056+00:00",
   "games": [
     {
       "id": "401910132",
@@ -102,7 +102,7 @@
       "id": "401910139",
       "date": "2026-12-18",
       "label": "Golden State Warriors @ Toronto Raptors",
-      "status": "In Progress",
+      "status": "End of Period",
       "start_time": "2026-12-19T00:00Z",
       "competition": "regular_season"
     },
@@ -200,7 +200,7 @@
       "id": "401910143",
       "date": "2026-12-18",
       "label": "Sacramento Kings @ New Orleans Pelicans",
-      "status": "End of Period",
+      "status": "In Progress",
       "start_time": "2026-12-19T01:00Z",
       "competition": "regular_season"
     },
@@ -208,9 +208,26 @@
       "id": "401910136",
       "date": "2026-12-18",
       "label": "Utah Jazz @ Boston Celtics",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-19T00:30Z",
-      "competition": "regular_season"
+      "away_score": 129,
+      "home_score": 144,
+      "period_scores": {
+        "away": [
+          23,
+          28,
+          34,
+          44
+        ],
+        "home": [
+          29,
+          42,
+          44,
+          29
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261218/20261218_UTABOS_book.pdf"
     },
     {
       "id": "401910147",
