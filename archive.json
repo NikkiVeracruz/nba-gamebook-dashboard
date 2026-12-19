@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T02:54:00.651830+00:00",
+  "updated_at": "2026-12-19T02:55:09.541597+00:00",
   "games": [
     {
       "id": "401910136",
@@ -75,6 +75,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261218/20261218_NYKWAS_book.pdf"
+    },
+    {
+      "id": "401910139",
+      "date": "2026-12-18",
+      "label": "Golden State Warriors @ Toronto Raptors",
+      "status": "Final",
+      "start_time": "2026-12-19T00:00Z",
+      "away_score": 112,
+      "home_score": 115,
+      "period_scores": {
+        "away": [
+          20,
+          29,
+          35,
+          28
+        ],
+        "home": [
+          33,
+          21,
+          32,
+          29
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261218/20261218_GSWTOR_book.pdf"
     },
     {
       "id": "401910130",
