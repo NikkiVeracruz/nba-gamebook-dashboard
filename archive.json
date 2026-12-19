@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T03:32:18.094247+00:00",
+  "updated_at": "2026-12-19T03:33:44.375258+00:00",
   "games": [
     {
       "id": "401910136",
@@ -275,6 +275,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261218/20261218_CLEDET_book.pdf"
+    },
+    {
+      "id": "401910144",
+      "date": "2026-12-18",
+      "label": "Chicago Bulls @ San Antonio Spurs",
+      "status": "Final",
+      "start_time": "2026-12-19T01:00Z",
+      "away_score": 111,
+      "home_score": 107,
+      "period_scores": {
+        "away": [
+          22,
+          24,
+          29,
+          36
+        ],
+        "home": [
+          20,
+          30,
+          31,
+          26
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261218/20261218_CHISAS_book.pdf"
     },
     {
       "id": "401910130",
