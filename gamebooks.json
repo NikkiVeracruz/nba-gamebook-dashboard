@@ -5,7 +5,7 @@
     "2026-12-18",
     "2026-12-19"
   ],
-  "updated_at": "2026-12-19T03:25:48.602997+00:00",
+  "updated_at": "2026-12-19T03:28:56.048294+00:00",
   "games": [
     {
       "id": "401910132",
@@ -260,9 +260,26 @@
       "id": "401910141",
       "date": "2026-12-18",
       "label": "Phoenix Suns @ Milwaukee Bucks",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-19T01:00Z",
-      "competition": "regular_season"
+      "away_score": 119,
+      "home_score": 113,
+      "period_scores": {
+        "away": [
+          24,
+          36,
+          29,
+          30
+        ],
+        "home": [
+          24,
+          21,
+          32,
+          36
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261218/20261218_PHXMIL_book.pdf"
     },
     {
       "id": "401910143",
