@@ -1,6 +1,31 @@
 {
-  "updated_at": "2026-12-18T04:27:43.421845+00:00",
+  "updated_at": "2026-12-19T02:30:01.550804+00:00",
   "games": [
+    {
+      "id": "401910133",
+      "date": "2026-12-18",
+      "label": "Oklahoma City Thunder @ Charlotte Hornets",
+      "status": "Final",
+      "start_time": "2026-12-19T00:00Z",
+      "away_score": 109,
+      "home_score": 121,
+      "period_scores": {
+        "away": [
+          31,
+          26,
+          29,
+          23
+        ],
+        "home": [
+          25,
+          33,
+          38,
+          25
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261218/20261218_OKCCHA_book.pdf"
+    },
     {
       "id": "401910130",
       "date": "2026-12-17",
