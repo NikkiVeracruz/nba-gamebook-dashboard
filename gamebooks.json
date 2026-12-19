@@ -5,7 +5,7 @@
     "2026-12-19",
     "2026-12-20"
   ],
-  "updated_at": "2026-12-19T08:12:38.484891+00:00",
+  "updated_at": "2026-12-19T23:37:47.081714+00:00",
   "games": [
     {
       "id": "401910144",
@@ -335,7 +335,7 @@
       "id": "401910145",
       "date": "2026-12-19",
       "label": "Portland Trail Blazers @ Charlotte Hornets",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-19T23:00Z",
       "competition": "regular_season"
     },
