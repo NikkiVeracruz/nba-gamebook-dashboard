@@ -5,7 +5,7 @@
     "2026-12-18",
     "2026-12-19"
   ],
-  "updated_at": "2026-12-19T02:31:09.275372+00:00",
+  "updated_at": "2026-12-19T02:51:51.404828+00:00",
   "games": [
     {
       "id": "401910132",
@@ -94,7 +94,7 @@
       "id": "401910138",
       "date": "2026-12-18",
       "label": "Cleveland Cavaliers @ Detroit Pistons",
-      "status": "End of Period",
+      "status": "In Progress",
       "start_time": "2026-12-19T00:30Z",
       "competition": "regular_season"
     },
@@ -200,7 +200,7 @@
       "id": "401910143",
       "date": "2026-12-18",
       "label": "Sacramento Kings @ New Orleans Pelicans",
-      "status": "In Progress",
+      "status": "End of Period",
       "start_time": "2026-12-19T01:00Z",
       "competition": "regular_season"
     },
