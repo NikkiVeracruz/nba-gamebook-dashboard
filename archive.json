@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T01:40:06.330372+00:00",
+  "updated_at": "2026-12-20T02:33:21.448665+00:00",
   "games": [
     {
       "id": "401910145",
@@ -28,6 +28,31 @@
       "competition": "regular_season",
       "final_period": 5,
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261219/20261219_PORCHA_book.pdf"
+    },
+    {
+      "id": "401910146",
+      "date": "2026-12-19",
+      "label": "Orlando Magic @ Atlanta Hawks",
+      "status": "Final",
+      "start_time": "2026-12-20T00:00Z",
+      "away_score": 91,
+      "home_score": 99,
+      "period_scores": {
+        "away": [
+          22,
+          28,
+          21,
+          20
+        ],
+        "home": [
+          18,
+          39,
+          20,
+          22
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261219/20261219_ORLATL_book.pdf"
     },
     {
       "id": "401910136",
