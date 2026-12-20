@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T02:33:21.448665+00:00",
+  "updated_at": "2026-12-20T03:30:07.962675+00:00",
   "games": [
     {
       "id": "401910145",
@@ -53,6 +53,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261219/20261219_ORLATL_book.pdf"
+    },
+    {
+      "id": "401910147",
+      "date": "2026-12-19",
+      "label": "Chicago Bulls @ Dallas Mavericks",
+      "status": "Final",
+      "start_time": "2026-12-20T01:00Z",
+      "away_score": 107,
+      "home_score": 128,
+      "period_scores": {
+        "away": [
+          19,
+          26,
+          31,
+          31
+        ],
+        "home": [
+          33,
+          27,
+          30,
+          38
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261219/20261219_CHIDAL_book.pdf"
     },
     {
       "id": "401910136",

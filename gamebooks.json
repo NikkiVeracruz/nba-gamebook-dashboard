@@ -5,7 +5,7 @@
     "2026-12-19",
     "2026-12-20"
   ],
-  "updated_at": "2026-12-20T03:14:04.554540+00:00",
+  "updated_at": "2026-12-20T03:30:07.906514+00:00",
   "games": [
     {
       "id": "401910144",
@@ -311,15 +311,32 @@
       "id": "401910147",
       "date": "2026-12-19",
       "label": "Chicago Bulls @ Dallas Mavericks",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-20T01:00Z",
-      "competition": "regular_season"
+      "away_score": 107,
+      "home_score": 128,
+      "period_scores": {
+        "away": [
+          19,
+          26,
+          31,
+          31
+        ],
+        "home": [
+          33,
+          27,
+          30,
+          38
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261219/20261219_CHIDAL_book.pdf"
     },
     {
       "id": "401910148",
       "date": "2026-12-19",
       "label": "Los Angeles Lakers @ Denver Nuggets",
-      "status": "Halftime",
+      "status": "In Progress",
       "start_time": "2026-12-20T02:00Z",
       "competition": "regular_season"
     },
