@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T22:36:22.835147+00:00",
+  "updated_at": "2026-12-20T23:10:10.958061+00:00",
   "games": [
     {
       "id": "401910149",
@@ -25,6 +25,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261220/20261220_WASBKN_book.pdf"
+    },
+    {
+      "id": "401910150",
+      "date": "2026-12-20",
+      "label": "Houston Rockets @ Toronto Raptors",
+      "status": "Final",
+      "start_time": "2026-12-20T20:30Z",
+      "away_score": 106,
+      "home_score": 108,
+      "period_scores": {
+        "away": [
+          32,
+          27,
+          20,
+          27
+        ],
+        "home": [
+          29,
+          22,
+          31,
+          26
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261220/20261220_HOUTOR_book.pdf"
     },
     {
       "id": "401910145",
