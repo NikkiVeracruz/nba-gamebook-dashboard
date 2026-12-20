@@ -5,7 +5,7 @@
     "2026-12-20",
     "2026-12-21"
   ],
-  "updated_at": "2026-12-20T23:23:33.757978+00:00",
+  "updated_at": "2026-12-20T23:43:30.115985+00:00",
   "games": [
     {
       "id": "401910147",
@@ -212,7 +212,7 @@
       "id": "401910152",
       "date": "2026-12-20",
       "label": "Utah Jazz @ Cleveland Cavaliers",
-      "status": "In Progress",
+      "status": "End of Period",
       "start_time": "2026-12-20T23:00Z",
       "competition": "regular_season"
     },
