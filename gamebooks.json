@@ -5,7 +5,7 @@
     "2026-12-19",
     "2026-12-20"
   ],
-  "updated_at": "2026-12-20T01:14:39.574545+00:00",
+  "updated_at": "2026-12-20T01:35:02.686421+00:00",
   "games": [
     {
       "id": "401910144",
@@ -327,7 +327,7 @@
       "id": "401910146",
       "date": "2026-12-19",
       "label": "Orlando Magic @ Atlanta Hawks",
-      "status": "Halftime",
+      "status": "In Progress",
       "start_time": "2026-12-20T00:00Z",
       "competition": "regular_season"
     },
