@@ -5,7 +5,7 @@
     "2026-12-19",
     "2026-12-20"
   ],
-  "updated_at": "2026-12-20T01:35:02.686421+00:00",
+  "updated_at": "2026-12-20T01:40:06.269792+00:00",
   "games": [
     {
       "id": "401910144",
@@ -335,9 +335,29 @@
       "id": "401910145",
       "date": "2026-12-19",
       "label": "Portland Trail Blazers @ Charlotte Hornets",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-19T23:00Z",
-      "competition": "regular_season"
+      "away_score": 119,
+      "home_score": 108,
+      "period_scores": {
+        "away": [
+          26,
+          23,
+          32,
+          25,
+          13
+        ],
+        "home": [
+          20,
+          36,
+          27,
+          23,
+          2
+        ]
+      },
+      "competition": "regular_season",
+      "final_period": 5,
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261219/20261219_PORCHA_book.pdf"
     },
     {
       "id": "401910156",
