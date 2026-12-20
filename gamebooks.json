@@ -5,7 +5,7 @@
     "2026-12-20",
     "2026-12-21"
   ],
-  "updated_at": "2026-12-20T22:30:11.301256+00:00",
+  "updated_at": "2026-12-20T22:36:22.776013+00:00",
   "games": [
     {
       "id": "401910147",
@@ -186,9 +186,26 @@
       "id": "401910149",
       "date": "2026-12-20",
       "label": "Washington Wizards @ Brooklyn Nets",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-20T20:00Z",
-      "competition": "regular_season"
+      "away_score": 102,
+      "home_score": 105,
+      "period_scores": {
+        "away": [
+          33,
+          16,
+          26,
+          27
+        ],
+        "home": [
+          28,
+          23,
+          28,
+          26
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261220/20261220_WASBKN_book.pdf"
     },
     {
       "id": "401910163",
