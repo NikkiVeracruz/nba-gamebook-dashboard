@@ -5,7 +5,7 @@
     "2026-12-19",
     "2026-12-20"
   ],
-  "updated_at": "2026-12-20T02:33:21.395829+00:00",
+  "updated_at": "2026-12-20T03:14:04.554540+00:00",
   "games": [
     {
       "id": "401910144",
@@ -319,7 +319,7 @@
       "id": "401910148",
       "date": "2026-12-19",
       "label": "Los Angeles Lakers @ Denver Nuggets",
-      "status": "In Progress",
+      "status": "Halftime",
       "start_time": "2026-12-20T02:00Z",
       "competition": "regular_season"
     },
