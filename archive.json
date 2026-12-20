@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T23:10:10.958061+00:00",
+  "updated_at": "2026-12-20T23:23:33.815501+00:00",
   "games": [
     {
       "id": "401910149",
@@ -25,6 +25,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261220/20261220_WASBKN_book.pdf"
+    },
+    {
+      "id": "401910151",
+      "date": "2026-12-20",
+      "label": "Phoenix Suns @ Memphis Grizzlies",
+      "status": "Final",
+      "start_time": "2026-12-20T21:00Z",
+      "away_score": 105,
+      "home_score": 96,
+      "period_scores": {
+        "away": [
+          22,
+          26,
+          34,
+          23
+        ],
+        "home": [
+          23,
+          26,
+          25,
+          22
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261220/20261220_PHXMEM_book.pdf"
     },
     {
       "id": "401910150",
