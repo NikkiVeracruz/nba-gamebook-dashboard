@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T03:30:07.962675+00:00",
+  "updated_at": "2026-12-20T04:40:50.739140+00:00",
   "games": [
     {
       "id": "401910145",
@@ -53,6 +53,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261219/20261219_ORLATL_book.pdf"
+    },
+    {
+      "id": "401910148",
+      "date": "2026-12-19",
+      "label": "Los Angeles Lakers @ Denver Nuggets",
+      "status": "Final",
+      "start_time": "2026-12-20T02:00Z",
+      "away_score": 114,
+      "home_score": 106,
+      "period_scores": {
+        "away": [
+          26,
+          35,
+          23,
+          30
+        ],
+        "home": [
+          34,
+          26,
+          26,
+          20
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261219/20261219_LALDEN_book.pdf"
     },
     {
       "id": "401910147",
