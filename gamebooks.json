@@ -5,7 +5,7 @@
     "2026-12-20",
     "2026-12-21"
   ],
-  "updated_at": "2026-12-20T21:49:26.182464+00:00",
+  "updated_at": "2026-12-20T22:09:48.050947+00:00",
   "games": [
     {
       "id": "401910147",
@@ -130,7 +130,7 @@
       "id": "401910150",
       "date": "2026-12-20",
       "label": "Houston Rockets @ Toronto Raptors",
-      "status": "Halftime",
+      "status": "In Progress",
       "start_time": "2026-12-20T20:30Z",
       "competition": "regular_season"
     },
@@ -154,7 +154,7 @@
       "id": "401910151",
       "date": "2026-12-20",
       "label": "Phoenix Suns @ Memphis Grizzlies",
-      "status": "In Progress",
+      "status": "Halftime",
       "start_time": "2026-12-20T21:00Z",
       "competition": "regular_season"
     },
