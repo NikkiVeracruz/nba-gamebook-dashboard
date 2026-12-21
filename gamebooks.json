@@ -5,7 +5,7 @@
     "2026-12-20",
     "2026-12-21"
   ],
-  "updated_at": "2026-12-20T23:43:30.115985+00:00",
+  "updated_at": "2026-12-21T00:49:29.147281+00:00",
   "games": [
     {
       "id": "401910147",
@@ -163,7 +163,7 @@
       "id": "401910154",
       "date": "2026-12-20",
       "label": "Oklahoma City Thunder @ Atlanta Hawks",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-21T00:00Z",
       "competition": "regular_season"
     },
@@ -204,7 +204,7 @@
       "id": "401910155",
       "date": "2026-12-20",
       "label": "San Antonio Spurs @ New Orleans Pelicans",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-21T00:00Z",
       "competition": "regular_season"
     },
@@ -212,7 +212,7 @@
       "id": "401910152",
       "date": "2026-12-20",
       "label": "Utah Jazz @ Cleveland Cavaliers",
-      "status": "End of Period",
+      "status": "In Progress",
       "start_time": "2026-12-20T23:00Z",
       "competition": "regular_season"
     },
