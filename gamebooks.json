@@ -5,7 +5,7 @@
     "2026-12-20",
     "2026-12-21"
   ],
-  "updated_at": "2026-12-21T01:10:13.338688+00:00",
+  "updated_at": "2026-12-21T01:27:20.987240+00:00",
   "games": [
     {
       "id": "401910147",
@@ -114,7 +114,7 @@
       "id": "401910156",
       "date": "2026-12-20",
       "label": "Detroit Pistons @ Boston Celtics",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-21T01:00Z",
       "competition": "regular_season"
     },
@@ -163,7 +163,7 @@
       "id": "401910154",
       "date": "2026-12-20",
       "label": "Oklahoma City Thunder @ Atlanta Hawks",
-      "status": "Halftime",
+      "status": "In Progress",
       "start_time": "2026-12-21T00:00Z",
       "competition": "regular_season"
     },
@@ -196,9 +196,26 @@
       "id": "401910153",
       "date": "2026-12-20",
       "label": "Sacramento Kings @ Miami Heat",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-20T23:00Z",
-      "competition": "regular_season"
+      "away_score": 107,
+      "home_score": 119,
+      "period_scores": {
+        "away": [
+          23,
+          34,
+          25,
+          25
+        ],
+        "home": [
+          36,
+          30,
+          29,
+          24
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261220/20261220_SACMIA_book.pdf"
     },
     {
       "id": "401910155",
