@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T01:34:37.471741+00:00",
+  "updated_at": "2026-12-21T02:28:21.083566+00:00",
   "games": [
     {
       "id": "401910149",
@@ -52,6 +52,31 @@
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261220/20261220_UTACLE_book.pdf"
     },
     {
+      "id": "401910155",
+      "date": "2026-12-20",
+      "label": "San Antonio Spurs @ New Orleans Pelicans",
+      "status": "Final",
+      "start_time": "2026-12-21T00:00Z",
+      "away_score": 109,
+      "home_score": 96,
+      "period_scores": {
+        "away": [
+          28,
+          25,
+          30,
+          26
+        ],
+        "home": [
+          28,
+          19,
+          18,
+          31
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261220/20261220_SASNOP_book.pdf"
+    },
+    {
       "id": "401910153",
       "date": "2026-12-20",
       "label": "Sacramento Kings @ Miami Heat",
@@ -100,6 +125,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261220/20261220_PHXMEM_book.pdf"
+    },
+    {
+      "id": "401910154",
+      "date": "2026-12-20",
+      "label": "Oklahoma City Thunder @ Atlanta Hawks",
+      "status": "Final",
+      "start_time": "2026-12-21T00:00Z",
+      "away_score": 120,
+      "home_score": 110,
+      "period_scores": {
+        "away": [
+          29,
+          25,
+          37,
+          29
+        ],
+        "home": [
+          24,
+          28,
+          31,
+          27
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261220/20261220_OKCATL_book.pdf"
     },
     {
       "id": "401910150",

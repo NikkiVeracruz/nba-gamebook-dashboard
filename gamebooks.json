@@ -5,7 +5,7 @@
     "2026-12-20",
     "2026-12-21"
   ],
-  "updated_at": "2026-12-21T02:15:14.509994+00:00",
+  "updated_at": "2026-12-21T02:28:21.036304+00:00",
   "games": [
     {
       "id": "401910147",
@@ -114,7 +114,7 @@
       "id": "401910156",
       "date": "2026-12-20",
       "label": "Detroit Pistons @ Boston Celtics",
-      "status": "Halftime",
+      "status": "In Progress",
       "start_time": "2026-12-21T01:00Z",
       "competition": "regular_season"
     },
@@ -122,7 +122,7 @@
       "id": "401910157",
       "date": "2026-12-20",
       "label": "Golden State Warriors @ Milwaukee Bucks",
-      "status": "Halftime",
+      "status": "In Progress",
       "start_time": "2026-12-21T01:00Z",
       "competition": "regular_season"
     },
@@ -163,9 +163,26 @@
       "id": "401910154",
       "date": "2026-12-20",
       "label": "Oklahoma City Thunder @ Atlanta Hawks",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-21T00:00Z",
-      "competition": "regular_season"
+      "away_score": 120,
+      "home_score": 110,
+      "period_scores": {
+        "away": [
+          29,
+          25,
+          37,
+          29
+        ],
+        "home": [
+          24,
+          28,
+          31,
+          27
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261220/20261220_OKCATL_book.pdf"
     },
     {
       "id": "401910151",
@@ -221,9 +238,26 @@
       "id": "401910155",
       "date": "2026-12-20",
       "label": "San Antonio Spurs @ New Orleans Pelicans",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-21T00:00Z",
-      "competition": "regular_season"
+      "away_score": 109,
+      "home_score": 96,
+      "period_scores": {
+        "away": [
+          28,
+          25,
+          30,
+          26
+        ],
+        "home": [
+          28,
+          19,
+          18,
+          31
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261220/20261220_SASNOP_book.pdf"
     },
     {
       "id": "401910152",
