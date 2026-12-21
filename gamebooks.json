@@ -5,7 +5,7 @@
     "2026-12-20",
     "2026-12-21"
   ],
-  "updated_at": "2026-12-21T02:28:21.036304+00:00",
+  "updated_at": "2026-12-21T03:27:21.478191+00:00",
   "games": [
     {
       "id": "401910147",
@@ -122,9 +122,26 @@
       "id": "401910157",
       "date": "2026-12-20",
       "label": "Golden State Warriors @ Milwaukee Bucks",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-21T01:00Z",
-      "competition": "regular_season"
+      "away_score": 116,
+      "home_score": 101,
+      "period_scores": {
+        "away": [
+          21,
+          26,
+          36,
+          33
+        ],
+        "home": [
+          25,
+          28,
+          22,
+          26
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261220/20261220_GSWMIL_book.pdf"
     },
     {
       "id": "401910150",
@@ -155,7 +172,7 @@
       "id": "401910158",
       "date": "2026-12-20",
       "label": "Indiana Pacers @ LA Clippers",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-21T03:00Z",
       "competition": "regular_season"
     },
