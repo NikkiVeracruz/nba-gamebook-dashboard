@@ -5,7 +5,7 @@
     "2026-12-20",
     "2026-12-21"
   ],
-  "updated_at": "2026-12-21T03:37:50.317791+00:00",
+  "updated_at": "2026-12-21T05:39:40.249541+00:00",
   "games": [
     {
       "id": "401910147",
@@ -189,9 +189,26 @@
       "id": "401910158",
       "date": "2026-12-20",
       "label": "Indiana Pacers @ LA Clippers",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-21T03:00Z",
-      "competition": "regular_season"
+      "away_score": 132,
+      "home_score": 124,
+      "period_scores": {
+        "away": [
+          38,
+          29,
+          38,
+          27
+        ],
+        "home": [
+          35,
+          32,
+          31,
+          26
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261220/20261220_INDLAC_book.pdf"
     },
     {
       "id": "401910154",
