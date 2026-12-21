@@ -5,7 +5,7 @@
     "2026-12-20",
     "2026-12-21"
   ],
-  "updated_at": "2026-12-21T00:49:29.147281+00:00",
+  "updated_at": "2026-12-21T01:10:13.338688+00:00",
   "games": [
     {
       "id": "401910147",
@@ -122,7 +122,7 @@
       "id": "401910157",
       "date": "2026-12-20",
       "label": "Golden State Warriors @ Milwaukee Bucks",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-21T01:00Z",
       "competition": "regular_season"
     },
@@ -163,7 +163,7 @@
       "id": "401910154",
       "date": "2026-12-20",
       "label": "Oklahoma City Thunder @ Atlanta Hawks",
-      "status": "In Progress",
+      "status": "Halftime",
       "start_time": "2026-12-21T00:00Z",
       "competition": "regular_season"
     },
