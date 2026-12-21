@@ -5,7 +5,7 @@
     "2026-12-20",
     "2026-12-21"
   ],
-  "updated_at": "2026-12-21T01:27:20.987240+00:00",
+  "updated_at": "2026-12-21T01:34:37.417498+00:00",
   "games": [
     {
       "id": "401910147",
@@ -229,9 +229,26 @@
       "id": "401910152",
       "date": "2026-12-20",
       "label": "Utah Jazz @ Cleveland Cavaliers",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-20T23:00Z",
-      "competition": "regular_season"
+      "away_score": 115,
+      "home_score": 119,
+      "period_scores": {
+        "away": [
+          33,
+          29,
+          28,
+          25
+        ],
+        "home": [
+          25,
+          40,
+          23,
+          31
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261220/20261220_UTACLE_book.pdf"
     },
     {
       "id": "401910149",
