@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T03:27:21.541599+00:00",
+  "updated_at": "2026-12-21T03:37:50.376068+00:00",
   "games": [
     {
       "id": "401910149",
@@ -200,6 +200,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261220/20261220_GSWMIL_book.pdf"
+    },
+    {
+      "id": "401910156",
+      "date": "2026-12-20",
+      "label": "Detroit Pistons @ Boston Celtics",
+      "status": "Final",
+      "start_time": "2026-12-21T01:00Z",
+      "away_score": 115,
+      "home_score": 118,
+      "period_scores": {
+        "away": [
+          37,
+          26,
+          29,
+          23
+        ],
+        "home": [
+          33,
+          32,
+          26,
+          27
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261220/20261220_DETBOS_book.pdf"
     },
     {
       "id": "401910145",
