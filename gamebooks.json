@@ -1,115 +1,12 @@
 {
-  "window_label": "Dec 19, 2026 – Dec 21, 2026 (ET; 3 AM rollover)",
+  "window_label": "Dec 20, 2026 – Dec 22, 2026 (ET; 3 AM rollover)",
   "window_dates": [
-    "2026-12-19",
     "2026-12-20",
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-22"
   ],
-  "updated_at": "2026-12-21T05:39:40.249541+00:00",
+  "updated_at": "2026-12-21T08:54:39.716764+00:00",
   "games": [
-    {
-      "id": "401910147",
-      "date": "2026-12-19",
-      "label": "Chicago Bulls @ Dallas Mavericks",
-      "status": "Final",
-      "start_time": "2026-12-20T01:00Z",
-      "away_score": 107,
-      "home_score": 128,
-      "period_scores": {
-        "away": [
-          19,
-          26,
-          31,
-          31
-        ],
-        "home": [
-          33,
-          27,
-          30,
-          38
-        ]
-      },
-      "competition": "regular_season",
-      "pdf_url": "https://statsdmz.nba.com/pdfs/20261219/20261219_CHIDAL_book.pdf"
-    },
-    {
-      "id": "401910148",
-      "date": "2026-12-19",
-      "label": "Los Angeles Lakers @ Denver Nuggets",
-      "status": "Final",
-      "start_time": "2026-12-20T02:00Z",
-      "away_score": 114,
-      "home_score": 106,
-      "period_scores": {
-        "away": [
-          26,
-          35,
-          23,
-          30
-        ],
-        "home": [
-          34,
-          26,
-          26,
-          20
-        ]
-      },
-      "competition": "regular_season",
-      "pdf_url": "https://statsdmz.nba.com/pdfs/20261219/20261219_LALDEN_book.pdf"
-    },
-    {
-      "id": "401910146",
-      "date": "2026-12-19",
-      "label": "Orlando Magic @ Atlanta Hawks",
-      "status": "Final",
-      "start_time": "2026-12-20T00:00Z",
-      "away_score": 91,
-      "home_score": 99,
-      "period_scores": {
-        "away": [
-          22,
-          28,
-          21,
-          20
-        ],
-        "home": [
-          18,
-          39,
-          20,
-          22
-        ]
-      },
-      "competition": "regular_season",
-      "pdf_url": "https://statsdmz.nba.com/pdfs/20261219/20261219_ORLATL_book.pdf"
-    },
-    {
-      "id": "401910145",
-      "date": "2026-12-19",
-      "label": "Portland Trail Blazers @ Charlotte Hornets",
-      "status": "Final",
-      "start_time": "2026-12-19T23:00Z",
-      "away_score": 119,
-      "home_score": 108,
-      "period_scores": {
-        "away": [
-          26,
-          23,
-          32,
-          25,
-          13
-        ],
-        "home": [
-          20,
-          36,
-          27,
-          23,
-          2
-        ]
-      },
-      "competition": "regular_season",
-      "final_period": 5,
-      "pdf_url": "https://statsdmz.nba.com/pdfs/20261219/20261219_PORCHA_book.pdf"
-    },
     {
       "id": "401910156",
       "date": "2026-12-20",
@@ -438,6 +335,30 @@
       "label": "Sacramento Kings @ Orlando Magic",
       "status": "Scheduled",
       "start_time": "2026-12-22T00:00Z",
+      "competition": "regular_season"
+    },
+    {
+      "id": "401910171",
+      "date": "2026-12-22",
+      "label": "Dallas Mavericks @ Golden State Warriors",
+      "status": "Scheduled",
+      "start_time": "2026-12-23T03:30Z",
+      "competition": "regular_season"
+    },
+    {
+      "id": "401910170",
+      "date": "2026-12-22",
+      "label": "Detroit Pistons @ Oklahoma City Thunder",
+      "status": "Scheduled",
+      "start_time": "2026-12-23T01:00Z",
+      "competition": "regular_season"
+    },
+    {
+      "id": "401910169",
+      "date": "2026-12-22",
+      "label": "Toronto Raptors @ Washington Wizards",
+      "status": "Scheduled",
+      "start_time": "2026-12-23T00:00Z",
       "competition": "regular_season"
     }
   ]
