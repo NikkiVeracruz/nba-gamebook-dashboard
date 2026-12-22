@@ -5,7 +5,7 @@
     "2026-12-21",
     "2026-12-22"
   ],
-  "updated_at": "2026-12-22T03:05:34.825191+00:00",
+  "updated_at": "2026-12-22T03:15:43.547551+00:00",
   "games": [
     {
       "id": "401910156",
@@ -261,9 +261,26 @@
       "id": "401910163",
       "date": "2026-12-21",
       "label": "Chicago Bulls @ Miami Heat",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-22T00:30Z",
-      "competition": "regular_season"
+      "away_score": 122,
+      "home_score": 128,
+      "period_scores": {
+        "away": [
+          28,
+          25,
+          29,
+          40
+        ],
+        "home": [
+          40,
+          25,
+          30,
+          33
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261221/20261221_CHIMIA_book.pdf"
     },
     {
       "id": "401910168",
@@ -277,7 +294,7 @@
       "id": "401910167",
       "date": "2026-12-21",
       "label": "Indiana Pacers @ Los Angeles Lakers",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-22T03:00Z",
       "competition": "regular_season"
     },
