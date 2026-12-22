@@ -5,7 +5,7 @@
     "2026-12-21",
     "2026-12-22"
   ],
-  "updated_at": "2026-12-21T08:54:39.716764+00:00",
+  "updated_at": "2026-12-22T02:57:30.634400+00:00",
   "games": [
     {
       "id": "401910156",
@@ -261,7 +261,7 @@
       "id": "401910163",
       "date": "2026-12-21",
       "label": "Chicago Bulls @ Miami Heat",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-22T00:30Z",
       "competition": "regular_season"
     },
@@ -285,7 +285,7 @@
       "id": "401910165",
       "date": "2026-12-21",
       "label": "Memphis Grizzlies @ New Orleans Pelicans",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-22T01:00Z",
       "competition": "regular_season"
     },
@@ -293,7 +293,7 @@
       "id": "401910166",
       "date": "2026-12-21",
       "label": "Milwaukee Bucks @ San Antonio Spurs",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-22T01:00Z",
       "competition": "regular_season"
     },
@@ -301,23 +301,57 @@
       "id": "401910160",
       "date": "2026-12-21",
       "label": "New York Knicks @ Cleveland Cavaliers",
-      "status": "Scheduled",
+      "status": "Final",
       "start_time": "2026-12-22T00:00Z",
-      "competition": "regular_season"
+      "away_score": 100,
+      "home_score": 107,
+      "period_scores": {
+        "away": [
+          22,
+          25,
+          19,
+          34
+        ],
+        "home": [
+          31,
+          22,
+          22,
+          32
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261221/20261221_NYKCLE_book.pdf"
     },
     {
       "id": "401910159",
       "date": "2026-12-21",
       "label": "Philadelphia 76ers @ Charlotte Hornets",
-      "status": "Scheduled",
+      "status": "Final",
       "start_time": "2026-12-22T00:00Z",
-      "competition": "regular_season"
+      "away_score": 96,
+      "home_score": 107,
+      "period_scores": {
+        "away": [
+          30,
+          25,
+          16,
+          25
+        ],
+        "home": [
+          27,
+          34,
+          26,
+          20
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261221/20261221_PHICHA_book.pdf"
     },
     {
       "id": "401910164",
       "date": "2026-12-21",
       "label": "Phoenix Suns @ Minnesota Timberwolves",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-22T01:00Z",
       "competition": "regular_season"
     },
@@ -325,7 +359,7 @@
       "id": "401910162",
       "date": "2026-12-21",
       "label": "Portland Trail Blazers @ Brooklyn Nets",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-22T00:30Z",
       "competition": "regular_season"
     },
@@ -333,9 +367,26 @@
       "id": "401910161",
       "date": "2026-12-21",
       "label": "Sacramento Kings @ Orlando Magic",
-      "status": "Scheduled",
+      "status": "Final",
       "start_time": "2026-12-22T00:00Z",
-      "competition": "regular_season"
+      "away_score": 103,
+      "home_score": 136,
+      "period_scores": {
+        "away": [
+          24,
+          25,
+          27,
+          27
+        ],
+        "home": [
+          38,
+          32,
+          41,
+          25
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261221/20261221_SACORL_book.pdf"
     },
     {
       "id": "401910171",
