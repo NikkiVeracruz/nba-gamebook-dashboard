@@ -5,7 +5,7 @@
     "2026-12-21",
     "2026-12-22"
   ],
-  "updated_at": "2026-12-22T03:22:16.150858+00:00",
+  "updated_at": "2026-12-22T03:27:26.049468+00:00",
   "games": [
     {
       "id": "401910156",
@@ -302,9 +302,26 @@
       "id": "401910165",
       "date": "2026-12-21",
       "label": "Memphis Grizzlies @ New Orleans Pelicans",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-22T01:00Z",
-      "competition": "regular_season"
+      "away_score": 102,
+      "home_score": 90,
+      "period_scores": {
+        "away": [
+          30,
+          22,
+          20,
+          30
+        ],
+        "home": [
+          26,
+          17,
+          15,
+          32
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261221/20261221_MEMNOP_book.pdf"
     },
     {
       "id": "401910166",
