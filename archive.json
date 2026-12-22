@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T03:15:43.604371+00:00",
+  "updated_at": "2026-12-22T03:22:16.208452+00:00",
   "games": [
     {
       "id": "401910161",
@@ -100,6 +100,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261221/20261221_NYKCLE_book.pdf"
+    },
+    {
+      "id": "401910166",
+      "date": "2026-12-21",
+      "label": "Milwaukee Bucks @ San Antonio Spurs",
+      "status": "Final",
+      "start_time": "2026-12-22T01:00Z",
+      "away_score": 103,
+      "home_score": 118,
+      "period_scores": {
+        "away": [
+          19,
+          28,
+          28,
+          28
+        ],
+        "home": [
+          31,
+          19,
+          28,
+          40
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261221/20261221_MILSAS_book.pdf"
     },
     {
       "id": "401910163",
