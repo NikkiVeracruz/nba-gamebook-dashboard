@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T02:43:15.279926+00:00",
+  "updated_at": "2026-12-23T03:38:49.243772+00:00",
   "games": [
     {
       "id": "401910169",
@@ -25,6 +25,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261222/20261222_TORWAS_book.pdf"
+    },
+    {
+      "id": "401910170",
+      "date": "2026-12-22",
+      "label": "Detroit Pistons @ Oklahoma City Thunder",
+      "status": "Final",
+      "start_time": "2026-12-23T01:00Z",
+      "away_score": 127,
+      "home_score": 117,
+      "period_scores": {
+        "away": [
+          32,
+          37,
+          35,
+          23
+        ],
+        "home": [
+          32,
+          28,
+          35,
+          22
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261222/20261222_DETOKC_book.pdf"
     },
     {
       "id": "401910161",
