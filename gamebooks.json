@@ -5,7 +5,7 @@
     "2026-12-22",
     "2026-12-23"
   ],
-  "updated_at": "2026-12-23T03:38:49.188588+00:00",
+  "updated_at": "2026-12-23T07:49:35.197363+00:00",
   "games": [
     {
       "id": "401910163",
@@ -261,9 +261,26 @@
       "id": "401910171",
       "date": "2026-12-22",
       "label": "Dallas Mavericks @ Golden State Warriors",
-      "status": "Scheduled",
+      "status": "Final",
       "start_time": "2026-12-23T03:30Z",
-      "competition": "regular_season"
+      "away_score": 128,
+      "home_score": 118,
+      "period_scores": {
+        "away": [
+          34,
+          32,
+          37,
+          25
+        ],
+        "home": [
+          32,
+          26,
+          32,
+          28
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261222/20261222_DALGSW_book.pdf"
     },
     {
       "id": "401910170",
