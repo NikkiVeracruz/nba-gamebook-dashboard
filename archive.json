@@ -1,6 +1,31 @@
 {
-  "updated_at": "2026-12-22T09:58:42.512571+00:00",
+  "updated_at": "2026-12-23T02:43:15.279926+00:00",
   "games": [
+    {
+      "id": "401910169",
+      "date": "2026-12-22",
+      "label": "Toronto Raptors @ Washington Wizards",
+      "status": "Final",
+      "start_time": "2026-12-23T00:00Z",
+      "away_score": 102,
+      "home_score": 109,
+      "period_scores": {
+        "away": [
+          21,
+          35,
+          27,
+          19
+        ],
+        "home": [
+          29,
+          25,
+          24,
+          31
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261222/20261222_TORWAS_book.pdf"
+    },
     {
       "id": "401910161",
       "date": "2026-12-21",
