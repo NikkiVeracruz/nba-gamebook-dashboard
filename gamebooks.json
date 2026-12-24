@@ -5,7 +5,7 @@
     "2026-12-23",
     "2026-12-24"
   ],
-  "updated_at": "2026-12-24T01:53:12.795556+00:00",
+  "updated_at": "2026-12-24T02:14:55.606030+00:00",
   "games": [
     {
       "id": "401910171",
@@ -94,7 +94,7 @@
       "id": "401910177",
       "date": "2026-12-23",
       "label": "Chicago Bulls @ Miami Heat",
-      "status": "Halftime",
+      "status": "In Progress",
       "start_time": "2026-12-24T00:30Z",
       "competition": "regular_season"
     },
@@ -102,7 +102,7 @@
       "id": "401910174",
       "date": "2026-12-23",
       "label": "Cleveland Cavaliers @ Washington Wizards",
-      "status": "End of Period",
+      "status": "In Progress",
       "start_time": "2026-12-24T00:00Z",
       "competition": "regular_season"
     },
@@ -142,7 +142,7 @@
       "id": "401910179",
       "date": "2026-12-23",
       "label": "Houston Rockets @ Philadelphia 76ers",
-      "status": "Halftime",
+      "status": "In Progress",
       "start_time": "2026-12-24T00:30Z",
       "competition": "regular_season"
     },
@@ -150,7 +150,7 @@
       "id": "401910183",
       "date": "2026-12-23",
       "label": "Indiana Pacers @ Phoenix Suns",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-24T02:00Z",
       "competition": "regular_season"
     },
@@ -158,7 +158,7 @@
       "id": "401910181",
       "date": "2026-12-23",
       "label": "Minnesota Timberwolves @ Milwaukee Bucks",
-      "status": "In Progress",
+      "status": "Halftime",
       "start_time": "2026-12-24T01:00Z",
       "competition": "regular_season"
     },
@@ -166,7 +166,7 @@
       "id": "401910182",
       "date": "2026-12-23",
       "label": "Oklahoma City Thunder @ New Orleans Pelicans",
-      "status": "In Progress",
+      "status": "Halftime",
       "start_time": "2026-12-24T01:00Z",
       "competition": "regular_season"
     },
@@ -182,7 +182,7 @@
       "id": "401910176",
       "date": "2026-12-23",
       "label": "San Antonio Spurs @ Brooklyn Nets",
-      "status": "Halftime",
+      "status": "In Progress",
       "start_time": "2026-12-24T00:30Z",
       "competition": "regular_season"
     },
