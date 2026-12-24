@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T02:34:09.531390+00:00",
+  "updated_at": "2026-12-24T02:56:53.643757+00:00",
   "games": [
     {
       "id": "401910172",
@@ -50,6 +50,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261223/20261223_CLEWAS_book.pdf"
+    },
+    {
+      "id": "401910177",
+      "date": "2026-12-23",
+      "label": "Chicago Bulls @ Miami Heat",
+      "status": "Final",
+      "start_time": "2026-12-24T00:30Z",
+      "away_score": 143,
+      "home_score": 110,
+      "period_scores": {
+        "away": [
+          26,
+          38,
+          35,
+          44
+        ],
+        "home": [
+          24,
+          31,
+          28,
+          27
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261223/20261223_CHIMIA_book.pdf"
     },
     {
       "id": "401910173",
