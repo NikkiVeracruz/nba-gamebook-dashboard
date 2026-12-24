@@ -5,7 +5,7 @@
     "2026-12-23",
     "2026-12-24"
   ],
-  "updated_at": "2026-12-24T05:07:19.168120+00:00",
+  "updated_at": "2026-12-24T05:27:43.643625+00:00",
   "games": [
     {
       "id": "401910171",
@@ -161,7 +161,7 @@
       "id": "401910185",
       "date": "2026-12-23",
       "label": "Dallas Mavericks @ Sacramento Kings",
-      "status": "End of Period",
+      "status": "In Progress",
       "start_time": "2026-12-24T03:00Z",
       "competition": "regular_season"
     },
