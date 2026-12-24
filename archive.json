@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T03:34:00.682211+00:00",
+  "updated_at": "2026-12-24T04:26:04.982072+00:00",
   "games": [
     {
       "id": "401910178",
@@ -153,6 +153,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261223/20261223_MINMIL_book.pdf"
+    },
+    {
+      "id": "401910183",
+      "date": "2026-12-23",
+      "label": "Indiana Pacers @ Phoenix Suns",
+      "status": "Final",
+      "start_time": "2026-12-24T02:00Z",
+      "away_score": 111,
+      "home_score": 82,
+      "period_scores": {
+        "away": [
+          20,
+          32,
+          38,
+          21
+        ],
+        "home": [
+          35,
+          14,
+          18,
+          15
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261223/20261223_INDPHX_book.pdf"
     },
     {
       "id": "401910179",
