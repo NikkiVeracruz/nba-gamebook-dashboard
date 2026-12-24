@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T03:08:19.028740+00:00",
+  "updated_at": "2026-12-24T03:11:36.389590+00:00",
   "games": [
     {
       "id": "401910178",
@@ -50,6 +50,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261223/20261223_SASBKN_book.pdf"
+    },
+    {
+      "id": "401910179",
+      "date": "2026-12-23",
+      "label": "Houston Rockets @ Philadelphia 76ers",
+      "status": "Final",
+      "start_time": "2026-12-24T00:30Z",
+      "away_score": 124,
+      "home_score": 97,
+      "period_scores": {
+        "away": [
+          27,
+          38,
+          32,
+          27
+        ],
+        "home": [
+          20,
+          27,
+          20,
+          30
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261223/20261223_HOUPHI_book.pdf"
     },
     {
       "id": "401910172",
