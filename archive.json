@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T03:27:54.570595+00:00",
+  "updated_at": "2026-12-24T03:34:00.682211+00:00",
   "games": [
     {
       "id": "401910178",
@@ -25,6 +25,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261223/20261223_UTANYK_book.pdf"
+    },
+    {
+      "id": "401910180",
+      "date": "2026-12-23",
+      "label": "Toronto Raptors @ Memphis Grizzlies",
+      "status": "Final",
+      "start_time": "2026-12-24T01:00Z",
+      "away_score": 104,
+      "home_score": 141,
+      "period_scores": {
+        "away": [
+          28,
+          24,
+          24,
+          28
+        ],
+        "home": [
+          41,
+          34,
+          33,
+          33
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261223/20261223_TORMEM_book.pdf"
     },
     {
       "id": "401910176",
@@ -103,6 +128,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261223/20261223_OKCNOP_book.pdf"
+    },
+    {
+      "id": "401910181",
+      "date": "2026-12-23",
+      "label": "Minnesota Timberwolves @ Milwaukee Bucks",
+      "status": "Final",
+      "start_time": "2026-12-24T01:00Z",
+      "away_score": 104,
+      "home_score": 96,
+      "period_scores": {
+        "away": [
+          28,
+          23,
+          35,
+          18
+        ],
+        "home": [
+          31,
+          16,
+          24,
+          25
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261223/20261223_MINMIL_book.pdf"
     },
     {
       "id": "401910179",
