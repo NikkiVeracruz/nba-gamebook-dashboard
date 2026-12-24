@@ -5,7 +5,7 @@
     "2026-12-23",
     "2026-12-24"
   ],
-  "updated_at": "2026-12-24T02:29:04.838362+00:00",
+  "updated_at": "2026-12-24T02:34:09.476305+00:00",
   "games": [
     {
       "id": "401910171",
@@ -86,9 +86,26 @@
       "id": "401910173",
       "date": "2026-12-23",
       "label": "Charlotte Hornets @ Orlando Magic",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-24T00:00Z",
-      "competition": "regular_season"
+      "away_score": 129,
+      "home_score": 114,
+      "period_scores": {
+        "away": [
+          31,
+          29,
+          39,
+          30
+        ],
+        "home": [
+          30,
+          25,
+          30,
+          29
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261223/20261223_CHAORL_book.pdf"
     },
     {
       "id": "401910177",
@@ -224,7 +241,7 @@
       "id": "401910180",
       "date": "2026-12-23",
       "label": "Toronto Raptors @ Memphis Grizzlies",
-      "status": "Halftime",
+      "status": "In Progress",
       "start_time": "2026-12-24T01:00Z",
       "competition": "regular_season"
     },
