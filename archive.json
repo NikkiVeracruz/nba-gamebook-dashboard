@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T03:19:49.233605+00:00",
+  "updated_at": "2026-12-24T03:27:54.570595+00:00",
   "games": [
     {
       "id": "401910178",
@@ -78,6 +78,31 @@
       "competition": "regular_season",
       "final_period": 5,
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261223/20261223_PORBOS_book.pdf"
+    },
+    {
+      "id": "401910182",
+      "date": "2026-12-23",
+      "label": "Oklahoma City Thunder @ New Orleans Pelicans",
+      "status": "Final",
+      "start_time": "2026-12-24T01:00Z",
+      "away_score": 108,
+      "home_score": 98,
+      "period_scores": {
+        "away": [
+          30,
+          30,
+          23,
+          25
+        ],
+        "home": [
+          28,
+          25,
+          27,
+          18
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261223/20261223_OKCNOP_book.pdf"
     },
     {
       "id": "401910179",
