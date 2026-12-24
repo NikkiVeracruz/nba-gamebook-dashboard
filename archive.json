@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T03:03:57.985729+00:00",
+  "updated_at": "2026-12-24T03:08:19.028740+00:00",
   "games": [
     {
       "id": "401910178",
@@ -25,6 +25,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261223/20261223_UTANYK_book.pdf"
+    },
+    {
+      "id": "401910176",
+      "date": "2026-12-23",
+      "label": "San Antonio Spurs @ Brooklyn Nets",
+      "status": "Final",
+      "start_time": "2026-12-24T00:30Z",
+      "away_score": 94,
+      "home_score": 90,
+      "period_scores": {
+        "away": [
+          9,
+          35,
+          24,
+          26
+        ],
+        "home": [
+          21,
+          15,
+          26,
+          28
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261223/20261223_SASBKN_book.pdf"
     },
     {
       "id": "401910172",

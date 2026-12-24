@@ -5,7 +5,7 @@
     "2026-12-23",
     "2026-12-24"
   ],
-  "updated_at": "2026-12-24T03:03:57.929416+00:00",
+  "updated_at": "2026-12-24T03:08:18.973765+00:00",
   "games": [
     {
       "id": "401910171",
@@ -250,15 +250,32 @@
       "id": "401910176",
       "date": "2026-12-23",
       "label": "San Antonio Spurs @ Brooklyn Nets",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-24T00:30Z",
-      "competition": "regular_season"
+      "away_score": 94,
+      "home_score": 90,
+      "period_scores": {
+        "away": [
+          9,
+          35,
+          24,
+          26
+        ],
+        "home": [
+          21,
+          15,
+          26,
+          28
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261223/20261223_SASBKN_book.pdf"
     },
     {
       "id": "401910180",
       "date": "2026-12-23",
       "label": "Toronto Raptors @ Memphis Grizzlies",
-      "status": "End of Period",
+      "status": "In Progress",
       "start_time": "2026-12-24T01:00Z",
       "competition": "regular_season"
     },
