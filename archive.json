@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T05:41:07.789332+00:00",
+  "updated_at": "2026-12-24T06:08:02.992585+00:00",
   "games": [
     {
       "id": "401910178",
@@ -203,6 +203,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261223/20261223_HOUPHI_book.pdf"
+    },
+    {
+      "id": "401910186",
+      "date": "2026-12-23",
+      "label": "Golden State Warriors @ LA Clippers",
+      "status": "Final",
+      "start_time": "2026-12-24T03:30Z",
+      "away_score": 109,
+      "home_score": 114,
+      "period_scores": {
+        "away": [
+          22,
+          24,
+          26,
+          37
+        ],
+        "home": [
+          30,
+          28,
+          31,
+          25
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261223/20261223_GSWLAC_book.pdf"
     },
     {
       "id": "401910172",
