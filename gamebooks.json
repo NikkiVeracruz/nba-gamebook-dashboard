@@ -1,87 +1,12 @@
 {
-  "window_label": "Dec 22, 2026 – Dec 24, 2026 (ET; 3 AM rollover)",
+  "window_label": "Dec 23, 2026 – Dec 25, 2026 (ET; 3 AM rollover)",
   "window_dates": [
-    "2026-12-22",
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
   ],
-  "updated_at": "2026-12-24T06:08:02.934230+00:00",
+  "updated_at": "2026-12-24T15:33:16.652546+00:00",
   "games": [
-    {
-      "id": "401910171",
-      "date": "2026-12-22",
-      "label": "Dallas Mavericks @ Golden State Warriors",
-      "status": "Final",
-      "start_time": "2026-12-23T03:30Z",
-      "away_score": 128,
-      "home_score": 118,
-      "period_scores": {
-        "away": [
-          34,
-          32,
-          37,
-          25
-        ],
-        "home": [
-          32,
-          26,
-          32,
-          28
-        ]
-      },
-      "competition": "regular_season",
-      "pdf_url": "https://statsdmz.nba.com/pdfs/20261222/20261222_DALGSW_book.pdf"
-    },
-    {
-      "id": "401910170",
-      "date": "2026-12-22",
-      "label": "Detroit Pistons @ Oklahoma City Thunder",
-      "status": "Final",
-      "start_time": "2026-12-23T01:00Z",
-      "away_score": 127,
-      "home_score": 117,
-      "period_scores": {
-        "away": [
-          32,
-          37,
-          35,
-          23
-        ],
-        "home": [
-          32,
-          28,
-          35,
-          22
-        ]
-      },
-      "competition": "regular_season",
-      "pdf_url": "https://statsdmz.nba.com/pdfs/20261222/20261222_DETOKC_book.pdf"
-    },
-    {
-      "id": "401910169",
-      "date": "2026-12-22",
-      "label": "Toronto Raptors @ Washington Wizards",
-      "status": "Final",
-      "start_time": "2026-12-23T00:00Z",
-      "away_score": 102,
-      "home_score": 109,
-      "period_scores": {
-        "away": [
-          21,
-          35,
-          27,
-          19
-        ],
-        "home": [
-          29,
-          25,
-          24,
-          31
-        ]
-      },
-      "competition": "regular_season",
-      "pdf_url": "https://statsdmz.nba.com/pdfs/20261222/20261222_TORWAS_book.pdf"
-    },
     {
       "id": "401910173",
       "date": "2026-12-23",
@@ -459,6 +384,46 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261223/20261223_UTANYK_book.pdf"
+    },
+    {
+      "id": "401909101",
+      "date": "2026-12-25",
+      "label": "Denver Nuggets @ Golden State Warriors",
+      "status": "Scheduled",
+      "start_time": "2026-12-26T03:30Z",
+      "competition": "regular_season"
+    },
+    {
+      "id": "401909098",
+      "date": "2026-12-25",
+      "label": "Miami Heat @ Boston Celtics",
+      "status": "Scheduled",
+      "start_time": "2026-12-25T19:30Z",
+      "competition": "regular_season"
+    },
+    {
+      "id": "401909100",
+      "date": "2026-12-25",
+      "label": "Oklahoma City Thunder @ Minnesota Timberwolves",
+      "status": "Scheduled",
+      "start_time": "2026-12-26T01:00Z",
+      "competition": "regular_season"
+    },
+    {
+      "id": "401909099",
+      "date": "2026-12-25",
+      "label": "Philadelphia 76ers @ Los Angeles Lakers",
+      "status": "Scheduled",
+      "start_time": "2026-12-25T22:00Z",
+      "competition": "regular_season"
+    },
+    {
+      "id": "401909097",
+      "date": "2026-12-25",
+      "label": "San Antonio Spurs @ New York Knicks",
+      "status": "Scheduled",
+      "start_time": "2026-12-25T17:00Z",
+      "competition": "regular_season"
     }
   ]
 }
