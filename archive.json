@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T05:34:05.347955+00:00",
+  "updated_at": "2026-12-24T05:41:07.789332+00:00",
   "games": [
     {
       "id": "401910178",
@@ -253,6 +253,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261223/20261223_DENLAL_book.pdf"
+    },
+    {
+      "id": "401910185",
+      "date": "2026-12-23",
+      "label": "Dallas Mavericks @ Sacramento Kings",
+      "status": "Final",
+      "start_time": "2026-12-24T03:00Z",
+      "away_score": 117,
+      "home_score": 111,
+      "period_scores": {
+        "away": [
+          31,
+          31,
+          28,
+          27
+        ],
+        "home": [
+          21,
+          38,
+          30,
+          22
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261223/20261223_DALSAC_book.pdf"
     },
     {
       "id": "401910174",
