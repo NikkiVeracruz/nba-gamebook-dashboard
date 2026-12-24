@@ -1,6 +1,31 @@
 {
-  "updated_at": "2026-12-24T02:56:53.643757+00:00",
+  "updated_at": "2026-12-24T03:03:57.985729+00:00",
   "games": [
+    {
+      "id": "401910178",
+      "date": "2026-12-23",
+      "label": "Utah Jazz @ New York Knicks",
+      "status": "Final",
+      "start_time": "2026-12-24T00:30Z",
+      "away_score": 127,
+      "home_score": 114,
+      "period_scores": {
+        "away": [
+          30,
+          35,
+          38,
+          24
+        ],
+        "home": [
+          23,
+          36,
+          31,
+          24
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261223/20261223_UTANYK_book.pdf"
+    },
     {
       "id": "401910172",
       "date": "2026-12-23",

@@ -5,7 +5,7 @@
     "2026-12-23",
     "2026-12-24"
   ],
-  "updated_at": "2026-12-24T02:56:53.582036+00:00",
+  "updated_at": "2026-12-24T03:03:57.929416+00:00",
   "games": [
     {
       "id": "401910171",
@@ -258,7 +258,7 @@
       "id": "401910180",
       "date": "2026-12-23",
       "label": "Toronto Raptors @ Memphis Grizzlies",
-      "status": "In Progress",
+      "status": "End of Period",
       "start_time": "2026-12-24T01:00Z",
       "competition": "regular_season"
     },
@@ -266,9 +266,26 @@
       "id": "401910178",
       "date": "2026-12-23",
       "label": "Utah Jazz @ New York Knicks",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-24T00:30Z",
-      "competition": "regular_season"
+      "away_score": 127,
+      "home_score": 114,
+      "period_scores": {
+        "away": [
+          30,
+          35,
+          38,
+          24
+        ],
+        "home": [
+          23,
+          36,
+          31,
+          24
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261223/20261223_UTANYK_book.pdf"
     }
   ]
 }
