@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T03:11:36.389590+00:00",
+  "updated_at": "2026-12-24T03:19:49.233605+00:00",
   "games": [
     {
       "id": "401910178",
@@ -50,6 +50,34 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261223/20261223_SASBKN_book.pdf"
+    },
+    {
+      "id": "401910175",
+      "date": "2026-12-23",
+      "label": "Portland Trail Blazers @ Boston Celtics",
+      "status": "Final",
+      "start_time": "2026-12-24T00:30Z",
+      "away_score": 104,
+      "home_score": 107,
+      "period_scores": {
+        "away": [
+          31,
+          20,
+          15,
+          24,
+          14
+        ],
+        "home": [
+          29,
+          11,
+          28,
+          22,
+          17
+        ]
+      },
+      "competition": "regular_season",
+      "final_period": 5,
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261223/20261223_PORBOS_book.pdf"
     },
     {
       "id": "401910179",
