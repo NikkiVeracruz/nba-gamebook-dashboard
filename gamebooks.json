@@ -5,7 +5,7 @@
     "2026-12-23",
     "2026-12-24"
   ],
-  "updated_at": "2026-12-24T05:27:43.643625+00:00",
+  "updated_at": "2026-12-24T05:34:05.294893+00:00",
   "games": [
     {
       "id": "401910171",
@@ -169,9 +169,26 @@
       "id": "401910184",
       "date": "2026-12-23",
       "label": "Denver Nuggets @ Los Angeles Lakers",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-24T03:00Z",
-      "competition": "regular_season"
+      "away_score": 132,
+      "home_score": 110,
+      "period_scores": {
+        "away": [
+          41,
+          30,
+          36,
+          25
+        ],
+        "home": [
+          37,
+          21,
+          24,
+          28
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261223/20261223_DENLAL_book.pdf"
     },
     {
       "id": "401910172",
