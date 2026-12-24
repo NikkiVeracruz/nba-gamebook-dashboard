@@ -5,7 +5,7 @@
     "2026-12-23",
     "2026-12-24"
   ],
-  "updated_at": "2026-12-24T02:26:00.868264+00:00",
+  "updated_at": "2026-12-24T02:29:04.838362+00:00",
   "games": [
     {
       "id": "401910171",
@@ -102,9 +102,26 @@
       "id": "401910174",
       "date": "2026-12-23",
       "label": "Cleveland Cavaliers @ Washington Wizards",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-24T00:00Z",
-      "competition": "regular_season"
+      "away_score": 125,
+      "home_score": 112,
+      "period_scores": {
+        "away": [
+          40,
+          29,
+          27,
+          29
+        ],
+        "home": [
+          25,
+          36,
+          28,
+          23
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261223/20261223_CLEWAS_book.pdf"
     },
     {
       "id": "401910185",
