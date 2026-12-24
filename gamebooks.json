@@ -5,7 +5,7 @@
     "2026-12-23",
     "2026-12-24"
   ],
-  "updated_at": "2026-12-24T02:14:55.606030+00:00",
+  "updated_at": "2026-12-24T02:26:00.868264+00:00",
   "games": [
     {
       "id": "401910171",
@@ -126,9 +126,26 @@
       "id": "401910172",
       "date": "2026-12-23",
       "label": "Detroit Pistons @ Atlanta Hawks",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-24T00:00Z",
-      "competition": "regular_season"
+      "away_score": 102,
+      "home_score": 129,
+      "period_scores": {
+        "away": [
+          36,
+          29,
+          19,
+          18
+        ],
+        "home": [
+          39,
+          41,
+          28,
+          21
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261223/20261223_DETATL_book.pdf"
     },
     {
       "id": "401910186",
@@ -158,7 +175,7 @@
       "id": "401910181",
       "date": "2026-12-23",
       "label": "Minnesota Timberwolves @ Milwaukee Bucks",
-      "status": "Halftime",
+      "status": "In Progress",
       "start_time": "2026-12-24T01:00Z",
       "competition": "regular_season"
     },
@@ -166,7 +183,7 @@
       "id": "401910182",
       "date": "2026-12-23",
       "label": "Oklahoma City Thunder @ New Orleans Pelicans",
-      "status": "Halftime",
+      "status": "In Progress",
       "start_time": "2026-12-24T01:00Z",
       "competition": "regular_season"
     },
@@ -190,7 +207,7 @@
       "id": "401910180",
       "date": "2026-12-23",
       "label": "Toronto Raptors @ Memphis Grizzlies",
-      "status": "In Progress",
+      "status": "Halftime",
       "start_time": "2026-12-24T01:00Z",
       "competition": "regular_season"
     },

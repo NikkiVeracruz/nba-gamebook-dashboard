@@ -1,6 +1,31 @@
 {
-  "updated_at": "2026-12-23T07:49:35.253068+00:00",
+  "updated_at": "2026-12-24T02:26:00.916065+00:00",
   "games": [
+    {
+      "id": "401910172",
+      "date": "2026-12-23",
+      "label": "Detroit Pistons @ Atlanta Hawks",
+      "status": "Final",
+      "start_time": "2026-12-24T00:00Z",
+      "away_score": 102,
+      "home_score": 129,
+      "period_scores": {
+        "away": [
+          36,
+          29,
+          19,
+          18
+        ],
+        "home": [
+          39,
+          41,
+          28,
+          21
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261223/20261223_DETATL_book.pdf"
+    },
     {
       "id": "401910169",
       "date": "2026-12-22",
