@@ -5,7 +5,7 @@
     "2026-12-25",
     "2026-12-26"
   ],
-  "updated_at": "2026-12-25T18:58:15.646487+00:00",
+  "updated_at": "2026-12-25T19:50:17.417059+00:00",
   "games": [
     {
       "id": "401909101",
@@ -19,7 +19,7 @@
       "id": "401909098",
       "date": "2026-12-25",
       "label": "Miami Heat @ Boston Celtics",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-25T19:30Z",
       "competition": "regular_season"
     },
@@ -43,9 +43,26 @@
       "id": "401909097",
       "date": "2026-12-25",
       "label": "San Antonio Spurs @ New York Knicks",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-25T17:00Z",
-      "competition": "regular_season"
+      "away_score": 93,
+      "home_score": 91,
+      "period_scores": {
+        "away": [
+          21,
+          33,
+          14,
+          25
+        ],
+        "home": [
+          18,
+          24,
+          19,
+          30
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261225/20261225_SASNYK_book.pdf"
     },
     {
       "id": "401910188",
