@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T19:50:17.475307+00:00",
+  "updated_at": "2026-12-25T23:12:35.144921+00:00",
   "games": [
     {
       "id": "401909097",
@@ -25,6 +25,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261225/20261225_SASNYK_book.pdf"
+    },
+    {
+      "id": "401909098",
+      "date": "2026-12-25",
+      "label": "Miami Heat @ Boston Celtics",
+      "status": "Final",
+      "start_time": "2026-12-25T19:30Z",
+      "away_score": 85,
+      "home_score": 131,
+      "period_scores": {
+        "away": [
+          24,
+          17,
+          18,
+          26
+        ],
+        "home": [
+          33,
+          27,
+          33,
+          38
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261225/20261225_MIABOS_book.pdf"
     },
     {
       "id": "401910178",
