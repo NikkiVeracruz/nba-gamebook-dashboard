@@ -5,7 +5,7 @@
     "2026-12-25",
     "2026-12-26"
   ],
-  "updated_at": "2026-12-25T15:34:43.146681+00:00",
+  "updated_at": "2026-12-25T18:58:15.646487+00:00",
   "games": [
     {
       "id": "401909101",
@@ -43,7 +43,7 @@
       "id": "401909097",
       "date": "2026-12-25",
       "label": "San Antonio Spurs @ New York Knicks",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-25T17:00Z",
       "competition": "regular_season"
     },
