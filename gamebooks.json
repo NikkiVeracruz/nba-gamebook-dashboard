@@ -1,19 +1,36 @@
 {
-  "window_label": "Dec 24, 2026 – Dec 26, 2026 (ET; 3 AM rollover)",
+  "window_label": "Dec 25, 2026 – Dec 27, 2026 (ET; 3 AM rollover)",
   "window_dates": [
-    "2026-12-24",
     "2026-12-25",
-    "2026-12-26"
+    "2026-12-26",
+    "2026-12-27"
   ],
-  "updated_at": "2026-12-26T03:36:52.513387+00:00",
+  "updated_at": "2026-12-26T09:44:14.574709+00:00",
   "games": [
     {
       "id": "401909101",
       "date": "2026-12-25",
       "label": "Denver Nuggets @ Golden State Warriors",
-      "status": "Scheduled",
+      "status": "Final",
       "start_time": "2026-12-26T03:30Z",
-      "competition": "regular_season"
+      "away_score": 116,
+      "home_score": 108,
+      "period_scores": {
+        "away": [
+          24,
+          31,
+          37,
+          24
+        ],
+        "home": [
+          30,
+          29,
+          25,
+          24
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261225/20261225_DENGSW_book.pdf"
     },
     {
       "id": "401909098",
@@ -177,6 +194,102 @@
       "label": "Toronto Raptors @ Orlando Magic",
       "status": "Scheduled",
       "start_time": "2026-12-27T00:00Z",
+      "competition": "regular_season"
+    },
+    {
+      "id": "401910202",
+      "date": "2026-12-27",
+      "label": "Atlanta Hawks @ San Antonio Spurs",
+      "status": "Scheduled",
+      "start_time": "2026-12-28T00:00Z",
+      "competition": "regular_season"
+    },
+    {
+      "id": "401910198",
+      "date": "2026-12-27",
+      "label": "Brooklyn Nets @ New York Knicks",
+      "status": "Scheduled",
+      "start_time": "2026-12-27T23:00Z",
+      "competition": "regular_season"
+    },
+    {
+      "id": "401910197",
+      "date": "2026-12-27",
+      "label": "Charlotte Hornets @ Miami Heat",
+      "status": "Scheduled",
+      "start_time": "2026-12-27T23:00Z",
+      "competition": "regular_season"
+    },
+    {
+      "id": "401910203",
+      "date": "2026-12-27",
+      "label": "Indiana Pacers @ Denver Nuggets",
+      "status": "Scheduled",
+      "start_time": "2026-12-28T01:00Z",
+      "competition": "regular_season"
+    },
+    {
+      "id": "401910206",
+      "date": "2026-12-27",
+      "label": "Memphis Grizzlies @ Los Angeles Lakers",
+      "status": "Scheduled",
+      "start_time": "2026-12-28T02:00Z",
+      "competition": "regular_season"
+    },
+    {
+      "id": "401910199",
+      "date": "2026-12-27",
+      "label": "Milwaukee Bucks @ Orlando Magic",
+      "status": "Scheduled",
+      "start_time": "2026-12-27T23:00Z",
+      "competition": "regular_season"
+    },
+    {
+      "id": "401910204",
+      "date": "2026-12-27",
+      "label": "Minnesota Timberwolves @ Golden State Warriors",
+      "status": "Scheduled",
+      "start_time": "2026-12-28T01:30Z",
+      "competition": "regular_season"
+    },
+    {
+      "id": "401910195",
+      "date": "2026-12-27",
+      "label": "Oklahoma City Thunder @ Houston Rockets",
+      "status": "Scheduled",
+      "start_time": "2026-12-27T20:30Z",
+      "competition": "regular_season"
+    },
+    {
+      "id": "401910205",
+      "date": "2026-12-27",
+      "label": "Philadelphia 76ers @ LA Clippers",
+      "status": "Scheduled",
+      "start_time": "2026-12-28T02:00Z",
+      "competition": "regular_season"
+    },
+    {
+      "id": "401910201",
+      "date": "2026-12-27",
+      "label": "Portland Trail Blazers @ Detroit Pistons",
+      "status": "Scheduled",
+      "start_time": "2026-12-28T00:00Z",
+      "competition": "regular_season"
+    },
+    {
+      "id": "401910200",
+      "date": "2026-12-27",
+      "label": "Utah Jazz @ Sacramento Kings",
+      "status": "Scheduled",
+      "start_time": "2026-12-27T23:00Z",
+      "competition": "regular_season"
+    },
+    {
+      "id": "401910196",
+      "date": "2026-12-27",
+      "label": "Washington Wizards @ Cleveland Cavaliers",
+      "status": "Scheduled",
+      "start_time": "2026-12-27T23:00Z",
       "competition": "regular_season"
     }
   ]

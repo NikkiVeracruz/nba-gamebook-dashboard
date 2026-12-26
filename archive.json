@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T03:36:52.567462+00:00",
+  "updated_at": "2026-12-26T09:44:14.617716+00:00",
   "games": [
     {
       "id": "401909097",
@@ -100,6 +100,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261225/20261225_MIABOS_book.pdf"
+    },
+    {
+      "id": "401909101",
+      "date": "2026-12-25",
+      "label": "Denver Nuggets @ Golden State Warriors",
+      "status": "Final",
+      "start_time": "2026-12-26T03:30Z",
+      "away_score": 116,
+      "home_score": 108,
+      "period_scores": {
+        "away": [
+          24,
+          31,
+          37,
+          24
+        ],
+        "home": [
+          30,
+          29,
+          25,
+          24
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261225/20261225_DENGSW_book.pdf"
     },
     {
       "id": "401910178",
