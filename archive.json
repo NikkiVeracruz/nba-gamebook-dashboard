@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T20:34:04.920751+00:00",
+  "updated_at": "2026-12-26T23:16:19.607135+00:00",
   "games": [
     {
       "id": "401910187",
@@ -25,6 +25,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261226/20261226_PORWAS_book.pdf"
+    },
+    {
+      "id": "401910188",
+      "date": "2026-12-26",
+      "label": "Charlotte Hornets @ Atlanta Hawks",
+      "status": "Final",
+      "start_time": "2026-12-26T20:30Z",
+      "away_score": 111,
+      "home_score": 107,
+      "period_scores": {
+        "away": [
+          36,
+          26,
+          30,
+          19
+        ],
+        "home": [
+          37,
+          29,
+          23,
+          18
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261226/20261226_CHAATL_book.pdf"
     },
     {
       "id": "401909097",

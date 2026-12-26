@@ -5,7 +5,7 @@
     "2026-12-26",
     "2026-12-27"
   ],
-  "updated_at": "2026-12-26T20:34:04.855777+00:00",
+  "updated_at": "2026-12-26T23:16:19.556567+00:00",
   "games": [
     {
       "id": "401909101",
@@ -136,9 +136,26 @@
       "id": "401910188",
       "date": "2026-12-26",
       "label": "Charlotte Hornets @ Atlanta Hawks",
-      "status": "Scheduled",
+      "status": "Final",
       "start_time": "2026-12-26T20:30Z",
-      "competition": "regular_season"
+      "away_score": 111,
+      "home_score": 107,
+      "period_scores": {
+        "away": [
+          36,
+          26,
+          30,
+          19
+        ],
+        "home": [
+          37,
+          29,
+          23,
+          18
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261226/20261226_CHAATL_book.pdf"
     },
     {
       "id": "401910192",
@@ -152,7 +169,7 @@
       "id": "401910189",
       "date": "2026-12-26",
       "label": "Indiana Pacers @ Utah Jazz",
-      "status": "Scheduled",
+      "status": "Halftime",
       "start_time": "2026-12-26T22:00Z",
       "competition": "regular_season"
     },
@@ -168,7 +185,7 @@
       "id": "401910190",
       "date": "2026-12-26",
       "label": "New Orleans Pelicans @ Brooklyn Nets",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-26T23:00Z",
       "competition": "regular_season"
     },
