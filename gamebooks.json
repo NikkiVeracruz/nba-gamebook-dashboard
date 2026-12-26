@@ -5,7 +5,7 @@
     "2026-12-26",
     "2026-12-27"
   ],
-  "updated_at": "2026-12-26T09:44:14.574709+00:00",
+  "updated_at": "2026-12-26T20:15:37.049203+00:00",
   "games": [
     {
       "id": "401909101",
@@ -184,7 +184,7 @@
       "id": "401910187",
       "date": "2026-12-26",
       "label": "Portland Trail Blazers @ Washington Wizards",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-26T18:00Z",
       "competition": "regular_season"
     },
