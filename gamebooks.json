@@ -5,7 +5,7 @@
     "2026-12-25",
     "2026-12-26"
   ],
-  "updated_at": "2026-12-25T23:12:35.091542+00:00",
+  "updated_at": "2026-12-26T03:02:57.907817+00:00",
   "games": [
     {
       "id": "401909101",
@@ -44,7 +44,7 @@
       "id": "401909100",
       "date": "2026-12-25",
       "label": "Oklahoma City Thunder @ Minnesota Timberwolves",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-26T01:00Z",
       "competition": "regular_season"
     },
@@ -52,9 +52,26 @@
       "id": "401909099",
       "date": "2026-12-25",
       "label": "Philadelphia 76ers @ Los Angeles Lakers",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-25T22:00Z",
-      "competition": "regular_season"
+      "away_score": 126,
+      "home_score": 104,
+      "period_scores": {
+        "away": [
+          26,
+          37,
+          32,
+          31
+        ],
+        "home": [
+          39,
+          22,
+          27,
+          16
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261225/20261225_PHILAL_book.pdf"
     },
     {
       "id": "401909097",
