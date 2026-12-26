@@ -1,6 +1,31 @@
 {
-  "updated_at": "2026-12-26T09:44:14.617716+00:00",
+  "updated_at": "2026-12-26T20:34:04.920751+00:00",
   "games": [
+    {
+      "id": "401910187",
+      "date": "2026-12-26",
+      "label": "Portland Trail Blazers @ Washington Wizards",
+      "status": "Final",
+      "start_time": "2026-12-26T18:00Z",
+      "away_score": 113,
+      "home_score": 123,
+      "period_scores": {
+        "away": [
+          22,
+          34,
+          28,
+          29
+        ],
+        "home": [
+          36,
+          28,
+          31,
+          28
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261226/20261226_PORWAS_book.pdf"
+    },
     {
       "id": "401909097",
       "date": "2026-12-25",
