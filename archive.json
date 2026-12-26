@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T03:02:57.975186+00:00",
+  "updated_at": "2026-12-26T03:36:52.567462+00:00",
   "games": [
     {
       "id": "401909097",
@@ -50,6 +50,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261225/20261225_PHILAL_book.pdf"
+    },
+    {
+      "id": "401909100",
+      "date": "2026-12-25",
+      "label": "Oklahoma City Thunder @ Minnesota Timberwolves",
+      "status": "Final",
+      "start_time": "2026-12-26T01:00Z",
+      "away_score": 114,
+      "home_score": 107,
+      "period_scores": {
+        "away": [
+          26,
+          26,
+          28,
+          34
+        ],
+        "home": [
+          35,
+          21,
+          22,
+          29
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261225/20261225_OKCMIN_book.pdf"
     },
     {
       "id": "401909098",
