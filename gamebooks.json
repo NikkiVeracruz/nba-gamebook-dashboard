@@ -5,7 +5,7 @@
     "2026-12-26",
     "2026-12-27"
   ],
-  "updated_at": "2026-12-27T03:36:36.946537+00:00",
+  "updated_at": "2026-12-27T07:43:43.682978+00:00",
   "games": [
     {
       "id": "401909101",
@@ -211,9 +211,26 @@
       "id": "401910194",
       "date": "2026-12-26",
       "label": "Memphis Grizzlies @ LA Clippers",
-      "status": "Scheduled",
+      "status": "Final",
       "start_time": "2026-12-27T03:30Z",
-      "competition": "regular_season"
+      "away_score": 122,
+      "home_score": 100,
+      "period_scores": {
+        "away": [
+          32,
+          36,
+          31,
+          23
+        ],
+        "home": [
+          19,
+          28,
+          31,
+          22
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261226/20261226_MEMLAC_book.pdf"
     },
     {
       "id": "401910190",
