@@ -1,6 +1,31 @@
 {
-  "updated_at": "2026-12-26T23:16:19.607135+00:00",
+  "updated_at": "2026-12-27T02:42:29.480805+00:00",
   "games": [
+    {
+      "id": "401910191",
+      "date": "2026-12-26",
+      "label": "Toronto Raptors @ Orlando Magic",
+      "status": "Final",
+      "start_time": "2026-12-27T00:00Z",
+      "away_score": 84,
+      "home_score": 94,
+      "period_scores": {
+        "away": [
+          22,
+          31,
+          13,
+          18
+        ],
+        "home": [
+          25,
+          18,
+          28,
+          23
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261226/20261226_TORORL_book.pdf"
+    },
     {
       "id": "401910187",
       "date": "2026-12-26",
@@ -25,6 +50,56 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261226/20261226_PORWAS_book.pdf"
+    },
+    {
+      "id": "401910190",
+      "date": "2026-12-26",
+      "label": "New Orleans Pelicans @ Brooklyn Nets",
+      "status": "Final",
+      "start_time": "2026-12-26T23:00Z",
+      "away_score": 110,
+      "home_score": 113,
+      "period_scores": {
+        "away": [
+          27,
+          28,
+          22,
+          33
+        ],
+        "home": [
+          28,
+          29,
+          24,
+          32
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261226/20261226_NOPBKN_book.pdf"
+    },
+    {
+      "id": "401910189",
+      "date": "2026-12-26",
+      "label": "Indiana Pacers @ Utah Jazz",
+      "status": "Final",
+      "start_time": "2026-12-26T22:00Z",
+      "away_score": 118,
+      "home_score": 114,
+      "period_scores": {
+        "away": [
+          27,
+          34,
+          36,
+          21
+        ],
+        "home": [
+          17,
+          32,
+          34,
+          31
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261226/20261226_INDUTA_book.pdf"
     },
     {
       "id": "401910188",
