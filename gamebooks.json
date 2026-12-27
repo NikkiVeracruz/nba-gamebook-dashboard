@@ -5,7 +5,7 @@
     "2026-12-27",
     "2026-12-28"
   ],
-  "updated_at": "2026-12-27T09:27:59.155941+00:00",
+  "updated_at": "2026-12-27T20:55:39.705672+00:00",
   "games": [
     {
       "id": "401910188",
@@ -267,7 +267,7 @@
       "id": "401910195",
       "date": "2026-12-27",
       "label": "Oklahoma City Thunder @ Houston Rockets",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-27T20:30Z",
       "competition": "regular_season"
     },
