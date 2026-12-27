@@ -5,7 +5,7 @@
     "2026-12-26",
     "2026-12-27"
   ],
-  "updated_at": "2026-12-27T02:42:29.430416+00:00",
+  "updated_at": "2026-12-27T03:36:36.946537+00:00",
   "games": [
     {
       "id": "401909101",
@@ -161,9 +161,26 @@
       "id": "401910192",
       "date": "2026-12-26",
       "label": "Detroit Pistons @ Chicago Bulls",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-27T01:00Z",
-      "competition": "regular_season"
+      "away_score": 115,
+      "home_score": 106,
+      "period_scores": {
+        "away": [
+          36,
+          27,
+          28,
+          24
+        ],
+        "home": [
+          30,
+          28,
+          25,
+          23
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261226/20261226_DETCHI_book.pdf"
     },
     {
       "id": "401910189",
@@ -227,9 +244,26 @@
       "id": "401910193",
       "date": "2026-12-26",
       "label": "Phoenix Suns @ Dallas Mavericks",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-27T01:00Z",
-      "competition": "regular_season"
+      "away_score": 109,
+      "home_score": 117,
+      "period_scores": {
+        "away": [
+          29,
+          26,
+          34,
+          20
+        ],
+        "home": [
+          29,
+          23,
+          32,
+          33
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261226/20261226_PHXDAL_book.pdf"
     },
     {
       "id": "401910187",
