@@ -5,7 +5,7 @@
     "2026-12-27",
     "2026-12-28"
   ],
-  "updated_at": "2026-12-28T02:02:12.252145+00:00",
+  "updated_at": "2026-12-28T02:22:48.069262+00:00",
   "games": [
     {
       "id": "401910188",
@@ -211,9 +211,26 @@
       "id": "401910202",
       "date": "2026-12-27",
       "label": "Atlanta Hawks @ San Antonio Spurs",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-28T00:00Z",
-      "competition": "regular_season"
+      "away_score": 96,
+      "home_score": 132,
+      "period_scores": {
+        "away": [
+          19,
+          22,
+          31,
+          24
+        ],
+        "home": [
+          28,
+          37,
+          38,
+          29
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261227/20261227_ATLSAS_book.pdf"
     },
     {
       "id": "401910198",
@@ -269,7 +286,7 @@
       "id": "401910203",
       "date": "2026-12-27",
       "label": "Indiana Pacers @ Denver Nuggets",
-      "status": "In Progress",
+      "status": "Halftime",
       "start_time": "2026-12-28T01:00Z",
       "competition": "regular_season"
     },
@@ -277,7 +294,7 @@
       "id": "401910206",
       "date": "2026-12-27",
       "label": "Memphis Grizzlies @ Los Angeles Lakers",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-28T02:00Z",
       "competition": "regular_season"
     },
@@ -343,7 +360,7 @@
       "id": "401910205",
       "date": "2026-12-27",
       "label": "Philadelphia 76ers @ LA Clippers",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-28T02:00Z",
       "competition": "regular_season"
     },
@@ -351,7 +368,7 @@
       "id": "401910201",
       "date": "2026-12-27",
       "label": "Portland Trail Blazers @ Detroit Pistons",
-      "status": "End of Period",
+      "status": "In Progress",
       "start_time": "2026-12-28T00:00Z",
       "competition": "regular_season"
     },
