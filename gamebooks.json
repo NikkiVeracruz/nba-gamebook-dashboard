@@ -5,7 +5,7 @@
     "2026-12-27",
     "2026-12-28"
   ],
-  "updated_at": "2026-12-28T02:22:48.069262+00:00",
+  "updated_at": "2026-12-28T02:31:54.618073+00:00",
   "games": [
     {
       "id": "401910188",
@@ -286,7 +286,7 @@
       "id": "401910203",
       "date": "2026-12-27",
       "label": "Indiana Pacers @ Denver Nuggets",
-      "status": "Halftime",
+      "status": "End of Period",
       "start_time": "2026-12-28T01:00Z",
       "competition": "regular_season"
     },
@@ -368,9 +368,26 @@
       "id": "401910201",
       "date": "2026-12-27",
       "label": "Portland Trail Blazers @ Detroit Pistons",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-28T00:00Z",
-      "competition": "regular_season"
+      "away_score": 97,
+      "home_score": 104,
+      "period_scores": {
+        "away": [
+          14,
+          26,
+          25,
+          32
+        ],
+        "home": [
+          34,
+          31,
+          22,
+          17
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261227/20261227_PORDET_book.pdf"
     },
     {
       "id": "401910200",
