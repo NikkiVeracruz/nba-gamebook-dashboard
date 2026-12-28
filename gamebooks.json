@@ -5,7 +5,7 @@
     "2026-12-27",
     "2026-12-28"
   ],
-  "updated_at": "2026-12-28T02:31:54.618073+00:00",
+  "updated_at": "2026-12-28T02:52:14.326489+00:00",
   "games": [
     {
       "id": "401910188",
@@ -286,7 +286,7 @@
       "id": "401910203",
       "date": "2026-12-27",
       "label": "Indiana Pacers @ Denver Nuggets",
-      "status": "End of Period",
+      "status": "In Progress",
       "start_time": "2026-12-28T01:00Z",
       "competition": "regular_season"
     },
@@ -327,7 +327,7 @@
       "id": "401910204",
       "date": "2026-12-27",
       "label": "Minnesota Timberwolves @ Golden State Warriors",
-      "status": "In Progress",
+      "status": "Halftime",
       "start_time": "2026-12-28T01:30Z",
       "competition": "regular_season"
     },
