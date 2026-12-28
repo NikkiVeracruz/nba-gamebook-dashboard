@@ -5,7 +5,7 @@
     "2026-12-27",
     "2026-12-28"
   ],
-  "updated_at": "2026-12-28T01:41:51.735774+00:00",
+  "updated_at": "2026-12-28T02:02:12.252145+00:00",
   "games": [
     {
       "id": "401910188",
@@ -310,7 +310,7 @@
       "id": "401910204",
       "date": "2026-12-27",
       "label": "Minnesota Timberwolves @ Golden State Warriors",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-28T01:30Z",
       "competition": "regular_season"
     },
@@ -351,7 +351,7 @@
       "id": "401910201",
       "date": "2026-12-27",
       "label": "Portland Trail Blazers @ Detroit Pistons",
-      "status": "In Progress",
+      "status": "End of Period",
       "start_time": "2026-12-28T00:00Z",
       "competition": "regular_season"
     },
