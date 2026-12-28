@@ -5,7 +5,7 @@
     "2026-12-27",
     "2026-12-28"
   ],
-  "updated_at": "2026-12-28T03:59:26.694050+00:00",
+  "updated_at": "2026-12-28T04:27:09.130772+00:00",
   "games": [
     {
       "id": "401910188",
@@ -394,9 +394,26 @@
       "id": "401910205",
       "date": "2026-12-27",
       "label": "Philadelphia 76ers @ LA Clippers",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-28T02:00Z",
-      "competition": "regular_season"
+      "away_score": 119,
+      "home_score": 117,
+      "period_scores": {
+        "away": [
+          34,
+          27,
+          28,
+          30
+        ],
+        "home": [
+          30,
+          28,
+          27,
+          32
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261227/20261227_PHILAC_book.pdf"
     },
     {
       "id": "401910201",
