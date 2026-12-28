@@ -5,7 +5,7 @@
     "2026-12-27",
     "2026-12-28"
   ],
-  "updated_at": "2026-12-28T04:27:09.130772+00:00",
+  "updated_at": "2026-12-28T04:28:30.856826+00:00",
   "games": [
     {
       "id": "401910188",
@@ -311,9 +311,26 @@
       "id": "401910206",
       "date": "2026-12-27",
       "label": "Memphis Grizzlies @ Los Angeles Lakers",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-28T02:00Z",
-      "competition": "regular_season"
+      "away_score": 98,
+      "home_score": 110,
+      "period_scores": {
+        "away": [
+          30,
+          27,
+          16,
+          25
+        ],
+        "home": [
+          25,
+          24,
+          36,
+          25
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261227/20261227_MEMLAL_book.pdf"
     },
     {
       "id": "401910199",
