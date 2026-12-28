@@ -5,7 +5,7 @@
     "2026-12-27",
     "2026-12-28"
   ],
-  "updated_at": "2026-12-28T02:52:14.326489+00:00",
+  "updated_at": "2026-12-28T03:12:40.752381+00:00",
   "games": [
     {
       "id": "401910188",
@@ -294,7 +294,7 @@
       "id": "401910206",
       "date": "2026-12-27",
       "label": "Memphis Grizzlies @ Los Angeles Lakers",
-      "status": "In Progress",
+      "status": "Halftime",
       "start_time": "2026-12-28T02:00Z",
       "competition": "regular_season"
     },
@@ -327,7 +327,7 @@
       "id": "401910204",
       "date": "2026-12-27",
       "label": "Minnesota Timberwolves @ Golden State Warriors",
-      "status": "Halftime",
+      "status": "In Progress",
       "start_time": "2026-12-28T01:30Z",
       "competition": "regular_season"
     },
@@ -360,7 +360,7 @@
       "id": "401910205",
       "date": "2026-12-27",
       "label": "Philadelphia 76ers @ LA Clippers",
-      "status": "In Progress",
+      "status": "Halftime",
       "start_time": "2026-12-28T02:00Z",
       "competition": "regular_season"
     },
