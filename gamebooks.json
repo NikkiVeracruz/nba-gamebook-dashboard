@@ -5,7 +5,7 @@
     "2026-12-27",
     "2026-12-28"
   ],
-  "updated_at": "2026-12-28T01:34:44.177946+00:00",
+  "updated_at": "2026-12-28T01:39:48.398340+00:00",
   "games": [
     {
       "id": "401910188",
@@ -219,9 +219,26 @@
       "id": "401910198",
       "date": "2026-12-27",
       "label": "Brooklyn Nets @ New York Knicks",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-27T23:00Z",
-      "competition": "regular_season"
+      "away_score": 106,
+      "home_score": 115,
+      "period_scores": {
+        "away": [
+          36,
+          24,
+          22,
+          24
+        ],
+        "home": [
+          29,
+          27,
+          31,
+          28
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261227/20261227_BKNNYK_book.pdf"
     },
     {
       "id": "401910197",
