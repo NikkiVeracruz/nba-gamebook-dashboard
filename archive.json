@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T03:25:47.215088+00:00",
+  "updated_at": "2026-12-28T03:59:26.749553+00:00",
   "games": [
     {
       "id": "401910196",
@@ -100,6 +100,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261227/20261227_OKCHOU_book.pdf"
+    },
+    {
+      "id": "401910204",
+      "date": "2026-12-27",
+      "label": "Minnesota Timberwolves @ Golden State Warriors",
+      "status": "Final",
+      "start_time": "2026-12-28T01:30Z",
+      "away_score": 104,
+      "home_score": 105,
+      "period_scores": {
+        "away": [
+          16,
+          32,
+          31,
+          25
+        ],
+        "home": [
+          33,
+          22,
+          20,
+          30
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261227/20261227_MINGSW_book.pdf"
     },
     {
       "id": "401910199",
