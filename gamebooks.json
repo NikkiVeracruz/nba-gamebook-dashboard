@@ -5,7 +5,7 @@
     "2026-12-27",
     "2026-12-28"
   ],
-  "updated_at": "2026-12-28T01:24:32.394207+00:00",
+  "updated_at": "2026-12-28T01:26:38.650226+00:00",
   "games": [
     {
       "id": "401910188",
@@ -251,9 +251,26 @@
       "id": "401910199",
       "date": "2026-12-27",
       "label": "Milwaukee Bucks @ Orlando Magic",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-27T23:00Z",
-      "competition": "regular_season"
+      "away_score": 92,
+      "home_score": 113,
+      "period_scores": {
+        "away": [
+          24,
+          23,
+          19,
+          26
+        ],
+        "home": [
+          31,
+          23,
+          34,
+          25
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261227/20261227_MILORL_book.pdf"
     },
     {
       "id": "401910204",
