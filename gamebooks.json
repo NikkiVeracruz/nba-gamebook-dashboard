@@ -5,7 +5,7 @@
     "2026-12-27",
     "2026-12-28"
   ],
-  "updated_at": "2026-12-28T01:26:38.650226+00:00",
+  "updated_at": "2026-12-28T01:34:44.177946+00:00",
   "games": [
     {
       "id": "401910188",
@@ -317,7 +317,7 @@
       "id": "401910201",
       "date": "2026-12-27",
       "label": "Portland Trail Blazers @ Detroit Pistons",
-      "status": "Halftime",
+      "status": "In Progress",
       "start_time": "2026-12-28T00:00Z",
       "competition": "regular_season"
     },
@@ -325,9 +325,26 @@
       "id": "401910200",
       "date": "2026-12-27",
       "label": "Utah Jazz @ Sacramento Kings",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-27T23:00Z",
-      "competition": "regular_season"
+      "away_score": 122,
+      "home_score": 117,
+      "period_scores": {
+        "away": [
+          39,
+          36,
+          22,
+          25
+        ],
+        "home": [
+          26,
+          34,
+          33,
+          24
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261227/20261227_UTASAC_book.pdf"
     },
     {
       "id": "401910196",
