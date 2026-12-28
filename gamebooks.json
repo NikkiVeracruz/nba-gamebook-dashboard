@@ -5,7 +5,7 @@
     "2026-12-27",
     "2026-12-28"
   ],
-  "updated_at": "2026-12-28T01:15:19.095144+00:00",
+  "updated_at": "2026-12-28T01:24:32.394207+00:00",
   "games": [
     {
       "id": "401910188",
@@ -211,7 +211,7 @@
       "id": "401910202",
       "date": "2026-12-27",
       "label": "Atlanta Hawks @ San Antonio Spurs",
-      "status": "Halftime",
+      "status": "In Progress",
       "start_time": "2026-12-28T00:00Z",
       "competition": "regular_season"
     },
@@ -316,9 +316,26 @@
       "id": "401910196",
       "date": "2026-12-27",
       "label": "Washington Wizards @ Cleveland Cavaliers",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-27T23:00Z",
-      "competition": "regular_season"
+      "away_score": 104,
+      "home_score": 123,
+      "period_scores": {
+        "away": [
+          29,
+          23,
+          20,
+          32
+        ],
+        "home": [
+          30,
+          23,
+          39,
+          31
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261227/20261227_WASCLE_book.pdf"
     },
     {
       "id": "401910208",
