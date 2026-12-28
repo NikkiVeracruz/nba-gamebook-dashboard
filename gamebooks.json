@@ -5,7 +5,7 @@
     "2026-12-27",
     "2026-12-28"
   ],
-  "updated_at": "2026-12-28T00:12:18.080572+00:00",
+  "updated_at": "2026-12-28T00:54:39.891470+00:00",
   "games": [
     {
       "id": "401910188",
@@ -227,7 +227,7 @@
       "id": "401910197",
       "date": "2026-12-27",
       "label": "Charlotte Hornets @ Miami Heat",
-      "status": "Halftime",
+      "status": "In Progress",
       "start_time": "2026-12-27T23:00Z",
       "competition": "regular_season"
     },
@@ -251,7 +251,7 @@
       "id": "401910199",
       "date": "2026-12-27",
       "label": "Milwaukee Bucks @ Orlando Magic",
-      "status": "Halftime",
+      "status": "End of Period",
       "start_time": "2026-12-27T23:00Z",
       "competition": "regular_season"
     },
@@ -308,7 +308,7 @@
       "id": "401910200",
       "date": "2026-12-27",
       "label": "Utah Jazz @ Sacramento Kings",
-      "status": "Halftime",
+      "status": "In Progress",
       "start_time": "2026-12-27T23:00Z",
       "competition": "regular_season"
     },
@@ -316,7 +316,7 @@
       "id": "401910196",
       "date": "2026-12-27",
       "label": "Washington Wizards @ Cleveland Cavaliers",
-      "status": "Halftime",
+      "status": "In Progress",
       "start_time": "2026-12-27T23:00Z",
       "competition": "regular_season"
     },
