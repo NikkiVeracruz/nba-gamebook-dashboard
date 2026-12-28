@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T01:39:48.448824+00:00",
+  "updated_at": "2026-12-28T01:41:51.791064+00:00",
   "games": [
     {
       "id": "401910196",
@@ -100,6 +100,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261227/20261227_MILORL_book.pdf"
+    },
+    {
+      "id": "401910197",
+      "date": "2026-12-27",
+      "label": "Charlotte Hornets @ Miami Heat",
+      "status": "Final",
+      "start_time": "2026-12-27T23:00Z",
+      "away_score": 129,
+      "home_score": 123,
+      "period_scores": {
+        "away": [
+          27,
+          37,
+          38,
+          27
+        ],
+        "home": [
+          38,
+          30,
+          19,
+          36
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261227/20261227_CHAMIA_book.pdf"
     },
     {
       "id": "401910198",
