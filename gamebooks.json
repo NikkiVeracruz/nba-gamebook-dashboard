@@ -5,7 +5,7 @@
     "2026-12-28",
     "2026-12-29"
   ],
-  "updated_at": "2026-12-28T17:57:53.810616+00:00",
+  "updated_at": "2026-12-29T01:36:04.814924+00:00",
   "games": [
     {
       "id": "401910202",
@@ -311,7 +311,7 @@
       "id": "401910208",
       "date": "2026-12-28",
       "label": "Cleveland Cavaliers @ Boston Celtics",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-29T01:00Z",
       "competition": "regular_season"
     },
@@ -335,7 +335,7 @@
       "id": "401910207",
       "date": "2026-12-28",
       "label": "New Orleans Pelicans @ Toronto Raptors",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-29T00:30Z",
       "competition": "regular_season"
     },
