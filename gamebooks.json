@@ -5,7 +5,7 @@
     "2026-12-28",
     "2026-12-29"
   ],
-  "updated_at": "2026-12-29T05:39:22.755538+00:00",
+  "updated_at": "2026-12-29T06:24:56.225774+00:00",
   "games": [
     {
       "id": "401910202",
@@ -361,9 +361,26 @@
       "id": "401910210",
       "date": "2026-12-28",
       "label": "Minnesota Timberwolves @ Denver Nuggets",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-29T03:30Z",
-      "competition": "regular_season"
+      "away_score": 113,
+      "home_score": 101,
+      "period_scores": {
+        "away": [
+          31,
+          37,
+          18,
+          27
+        ],
+        "home": [
+          22,
+          27,
+          24,
+          28
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261228/20261228_MINDEN_book.pdf"
     },
     {
       "id": "401910207",
