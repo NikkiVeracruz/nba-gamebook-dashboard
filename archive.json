@@ -1,6 +1,31 @@
 {
-  "updated_at": "2026-12-30T03:24:19.998228+00:00",
+  "updated_at": "2026-12-30T03:32:57.588451+00:00",
   "games": [
+    {
+      "id": "401910215",
+      "date": "2026-12-29",
+      "label": "San Antonio Spurs @ Memphis Grizzlies",
+      "status": "Final",
+      "start_time": "2026-12-30T01:00Z",
+      "away_score": 123,
+      "home_score": 104,
+      "period_scores": {
+        "away": [
+          24,
+          41,
+          29,
+          29
+        ],
+        "home": [
+          17,
+          18,
+          41,
+          28
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261229/20261229_SASMEM_book.pdf"
+    },
     {
       "id": "401910212",
       "date": "2026-12-29",
