@@ -5,7 +5,7 @@
     "2026-12-29",
     "2026-12-30"
   ],
-  "updated_at": "2026-12-30T03:32:57.447064+00:00",
+  "updated_at": "2026-12-30T05:39:35.322187+00:00",
   "games": [
     {
       "id": "401910208",
@@ -111,9 +111,26 @@
       "id": "401910217",
       "date": "2026-12-29",
       "label": "Brooklyn Nets @ Portland Trail Blazers",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-30T03:00Z",
-      "competition": "regular_season"
+      "away_score": 118,
+      "home_score": 132,
+      "period_scores": {
+        "away": [
+          28,
+          30,
+          34,
+          26
+        ],
+        "home": [
+          29,
+          42,
+          29,
+          32
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261229/20261229_BKNPOR_book.pdf"
     },
     {
       "id": "401910211",
@@ -144,7 +161,7 @@
       "id": "401910219",
       "date": "2026-12-29",
       "label": "Houston Rockets @ Los Angeles Lakers",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-30T03:30Z",
       "competition": "regular_season"
     },
@@ -177,9 +194,26 @@
       "id": "401910214",
       "date": "2026-12-29",
       "label": "Miami Heat @ Dallas Mavericks",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-30T01:00Z",
-      "competition": "regular_season"
+      "away_score": 99,
+      "home_score": 115,
+      "period_scores": {
+        "away": [
+          17,
+          26,
+          34,
+          22
+        ],
+        "home": [
+          41,
+          28,
+          23,
+          23
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261229/20261229_MIADAL_book.pdf"
     },
     {
       "id": "401910216",
@@ -235,9 +269,26 @@
       "id": "401910218",
       "date": "2026-12-29",
       "label": "Philadelphia 76ers @ Sacramento Kings",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-30T03:00Z",
-      "competition": "regular_season"
+      "away_score": 128,
+      "home_score": 85,
+      "period_scores": {
+        "away": [
+          33,
+          29,
+          38,
+          28
+        ],
+        "home": [
+          11,
+          21,
+          25,
+          28
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261229/20261229_PHISAC_book.pdf"
     },
     {
       "id": "401910215",
