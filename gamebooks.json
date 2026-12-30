@@ -5,7 +5,7 @@
     "2026-12-29",
     "2026-12-30"
   ],
-  "updated_at": "2026-12-30T03:24:19.931058+00:00",
+  "updated_at": "2026-12-30T03:27:27.983669+00:00",
   "games": [
     {
       "id": "401910208",
@@ -243,8 +243,24 @@
       "id": "401910215",
       "date": "2026-12-29",
       "label": "San Antonio Spurs @ Memphis Grizzlies",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-30T01:00Z",
+      "away_score": 123,
+      "home_score": 104,
+      "period_scores": {
+        "away": [
+          24,
+          41,
+          29,
+          29
+        ],
+        "home": [
+          17,
+          18,
+          41,
+          28
+        ]
+      },
       "competition": "regular_season"
     },
     {
