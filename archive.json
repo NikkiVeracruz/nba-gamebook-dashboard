@@ -1,6 +1,81 @@
 {
-  "updated_at": "2026-12-29T06:24:56.293729+00:00",
+  "updated_at": "2026-12-30T02:57:44.725291+00:00",
   "games": [
+    {
+      "id": "401910212",
+      "date": "2026-12-29",
+      "label": "Orlando Magic @ Charlotte Hornets",
+      "status": "Final",
+      "start_time": "2026-12-30T00:00Z",
+      "away_score": 79,
+      "home_score": 102,
+      "period_scores": {
+        "away": [
+          23,
+          23,
+          16,
+          17
+        ],
+        "home": [
+          31,
+          19,
+          29,
+          23
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261229/20261229_ORLCHA_book.pdf"
+    },
+    {
+      "id": "401910213",
+      "date": "2026-12-29",
+      "label": "LA Clippers @ Indiana Pacers",
+      "status": "Final",
+      "start_time": "2026-12-30T00:00Z",
+      "away_score": 118,
+      "home_score": 120,
+      "period_scores": {
+        "away": [
+          30,
+          37,
+          30,
+          21
+        ],
+        "home": [
+          30,
+          18,
+          32,
+          40
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261229/20261229_LACIND_book.pdf"
+    },
+    {
+      "id": "401910211",
+      "date": "2026-12-29",
+      "label": "Chicago Bulls @ Atlanta Hawks",
+      "status": "Final",
+      "start_time": "2026-12-30T00:00Z",
+      "away_score": 111,
+      "home_score": 112,
+      "period_scores": {
+        "away": [
+          28,
+          22,
+          22,
+          39
+        ],
+        "home": [
+          22,
+          22,
+          33,
+          35
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261229/20261229_CHIATL_book.pdf"
+    },
     {
       "id": "401910207",
       "date": "2026-12-28",
