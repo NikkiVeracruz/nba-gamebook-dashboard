@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T05:39:35.369471+00:00",
+  "updated_at": "2026-12-30T10:22:52.000600+00:00",
   "games": [
     {
       "id": "401910215",
@@ -150,6 +150,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261229/20261229_LACIND_book.pdf"
+    },
+    {
+      "id": "401910219",
+      "date": "2026-12-29",
+      "label": "Houston Rockets @ Los Angeles Lakers",
+      "status": "Final",
+      "start_time": "2026-12-30T03:30Z",
+      "away_score": 113,
+      "home_score": 131,
+      "period_scores": {
+        "away": [
+          27,
+          32,
+          24,
+          30
+        ],
+        "home": [
+          36,
+          24,
+          34,
+          37
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261229/20261229_HOULAL_book.pdf"
     },
     {
       "id": "401910211",
