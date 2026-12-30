@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T02:57:44.725291+00:00",
+  "updated_at": "2026-12-30T03:24:19.998228+00:00",
   "games": [
     {
       "id": "401910212",
@@ -25,6 +25,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261229/20261229_ORLCHA_book.pdf"
+    },
+    {
+      "id": "401910216",
+      "date": "2026-12-29",
+      "label": "Milwaukee Bucks @ Oklahoma City Thunder",
+      "status": "Final",
+      "start_time": "2026-12-30T01:00Z",
+      "away_score": 104,
+      "home_score": 116,
+      "period_scores": {
+        "away": [
+          25,
+          22,
+          30,
+          27
+        ],
+        "home": [
+          30,
+          32,
+          26,
+          28
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261229/20261229_MILOKC_book.pdf"
     },
     {
       "id": "401910213",
