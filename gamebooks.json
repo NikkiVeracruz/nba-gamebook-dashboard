@@ -5,7 +5,7 @@
     "2026-12-29",
     "2026-12-30"
   ],
-  "updated_at": "2026-12-30T02:57:44.669388+00:00",
+  "updated_at": "2026-12-30T03:18:13.115034+00:00",
   "games": [
     {
       "id": "401910208",
@@ -111,7 +111,7 @@
       "id": "401910217",
       "date": "2026-12-29",
       "label": "Brooklyn Nets @ Portland Trail Blazers",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-30T03:00Z",
       "competition": "regular_season"
     },
@@ -218,7 +218,7 @@
       "id": "401910218",
       "date": "2026-12-29",
       "label": "Philadelphia 76ers @ Sacramento Kings",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-30T03:00Z",
       "competition": "regular_season"
     },
