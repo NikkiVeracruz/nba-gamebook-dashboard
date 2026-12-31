@@ -5,7 +5,7 @@
     "2026-12-30",
     "2026-12-31"
   ],
-  "updated_at": "2026-12-31T03:36:07.971375+00:00",
+  "updated_at": "2026-12-31T04:16:49.956814+00:00",
   "games": [
     {
       "id": "401910217",
@@ -261,7 +261,7 @@
       "id": "401910225",
       "date": "2026-12-30",
       "label": "Houston Rockets @ Golden State Warriors",
-      "status": "In Progress",
+      "status": "Halftime",
       "start_time": "2026-12-31T03:00Z",
       "competition": "regular_season"
     },
