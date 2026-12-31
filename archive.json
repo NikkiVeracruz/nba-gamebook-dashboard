@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T04:35:59.554277+00:00",
+  "updated_at": "2026-12-31T04:56:25.519700+00:00",
   "games": [
     {
       "id": "401910221",
@@ -50,6 +50,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261230/20261230_PHIPHX_book.pdf"
+    },
+    {
+      "id": "401910224",
+      "date": "2026-12-30",
+      "label": "New York Knicks @ Utah Jazz",
+      "status": "Final",
+      "start_time": "2026-12-31T02:00Z",
+      "away_score": 115,
+      "home_score": 111,
+      "period_scores": {
+        "away": [
+          44,
+          23,
+          17,
+          31
+        ],
+        "home": [
+          29,
+          28,
+          32,
+          22
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261230/20261230_NYKUTA_book.pdf"
     },
     {
       "id": "401910220",
