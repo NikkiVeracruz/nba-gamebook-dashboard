@@ -5,7 +5,7 @@
     "2026-12-31",
     "2027-01-01"
   ],
-  "updated_at": "2026-12-31T21:39:10.781258+00:00",
+  "updated_at": "2026-12-31T22:28:28.053844+00:00",
   "games": [
     {
       "id": "401910222",
@@ -169,7 +169,7 @@
       "id": "401910230",
       "date": "2026-12-31",
       "label": "Denver Nuggets @ Minnesota Timberwolves",
-      "status": "End of Period",
+      "status": "Halftime",
       "start_time": "2026-12-31T21:00Z",
       "competition": "regular_season"
     },
@@ -177,9 +177,26 @@
       "id": "401910228",
       "date": "2026-12-31",
       "label": "LA Clippers @ Cleveland Cavaliers",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-31T20:00Z",
-      "competition": "regular_season"
+      "away_score": 123,
+      "home_score": 135,
+      "period_scores": {
+        "away": [
+          24,
+          39,
+          22,
+          38
+        ],
+        "home": [
+          35,
+          30,
+          36,
+          34
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261231/20261231_LACCLE_book.pdf"
     },
     {
       "id": "401910232",
@@ -201,9 +218,26 @@
       "id": "401910227",
       "date": "2026-12-31",
       "label": "Milwaukee Bucks @ Atlanta Hawks",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-31T20:00Z",
-      "competition": "regular_season"
+      "away_score": 111,
+      "home_score": 128,
+      "period_scores": {
+        "away": [
+          26,
+          20,
+          34,
+          31
+        ],
+        "home": [
+          31,
+          25,
+          37,
+          35
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261231/20261231_MILATL_book.pdf"
     },
     {
       "id": "401910234",
@@ -217,9 +251,26 @@
       "id": "401910229",
       "date": "2026-12-31",
       "label": "Orlando Magic @ Indiana Pacers",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-31T20:00Z",
-      "competition": "regular_season"
+      "away_score": 135,
+      "home_score": 110,
+      "period_scores": {
+        "away": [
+          32,
+          29,
+          36,
+          38
+        ],
+        "home": [
+          19,
+          27,
+          26,
+          38
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261231/20261231_ORLIND_book.pdf"
     },
     {
       "id": "401910226",

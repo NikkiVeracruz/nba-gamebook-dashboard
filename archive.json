@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T21:39:10.846207+00:00",
+  "updated_at": "2026-12-31T22:28:28.119379+00:00",
   "games": [
     {
       "id": "401910226",
@@ -25,6 +25,81 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261231/20261231_SASCHA_book.pdf"
+    },
+    {
+      "id": "401910229",
+      "date": "2026-12-31",
+      "label": "Orlando Magic @ Indiana Pacers",
+      "status": "Final",
+      "start_time": "2026-12-31T20:00Z",
+      "away_score": 135,
+      "home_score": 110,
+      "period_scores": {
+        "away": [
+          32,
+          29,
+          36,
+          38
+        ],
+        "home": [
+          19,
+          27,
+          26,
+          38
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261231/20261231_ORLIND_book.pdf"
+    },
+    {
+      "id": "401910227",
+      "date": "2026-12-31",
+      "label": "Milwaukee Bucks @ Atlanta Hawks",
+      "status": "Final",
+      "start_time": "2026-12-31T20:00Z",
+      "away_score": 111,
+      "home_score": 128,
+      "period_scores": {
+        "away": [
+          26,
+          20,
+          34,
+          31
+        ],
+        "home": [
+          31,
+          25,
+          37,
+          35
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261231/20261231_MILATL_book.pdf"
+    },
+    {
+      "id": "401910228",
+      "date": "2026-12-31",
+      "label": "LA Clippers @ Cleveland Cavaliers",
+      "status": "Final",
+      "start_time": "2026-12-31T20:00Z",
+      "away_score": 123,
+      "home_score": 135,
+      "period_scores": {
+        "away": [
+          24,
+          39,
+          22,
+          38
+        ],
+        "home": [
+          35,
+          30,
+          36,
+          34
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261231/20261231_LACCLE_book.pdf"
     },
     {
       "id": "401910221",
