@@ -5,7 +5,7 @@
     "2026-12-31",
     "2027-01-01"
   ],
-  "updated_at": "2026-12-31T18:58:11.756938+00:00",
+  "updated_at": "2026-12-31T21:39:10.781258+00:00",
   "games": [
     {
       "id": "401910222",
@@ -169,7 +169,7 @@
       "id": "401910230",
       "date": "2026-12-31",
       "label": "Denver Nuggets @ Minnesota Timberwolves",
-      "status": "Scheduled",
+      "status": "End of Period",
       "start_time": "2026-12-31T21:00Z",
       "competition": "regular_season"
     },
@@ -177,7 +177,7 @@
       "id": "401910228",
       "date": "2026-12-31",
       "label": "LA Clippers @ Cleveland Cavaliers",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-31T20:00Z",
       "competition": "regular_season"
     },
@@ -201,7 +201,7 @@
       "id": "401910227",
       "date": "2026-12-31",
       "label": "Milwaukee Bucks @ Atlanta Hawks",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-31T20:00Z",
       "competition": "regular_season"
     },
@@ -217,7 +217,7 @@
       "id": "401910229",
       "date": "2026-12-31",
       "label": "Orlando Magic @ Indiana Pacers",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-31T20:00Z",
       "competition": "regular_season"
     },
@@ -225,9 +225,26 @@
       "id": "401910226",
       "date": "2026-12-31",
       "label": "San Antonio Spurs @ Charlotte Hornets",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-31T18:00Z",
-      "competition": "regular_season"
+      "away_score": 115,
+      "home_score": 93,
+      "period_scores": {
+        "away": [
+          24,
+          31,
+          27,
+          33
+        ],
+        "home": [
+          29,
+          29,
+          14,
+          21
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261231/20261231_SASCHA_book.pdf"
     },
     {
       "id": "401910240",

@@ -1,6 +1,31 @@
 {
-  "updated_at": "2026-12-31T05:30:15.329989+00:00",
+  "updated_at": "2026-12-31T21:39:10.846207+00:00",
   "games": [
+    {
+      "id": "401910226",
+      "date": "2026-12-31",
+      "label": "San Antonio Spurs @ Charlotte Hornets",
+      "status": "Final",
+      "start_time": "2026-12-31T18:00Z",
+      "away_score": 115,
+      "home_score": 93,
+      "period_scores": {
+        "away": [
+          24,
+          31,
+          27,
+          33
+        ],
+        "home": [
+          29,
+          29,
+          14,
+          21
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261231/20261231_SASCHA_book.pdf"
+    },
     {
       "id": "401910221",
       "date": "2026-12-30",
