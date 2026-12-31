@@ -5,7 +5,7 @@
     "2026-12-30",
     "2026-12-31"
   ],
-  "updated_at": "2026-12-31T04:16:49.956814+00:00",
+  "updated_at": "2026-12-31T04:35:59.495803+00:00",
   "games": [
     {
       "id": "401910217",
@@ -261,7 +261,7 @@
       "id": "401910225",
       "date": "2026-12-30",
       "label": "Houston Rockets @ Golden State Warriors",
-      "status": "Halftime",
+      "status": "In Progress",
       "start_time": "2026-12-31T03:00Z",
       "competition": "regular_season"
     },
@@ -302,9 +302,26 @@
       "id": "401910223",
       "date": "2026-12-30",
       "label": "Philadelphia 76ers @ Phoenix Suns",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-31T02:00Z",
-      "competition": "regular_season"
+      "away_score": 117,
+      "home_score": 123,
+      "period_scores": {
+        "away": [
+          33,
+          25,
+          32,
+          27
+        ],
+        "home": [
+          26,
+          29,
+          35,
+          33
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261230/20261230_PHIPHX_book.pdf"
     },
     {
       "id": "401910221",
