@@ -5,7 +5,7 @@
     "2026-12-31",
     "2027-01-01"
   ],
-  "updated_at": "2026-12-31T11:29:32.595993+00:00",
+  "updated_at": "2026-12-31T18:58:11.756938+00:00",
   "games": [
     {
       "id": "401910222",
@@ -225,7 +225,7 @@
       "id": "401910226",
       "date": "2026-12-31",
       "label": "San Antonio Spurs @ Charlotte Hornets",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-31T18:00Z",
       "competition": "regular_season"
     },
