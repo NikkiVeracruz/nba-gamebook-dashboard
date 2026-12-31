@@ -1,6 +1,31 @@
 {
-  "updated_at": "2026-12-30T10:22:52.000600+00:00",
+  "updated_at": "2026-12-31T02:59:41.593879+00:00",
   "games": [
+    {
+      "id": "401910220",
+      "date": "2026-12-30",
+      "label": "New Orleans Pelicans @ Detroit Pistons",
+      "status": "Final",
+      "start_time": "2026-12-31T00:00Z",
+      "away_score": 97,
+      "home_score": 115,
+      "period_scores": {
+        "away": [
+          23,
+          34,
+          14,
+          26
+        ],
+        "home": [
+          31,
+          23,
+          34,
+          27
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261230/20261230_NOPDET_book.pdf"
+    },
     {
       "id": "401910215",
       "date": "2026-12-29",

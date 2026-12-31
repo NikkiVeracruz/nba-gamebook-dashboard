@@ -5,7 +5,7 @@
     "2026-12-30",
     "2026-12-31"
   ],
-  "updated_at": "2026-12-30T10:22:51.950191+00:00",
+  "updated_at": "2026-12-31T02:59:41.529772+00:00",
   "games": [
     {
       "id": "401910217",
@@ -236,7 +236,7 @@
       "id": "401910222",
       "date": "2026-12-30",
       "label": "Boston Celtics @ Chicago Bulls",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-31T01:00Z",
       "competition": "regular_season"
     },
@@ -252,15 +252,32 @@
       "id": "401910220",
       "date": "2026-12-30",
       "label": "New Orleans Pelicans @ Detroit Pistons",
-      "status": "Scheduled",
+      "status": "Final",
       "start_time": "2026-12-31T00:00Z",
-      "competition": "regular_season"
+      "away_score": 97,
+      "home_score": 115,
+      "period_scores": {
+        "away": [
+          23,
+          34,
+          14,
+          26
+        ],
+        "home": [
+          31,
+          23,
+          34,
+          27
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261230/20261230_NOPDET_book.pdf"
     },
     {
       "id": "401910224",
       "date": "2026-12-30",
       "label": "New York Knicks @ Utah Jazz",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-31T02:00Z",
       "competition": "regular_season"
     },
@@ -268,7 +285,7 @@
       "id": "401910223",
       "date": "2026-12-30",
       "label": "Philadelphia 76ers @ Phoenix Suns",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-31T02:00Z",
       "competition": "regular_season"
     },
@@ -276,7 +293,7 @@
       "id": "401910221",
       "date": "2026-12-30",
       "label": "Washington Wizards @ Toronto Raptors",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-31T00:30Z",
       "competition": "regular_season"
     },
