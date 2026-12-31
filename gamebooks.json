@@ -5,7 +5,7 @@
     "2026-12-31",
     "2027-01-01"
   ],
-  "updated_at": "2026-12-31T22:28:28.053844+00:00",
+  "updated_at": "2026-12-31T23:23:36.053805+00:00",
   "games": [
     {
       "id": "401910222",
@@ -161,7 +161,7 @@
       "id": "401910231",
       "date": "2026-12-31",
       "label": "Brooklyn Nets @ Sacramento Kings",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2026-12-31T23:00Z",
       "competition": "regular_season"
     },
@@ -169,7 +169,7 @@
       "id": "401910230",
       "date": "2026-12-31",
       "label": "Denver Nuggets @ Minnesota Timberwolves",
-      "status": "Halftime",
+      "status": "In Progress",
       "start_time": "2026-12-31T21:00Z",
       "competition": "regular_season"
     },
