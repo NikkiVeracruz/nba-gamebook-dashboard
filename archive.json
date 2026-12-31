@@ -1,6 +1,31 @@
 {
-  "updated_at": "2026-12-31T02:59:41.593879+00:00",
+  "updated_at": "2026-12-31T03:36:08.023702+00:00",
   "games": [
+    {
+      "id": "401910221",
+      "date": "2026-12-30",
+      "label": "Washington Wizards @ Toronto Raptors",
+      "status": "Final",
+      "start_time": "2026-12-31T00:30Z",
+      "away_score": 100,
+      "home_score": 113,
+      "period_scores": {
+        "away": [
+          26,
+          32,
+          16,
+          26
+        ],
+        "home": [
+          36,
+          28,
+          24,
+          25
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261230/20261230_WASTOR_book.pdf"
+    },
     {
       "id": "401910220",
       "date": "2026-12-30",
@@ -25,6 +50,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261230/20261230_NOPDET_book.pdf"
+    },
+    {
+      "id": "401910222",
+      "date": "2026-12-30",
+      "label": "Boston Celtics @ Chicago Bulls",
+      "status": "Final",
+      "start_time": "2026-12-31T01:00Z",
+      "away_score": 115,
+      "home_score": 100,
+      "period_scores": {
+        "away": [
+          28,
+          29,
+          38,
+          20
+        ],
+        "home": [
+          26,
+          25,
+          32,
+          17
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261230/20261230_BOSCHI_book.pdf"
     },
     {
       "id": "401910215",
