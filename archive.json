@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T22:28:28.119379+00:00",
+  "updated_at": "2027-01-01T00:08:21.972339+00:00",
   "games": [
     {
       "id": "401910226",
@@ -100,6 +100,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20261231/20261231_LACCLE_book.pdf"
+    },
+    {
+      "id": "401910230",
+      "date": "2026-12-31",
+      "label": "Denver Nuggets @ Minnesota Timberwolves",
+      "status": "Final",
+      "start_time": "2026-12-31T21:00Z",
+      "away_score": 123,
+      "home_score": 114,
+      "period_scores": {
+        "away": [
+          32,
+          21,
+          38,
+          32
+        ],
+        "home": [
+          25,
+          28,
+          30,
+          31
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261231/20261231_DENMIN_book.pdf"
     },
     {
       "id": "401910221",

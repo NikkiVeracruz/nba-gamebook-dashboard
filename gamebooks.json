@@ -5,7 +5,7 @@
     "2026-12-31",
     "2027-01-01"
   ],
-  "updated_at": "2026-12-31T23:23:36.053805+00:00",
+  "updated_at": "2027-01-01T00:08:21.916105+00:00",
   "games": [
     {
       "id": "401910222",
@@ -161,7 +161,7 @@
       "id": "401910231",
       "date": "2026-12-31",
       "label": "Brooklyn Nets @ Sacramento Kings",
-      "status": "In Progress",
+      "status": "Halftime",
       "start_time": "2026-12-31T23:00Z",
       "competition": "regular_season"
     },
@@ -169,9 +169,26 @@
       "id": "401910230",
       "date": "2026-12-31",
       "label": "Denver Nuggets @ Minnesota Timberwolves",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2026-12-31T21:00Z",
-      "competition": "regular_season"
+      "away_score": 123,
+      "home_score": 114,
+      "period_scores": {
+        "away": [
+          32,
+          21,
+          38,
+          32
+        ],
+        "home": [
+          25,
+          28,
+          30,
+          31
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261231/20261231_DENMIN_book.pdf"
     },
     {
       "id": "401910228",
