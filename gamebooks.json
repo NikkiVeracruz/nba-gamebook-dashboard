@@ -5,7 +5,7 @@
     "2026-12-31",
     "2027-01-01"
   ],
-  "updated_at": "2027-01-01T00:08:21.916105+00:00",
+  "updated_at": "2027-01-01T04:39:28.982686+00:00",
   "games": [
     {
       "id": "401910222",
@@ -161,9 +161,26 @@
       "id": "401910231",
       "date": "2026-12-31",
       "label": "Brooklyn Nets @ Sacramento Kings",
-      "status": "Halftime",
+      "status": "Final",
       "start_time": "2026-12-31T23:00Z",
-      "competition": "regular_season"
+      "away_score": 129,
+      "home_score": 105,
+      "period_scores": {
+        "away": [
+          25,
+          41,
+          31,
+          32
+        ],
+        "home": [
+          31,
+          21,
+          24,
+          29
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261231/20261231_BKNSAC_book.pdf"
     },
     {
       "id": "401910230",
@@ -219,17 +236,51 @@
       "id": "401910232",
       "date": "2026-12-31",
       "label": "Los Angeles Lakers @ New Orleans Pelicans",
-      "status": "Scheduled",
+      "status": "Final",
       "start_time": "2027-01-01T01:00Z",
-      "competition": "regular_season"
+      "away_score": 116,
+      "home_score": 111,
+      "period_scores": {
+        "away": [
+          32,
+          37,
+          21,
+          26
+        ],
+        "home": [
+          28,
+          31,
+          19,
+          33
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261231/20261231_LALNOP_book.pdf"
     },
     {
       "id": "401910233",
       "date": "2026-12-31",
       "label": "Miami Heat @ Oklahoma City Thunder",
-      "status": "Scheduled",
+      "status": "Final",
       "start_time": "2027-01-01T01:00Z",
-      "competition": "regular_season"
+      "away_score": 109,
+      "home_score": 114,
+      "period_scores": {
+        "away": [
+          24,
+          30,
+          33,
+          22
+        ],
+        "home": [
+          23,
+          33,
+          30,
+          28
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261231/20261231_MIAOKC_book.pdf"
     },
     {
       "id": "401910227",
@@ -260,7 +311,7 @@
       "id": "401910234",
       "date": "2026-12-31",
       "label": "New York Knicks @ Phoenix Suns",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2027-01-01T02:00Z",
       "competition": "regular_season"
     },
