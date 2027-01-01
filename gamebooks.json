@@ -5,7 +5,7 @@
     "2026-12-31",
     "2027-01-01"
   ],
-  "updated_at": "2027-01-01T04:39:28.982686+00:00",
+  "updated_at": "2027-01-01T04:44:44.660781+00:00",
   "games": [
     {
       "id": "401910222",
@@ -311,9 +311,26 @@
       "id": "401910234",
       "date": "2026-12-31",
       "label": "New York Knicks @ Phoenix Suns",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2027-01-01T02:00Z",
-      "competition": "regular_season"
+      "away_score": 102,
+      "home_score": 121,
+      "period_scores": {
+        "away": [
+          25,
+          27,
+          29,
+          21
+        ],
+        "home": [
+          33,
+          38,
+          23,
+          27
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20261231/20261231_NYKPHX_book.pdf"
     },
     {
       "id": "401910229",
