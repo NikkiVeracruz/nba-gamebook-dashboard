@@ -5,7 +5,7 @@
     "2027-01-01",
     "2027-01-02"
   ],
-  "updated_at": "2027-01-02T02:36:57.981738+00:00",
+  "updated_at": "2027-01-02T02:57:14.230808+00:00",
   "games": [
     {
       "id": "401910231",
@@ -236,7 +236,7 @@
       "id": "401910240",
       "date": "2027-01-01",
       "label": "Boston Celtics @ Utah Jazz",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2027-01-02T02:30Z",
       "competition": "regular_season"
     },
