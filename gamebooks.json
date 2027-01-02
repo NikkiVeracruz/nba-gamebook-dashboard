@@ -5,7 +5,7 @@
     "2027-01-01",
     "2027-01-02"
   ],
-  "updated_at": "2027-01-01T08:52:57.771365+00:00",
+  "updated_at": "2027-01-02T00:02:16.912687+00:00",
   "games": [
     {
       "id": "401910231",
@@ -276,7 +276,7 @@
       "id": "401910235",
       "date": "2027-01-01",
       "label": "San Antonio Spurs @ Washington Wizards",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2027-01-01T22:00Z",
       "competition": "regular_season"
     },
