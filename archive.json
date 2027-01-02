@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T03:26:48.790974+00:00",
+  "updated_at": "2027-01-02T03:54:27.960469+00:00",
   "games": [
     {
       "id": "401910235",
@@ -100,6 +100,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20270101/20270101_LACTOR_book.pdf"
+    },
+    {
+      "id": "401910239",
+      "date": "2027-01-01",
+      "label": "Dallas Mavericks @ Houston Rockets",
+      "status": "Final",
+      "start_time": "2027-01-02T01:30Z",
+      "away_score": 114,
+      "home_score": 104,
+      "period_scores": {
+        "away": [
+          26,
+          38,
+          26,
+          24
+        ],
+        "home": [
+          20,
+          27,
+          31,
+          26
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20270101/20270101_DALHOU_book.pdf"
     },
     {
       "id": "401910226",
