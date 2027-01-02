@@ -5,7 +5,7 @@
     "2027-01-01",
     "2027-01-02"
   ],
-  "updated_at": "2027-01-02T03:54:27.904150+00:00",
+  "updated_at": "2027-01-02T05:39:15.534586+00:00",
   "games": [
     {
       "id": "401910231",
@@ -236,9 +236,26 @@
       "id": "401910240",
       "date": "2027-01-01",
       "label": "Boston Celtics @ Utah Jazz",
-      "status": "Halftime",
+      "status": "Final",
       "start_time": "2027-01-02T02:30Z",
-      "competition": "regular_season"
+      "away_score": 121,
+      "home_score": 107,
+      "period_scores": {
+        "away": [
+          35,
+          39,
+          23,
+          24
+        ],
+        "home": [
+          28,
+          36,
+          24,
+          19
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20270101/20270101_BOSUTA_book.pdf"
     },
     {
       "id": "401910239",
