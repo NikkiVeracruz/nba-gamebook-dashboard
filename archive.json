@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T03:24:45.151454+00:00",
+  "updated_at": "2027-01-02T03:26:48.790974+00:00",
   "games": [
     {
       "id": "401910235",
@@ -25,6 +25,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20270101/20270101_SASWAS_book.pdf"
+    },
+    {
+      "id": "401910238",
+      "date": "2027-01-01",
+      "label": "Philadelphia 76ers @ Milwaukee Bucks",
+      "status": "Final",
+      "start_time": "2027-01-02T01:00Z",
+      "away_score": 113,
+      "home_score": 101,
+      "period_scores": {
+        "away": [
+          29,
+          24,
+          30,
+          30
+        ],
+        "home": [
+          19,
+          32,
+          29,
+          21
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20270101/20270101_PHIMIL_book.pdf"
     },
     {
       "id": "401910236",

@@ -5,7 +5,7 @@
     "2027-01-01",
     "2027-01-02"
   ],
-  "updated_at": "2027-01-02T03:24:45.093370+00:00",
+  "updated_at": "2027-01-02T03:26:48.725858+00:00",
   "games": [
     {
       "id": "401910231",
@@ -244,7 +244,7 @@
       "id": "401910239",
       "date": "2027-01-01",
       "label": "Dallas Mavericks @ Houston Rockets",
-      "status": "End of Period",
+      "status": "In Progress",
       "start_time": "2027-01-02T01:30Z",
       "competition": "regular_season"
     },
@@ -302,9 +302,26 @@
       "id": "401910238",
       "date": "2027-01-01",
       "label": "Philadelphia 76ers @ Milwaukee Bucks",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2027-01-02T01:00Z",
-      "competition": "regular_season"
+      "away_score": 113,
+      "home_score": 101,
+      "period_scores": {
+        "away": [
+          29,
+          24,
+          30,
+          30
+        ],
+        "home": [
+          19,
+          32,
+          29,
+          21
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20270101/20270101_PHIMIL_book.pdf"
     },
     {
       "id": "401910235",
