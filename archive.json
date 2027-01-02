@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T01:39:20.248270+00:00",
+  "updated_at": "2027-01-02T03:04:17.276563+00:00",
   "games": [
     {
       "id": "401910235",
@@ -25,6 +25,31 @@
       },
       "competition": "regular_season",
       "pdf_url": "https://statsdmz.nba.com/pdfs/20270101/20270101_SASWAS_book.pdf"
+    },
+    {
+      "id": "401910236",
+      "date": "2027-01-01",
+      "label": "Orlando Magic @ Detroit Pistons",
+      "status": "Final",
+      "start_time": "2027-01-02T00:30Z",
+      "away_score": 104,
+      "home_score": 119,
+      "period_scores": {
+        "away": [
+          23,
+          31,
+          32,
+          18
+        ],
+        "home": [
+          34,
+          31,
+          32,
+          22
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20270101/20270101_ORLDET_book.pdf"
     },
     {
       "id": "401910226",
