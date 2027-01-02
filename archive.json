@@ -1,6 +1,31 @@
 {
-  "updated_at": "2027-01-01T04:44:44.716739+00:00",
+  "updated_at": "2027-01-02T01:39:20.248270+00:00",
   "games": [
+    {
+      "id": "401910235",
+      "date": "2027-01-01",
+      "label": "San Antonio Spurs @ Washington Wizards",
+      "status": "Final",
+      "start_time": "2027-01-01T22:00Z",
+      "away_score": 120,
+      "home_score": 101,
+      "period_scores": {
+        "away": [
+          38,
+          24,
+          37,
+          21
+        ],
+        "home": [
+          31,
+          22,
+          20,
+          28
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20270101/20270101_SASWAS_book.pdf"
+    },
     {
       "id": "401910226",
       "date": "2026-12-31",

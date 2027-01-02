@@ -5,7 +5,7 @@
     "2027-01-01",
     "2027-01-02"
   ],
-  "updated_at": "2027-01-02T00:02:16.912687+00:00",
+  "updated_at": "2027-01-02T01:39:20.183703+00:00",
   "games": [
     {
       "id": "401910231",
@@ -252,7 +252,7 @@
       "id": "401910237",
       "date": "2027-01-01",
       "label": "LA Clippers @ Toronto Raptors",
-      "status": "Scheduled",
+      "status": "Halftime",
       "start_time": "2027-01-02T00:30Z",
       "competition": "regular_season"
     },
@@ -260,7 +260,7 @@
       "id": "401910236",
       "date": "2027-01-01",
       "label": "Orlando Magic @ Detroit Pistons",
-      "status": "Scheduled",
+      "status": "In Progress",
       "start_time": "2027-01-02T00:30Z",
       "competition": "regular_season"
     },
@@ -268,7 +268,7 @@
       "id": "401910238",
       "date": "2027-01-01",
       "label": "Philadelphia 76ers @ Milwaukee Bucks",
-      "status": "Scheduled",
+      "status": "End of Period",
       "start_time": "2027-01-02T01:00Z",
       "competition": "regular_season"
     },
@@ -276,9 +276,26 @@
       "id": "401910235",
       "date": "2027-01-01",
       "label": "San Antonio Spurs @ Washington Wizards",
-      "status": "In Progress",
+      "status": "Final",
       "start_time": "2027-01-01T22:00Z",
-      "competition": "regular_season"
+      "away_score": 120,
+      "home_score": 101,
+      "period_scores": {
+        "away": [
+          38,
+          24,
+          37,
+          21
+        ],
+        "home": [
+          31,
+          22,
+          20,
+          28
+        ]
+      },
+      "competition": "regular_season",
+      "pdf_url": "https://statsdmz.nba.com/pdfs/20270101/20270101_SASWAS_book.pdf"
     },
     {
       "id": "401910250",
